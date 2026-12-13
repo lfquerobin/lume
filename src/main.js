@@ -206,6 +206,10 @@ async function boot() {
     async reloadBooks(bookId) {
       await syncing
       books = await order(await loadCatalog())
+      if (bookId) {
+        state.current = bookId
+        await save()
+      }
       go(bookId ? 'read' : 'lib', { bookId })
     },
   })
