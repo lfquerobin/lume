@@ -89,6 +89,7 @@ try {
     await study('pause:0')
     await cmd('settings')
     await cmd('backup')
+    await p.locator('[data-shell="import"]').waitFor()
     await p
       .locator('#upload')
       .setInputFiles({ name: 'erro.json', mimeType: 'application/json', buffer: Buffer.from('{}') })
