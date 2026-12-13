@@ -15,4 +15,9 @@ scripts/content.mjs
 
 SPEC.md
 content/Local/
+*.apk
+*.idsig
+*.keystore
+*.jks
+*.p12
 

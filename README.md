@@ -1,5 +1,7 @@
 # Lume
 
+[Baixar o APK para Android](https://github.com/lfquerobin/lume/releases/latest) · [Instalação e créditos](android/README.md)
+
 Leitor bilíngue com biblioteca offline, dicionário contextual, pronúncia local e revisão por repetição espaçada. [Abrir o Lume](https://lfquerobin.github.io/lume/).
 
 ## Iniciar no computador

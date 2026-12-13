@@ -33,8 +33,17 @@ let db,
   settings,
   blocked = false,
   restoring = false
+const android = import.meta.env.MODE === 'android'
+let bundled = []
 async function order(arr) {
   const personal = await personalBooks()
+  for (const book of bundled) {
+    if (
+      !arr.some((other) => other.id === book.id) &&
+      !personal.some((other) => other.id === book.id)
+    )
+      arr.push(book)
+  }
   return [...arr, ...personal.filter((b) => !arr.some((x) => x.id === b.id))].sort(
     (a, b) => Number(b.permission === 'local') - Number(a.permission === 'local'),
   )
@@ -204,7 +213,7 @@ async function boot() {
       }
     },
     async reloadBooks(bookId) {
-      await syncing
+      if (!android) await syncing
       books = await order(await loadCatalog())
       if (bookId) {
         state.current = bookId
@@ -233,6 +242,22 @@ async function boot() {
     ready = active
     updateStatus()
   })
+  if (android) {
+    bundled = await (await fetch('./library.json')).json()
+    window.lumeBack = () => {
+      const dialog = document.querySelector('dialog[open]')
+      if (dialog) {
+        dialog.requestClose ? dialog.requestClose() : dialog.close()
+        return true
+      }
+      const close = document.querySelector('aside.open button[data-read="close"]')
+      if (close) {
+        close.click()
+        return true
+      }
+      return false
+    }
+  }
   books = await order(await loadCatalog())
   checked = await lastChecked()
   const pending = sync()
@@ -251,4 +276,3 @@ boot().catch((err) => {
   root.innerHTML =
     '<div class="panel">Não foi possível iniciar o Lume. Confira se o navegador permite armazenamento local e recarregue a página.</div>'
 })
-

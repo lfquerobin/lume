@@ -8,6 +8,7 @@ const date = (t) => new Date(t).toLocaleString('pt-BR', { dateStyle: 'short', ti
 const action = (a, t, primary = false) =>
   btn(a, t, (primary ? 'primary' : 'outline') + ' full tall')
 const title = 'Backup e restauração'
+const android = import.meta.env.MODE === 'android'
 export function preferences({
   db,
   state,
@@ -52,8 +53,8 @@ export function preferences({
  ${btn('backup', title, 'primary full', 'cloud')}
  ${action('personal', 'Textos pessoais')}
  <hr><small data-status>${esc(status())}</small>
- ${action('install', installPrompt ? 'Instalar Lume' : 'Como instalar no celular')}
- <p class="muted tall">O progresso fica neste navegador. Faça uma cópia antes de trocar de aparelho ou limpar os dados.</p>`,
+ ${android ? '' : action('install', installPrompt ? 'Instalar Lume' : 'Como instalar no celular')}
+ <p class="muted tall">O progresso fica neste ${android ? 'aplicativo' : 'navegador'}. Faça uma cópia antes de trocar de aparelho ou limpar os dados.</p>`,
     )
   }
   async function backups() {
@@ -61,6 +62,13 @@ export function preferences({
       version = await db.flush()
     const recovery = await db.recovery()
     const share = navigator.share && navigator.canShare
+    if (android) {
+      show(
+        title,
+        `<h3>Arquivos do Android</h3><p>Escolha onde salvar a cópia. Para usar o Google Drive, selecione o Drive no menu do seletor de arquivos, se disponível.</p><p class="muted">${state.cards.length} palavras · ${state.events.length} respostas. Guarde o arquivo em local privado.</p>${action('export', 'Salvar cópia', true)}${action('import', 'Restaurar de um arquivo')}${recovery ? action('recover', 'Recuperar estado anterior') : ''}${btn('prefs', 'Configurações', 'full tall')}`,
+      )
+      return
+    }
     show(
       title,
       `<h3>Google Drive</h3>
@@ -262,6 +270,10 @@ export function preferences({
           const version = await db.flush()
           const body = await pack(state, books())
           const name = 'lume-' + new Date().toISOString().replaceAll(':', '-') + '.json'
+          if (android) {
+            window.LumeAndroid.saveBackup(name, body)
+            return
+          }
           if (a === 'send') {
             await drive.upload(body, name)
             await db.remember({ time: Date.now(), version })

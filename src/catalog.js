@@ -162,7 +162,8 @@ async function fetchFile(path) {
   const ctrl = new AbortController()
   const timeout = setTimeout(() => ctrl.abort(), 30000)
   try {
-    const response = await fetch('./catalog/' + path, { cache: 'no-store', signal: ctrl.signal })
+    const base = import.meta.env?.MODE === 'android' ? './updates/' : './catalog/'
+    const response = await fetch(base + path, { cache: 'no-store', signal: ctrl.signal })
     ensure(response.ok, 'Falha ao baixar a biblioteca (HTTP ' + response.status + ').')
     return await response.arrayBuffer()
   } finally {
@@ -211,6 +212,7 @@ export function syncCatalog() {
 }
 
 export async function registerSW() {
+  if (import.meta.env?.MODE === 'android') return true
   if (!import.meta.env?.PROD || !navigator.serviceWorker) return false
   try {
     const active = await navigator.serviceWorker.getRegistration('./')

@@ -8,7 +8,8 @@ export function sound(term, en) {
 export function stopAudio() {
   if (!playing) return
   playing.finish(false)
-  synth.cancel()
+  if (window.LumeAndroid) window.LumeAndroid.silence()
+  else synth.cancel()
 }
 function play(el) {
   let repeat = playing?.el === el
@@ -17,6 +18,24 @@ function play(el) {
     status = group.querySelector('small')
   status.textContent = ''
   if (repeat) return
+  if (window.LumeAndroid) {
+    const text = el.dataset.speech === 'sentence' ? group.dataset.sentence : group.dataset.term
+    const id = crypto.randomUUID()
+    const finish = (error) => {
+      if (playing?.id !== id) return
+      playing = null
+      el.classList.remove('speaking')
+      status.textContent = error ? 'Verifique se há uma voz em inglês instalada no Android.' : ''
+    }
+    playing = { el, id, finish }
+    window.lumeSpoken = (key, error) => {
+      if (key === id) finish(error)
+    }
+    el.classList.add('speaking')
+    status.textContent = 'Reproduzindo · Toque para parar'
+    window.LumeAndroid.say(id, text.replaceAll('―', ' '), el.dataset.speech === 'slow')
+    return
+  }
   if (!synth || !window.SpeechSynthesisUtterance) {
     status.textContent = 'Este navegador não oferece leitura em voz alta.'
     return

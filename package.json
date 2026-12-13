@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "apk": "node scripts/android.mjs",
     "start": "npm run build && vite preview --host 127.0.0.1 --port 4174 --strictPort",
     "test:browser": "node tests/browser.mjs",
     "catalog": "node scripts/catalog.mjs",
