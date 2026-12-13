@@ -1,0 +1,25 @@
+{
+  "name": "lume-reader",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npm run build && vite preview --host 127.0.0.1 --port 4174 --strictPort",
+    "test:browser": "node tests/browser.mjs",
+    "catalog": "node scripts/catalog.mjs",
+    "dev": "npm run catalog && vite --base ./",
+    "build": "npm run catalog && vite build --base ./ && node scripts/sw.mjs",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "idb": "8.0.4",
+    "ts-fsrs": "6.0.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "fake-indexeddb": "6.2.9",
+    "prettier": "3.10.2",
+    "vite": "8.4.2"
+  }
+}

@@ -1,0 +1,688 @@
+{
+  "id": "paper-boat",
+  "title": "A Paper Boat",
+  "folder": "Contos",
+  "author": "Lume",
+  "chapter": "Viagem de trem",
+  "source": "Original",
+  "permission": "public",
+  "revision": 1,
+  "sentences": [
+    {
+      "id": "t01",
+      "en": "I got on the last train home.",
+      "pt": "Embarquei no último trem para casa.",
+      "annotations": [
+        {
+          "id": "t01-1",
+          "term": "I",
+          "start": 0,
+          "end": 1,
+          "senseId": "i",
+          "lemma": "i",
+          "translation": "eu",
+          "meaning": "Pronome usado por quem conta a história.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t01-2",
+          "term": "got",
+          "start": 2,
+          "end": 5,
+          "senseId": "got-board",
+          "lemma": "get",
+          "translation": "entrei",
+          "meaning": "Passado de get. Aqui é parte de got on, que significa embarcar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t01-3",
+          "term": "got on",
+          "start": 2,
+          "end": 8,
+          "senseId": "got-on",
+          "lemma": "get on",
+          "translation": "embarquei",
+          "meaning": "Entrar em um trem, ônibus ou avião.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t01-4",
+          "term": "on",
+          "start": 6,
+          "end": 8,
+          "senseId": "on-board",
+          "lemma": "on",
+          "translation": "em",
+          "meaning": "Com get, indica a entrada em um meio de transporte.",
+          "kind": "preposição"
+        },
+        {
+          "id": "t01-5",
+          "term": "the",
+          "start": 9,
+          "end": 12,
+          "senseId": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "t01-6",
+          "term": "last",
+          "start": 13,
+          "end": 17,
+          "senseId": "last-final",
+          "lemma": "last",
+          "translation": "último",
+          "meaning": "Indica que já não passariam outros trens naquela noite.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "t01-7",
+          "term": "train",
+          "start": 18,
+          "end": 23,
+          "senseId": "train",
+          "lemma": "train",
+          "translation": "trem",
+          "meaning": "Veículo que transporta passageiros sobre trilhos.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t01-8",
+          "term": "home",
+          "start": 24,
+          "end": 28,
+          "senseId": "home",
+          "lemma": "home",
+          "translation": "para casa",
+          "meaning": "Indica o destino da viagem sem precisar da preposição to.",
+          "kind": "advérbio"
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "en": "A girl gave me a paper boat.",
+      "pt": "Uma garota me deu um barquinho de papel.",
+      "annotations": [
+        {
+          "id": "t02-1",
+          "term": "A",
+          "start": 0,
+          "end": 1,
+          "senseId": "a",
+          "lemma": "a",
+          "translation": "um, uma",
+          "meaning": "Artigo indefinido que apresenta algo ou alguém.",
+          "kind": "artigo"
+        },
+        {
+          "id": "t02-2",
+          "term": "girl",
+          "start": 2,
+          "end": 6,
+          "senseId": "girl",
+          "lemma": "girl",
+          "translation": "garota",
+          "meaning": "A passageira que entrega as dobraduras.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t02-3",
+          "term": "gave",
+          "start": 7,
+          "end": 11,
+          "senseId": "gave",
+          "lemma": "give",
+          "translation": "deu",
+          "meaning": "Passado de give. Indica a entrega de algo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t02-4",
+          "term": "me",
+          "start": 12,
+          "end": 14,
+          "senseId": "me",
+          "lemma": "me",
+          "translation": "me",
+          "meaning": "Aqui indica quem recebeu o presente.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t02-5",
+          "term": "a",
+          "start": 15,
+          "end": 16,
+          "senseId": "a",
+          "lemma": "a",
+          "translation": "um, uma",
+          "meaning": "Artigo indefinido que apresenta algo ou alguém.",
+          "kind": "artigo"
+        },
+        {
+          "id": "t02-6",
+          "term": "paper",
+          "start": 17,
+          "end": 22,
+          "senseId": "paper",
+          "lemma": "paper",
+          "translation": "de papel",
+          "meaning": "Indica o material de que o objeto é feito.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t02-7",
+          "term": "paper boat",
+          "start": 17,
+          "end": 27,
+          "senseId": "paper-boat",
+          "lemma": "paper boat",
+          "translation": "barquinho de papel",
+          "meaning": "Dobradura que imita um barco.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t02-8",
+          "term": "boat",
+          "start": 23,
+          "end": 27,
+          "senseId": "boat",
+          "lemma": "boat",
+          "translation": "barco",
+          "meaning": "Pequena embarcação, aqui feita de papel.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "en": "“Look out of the window,” she said.",
+      "pt": "“Olhe pela janela”, disse ela.",
+      "annotations": [
+        {
+          "id": "t03-1",
+          "term": "Look",
+          "start": 1,
+          "end": 5,
+          "senseId": "look",
+          "lemma": "look",
+          "translation": "olhe",
+          "meaning": "Imperativo de look. É um convite a dirigir o olhar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t03-2",
+          "term": "Look out of",
+          "start": 1,
+          "end": 12,
+          "senseId": "look-out-of",
+          "lemma": "look out of",
+          "translation": "olhe pela",
+          "meaning": "Dirigir os olhos do interior para o que há lá fora.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t03-3",
+          "term": "out",
+          "start": 6,
+          "end": 9,
+          "senseId": "out-view",
+          "lemma": "out",
+          "translation": "para fora",
+          "meaning": "Direção do olhar de quem está dentro do trem.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "t03-4",
+          "term": "of",
+          "start": 10,
+          "end": 12,
+          "senseId": "of-view",
+          "lemma": "of",
+          "translation": "de",
+          "meaning": "Junto de out, introduz a abertura pela qual se olha.",
+          "kind": "preposição"
+        },
+        {
+          "id": "t03-5",
+          "term": "the",
+          "start": 13,
+          "end": 16,
+          "senseId": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "t03-6",
+          "term": "window",
+          "start": 17,
+          "end": 23,
+          "senseId": "window",
+          "lemma": "window",
+          "translation": "janela",
+          "meaning": "Abertura pela qual se vê a paisagem.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t03-7",
+          "term": "she",
+          "start": 26,
+          "end": 29,
+          "senseId": "she",
+          "lemma": "she",
+          "translation": "ela",
+          "meaning": "Pronome que retoma a garota.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t03-8",
+          "term": "said",
+          "start": 30,
+          "end": 34,
+          "senseId": "said-spoke",
+          "lemma": "say",
+          "translation": "disse",
+          "meaning": "Passado de say. Apresenta a fala da garota.",
+          "kind": "verbo"
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "en": "The tracks crossed a river.",
+      "pt": "Os trilhos atravessavam um rio.",
+      "annotations": [
+        {
+          "id": "t04-1",
+          "term": "The",
+          "start": 0,
+          "end": 3,
+          "senseId": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "t04-2",
+          "term": "tracks",
+          "start": 4,
+          "end": 10,
+          "senseId": "tracks",
+          "lemma": "track",
+          "translation": "trilhos",
+          "meaning": "Barras de metal que guiam o trem.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t04-3",
+          "term": "crossed",
+          "start": 11,
+          "end": 18,
+          "senseId": "crossed",
+          "lemma": "cross",
+          "translation": "atravessavam",
+          "meaning": "Passado de cross. Os trilhos iam de uma margem a outra.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t04-4",
+          "term": "a",
+          "start": 19,
+          "end": 20,
+          "senseId": "a",
+          "lemma": "a",
+          "translation": "um, uma",
+          "meaning": "Artigo indefinido que apresenta algo ou alguém.",
+          "kind": "artigo"
+        },
+        {
+          "id": "t04-5",
+          "term": "river",
+          "start": 21,
+          "end": 26,
+          "senseId": "river",
+          "lemma": "river",
+          "translation": "rio",
+          "meaning": "Curso de água que passa sob o trem.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "en": "For a moment, our boat sailed beside the moon.",
+      "pt": "Por um instante, nosso barco navegou ao lado da lua.",
+      "annotations": [
+        {
+          "id": "t05-1",
+          "term": "For",
+          "start": 0,
+          "end": 3,
+          "senseId": "for-duration",
+          "lemma": "for",
+          "translation": "por",
+          "meaning": "Introduz a duração de um acontecimento.",
+          "kind": "preposição"
+        },
+        {
+          "id": "t05-2",
+          "term": "For a moment",
+          "start": 0,
+          "end": 12,
+          "senseId": "for-a-moment",
+          "lemma": "for a moment",
+          "translation": "por um instante",
+          "meaning": "Expressa que algo durou pouco.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t05-3",
+          "term": "a",
+          "start": 4,
+          "end": 5,
+          "senseId": "a",
+          "lemma": "a",
+          "translation": "um, uma",
+          "meaning": "Artigo indefinido que apresenta algo ou alguém.",
+          "kind": "artigo"
+        },
+        {
+          "id": "t05-4",
+          "term": "moment",
+          "start": 6,
+          "end": 12,
+          "senseId": "moment",
+          "lemma": "moment",
+          "translation": "instante",
+          "meaning": "Intervalo muito breve de tempo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t05-5",
+          "term": "our",
+          "start": 14,
+          "end": 17,
+          "senseId": "our",
+          "lemma": "our",
+          "translation": "nosso",
+          "meaning": "Inclui a pessoa que conta a história e a garota.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t05-6",
+          "term": "boat",
+          "start": 18,
+          "end": 22,
+          "senseId": "boat",
+          "lemma": "boat",
+          "translation": "barco",
+          "meaning": "Pequena embarcação, aqui feita de papel.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t05-7",
+          "term": "sailed",
+          "start": 23,
+          "end": 29,
+          "senseId": "sailed",
+          "lemma": "sail",
+          "translation": "navegou",
+          "meaning": "Passado de sail. Aqui descreve o movimento imaginado do reflexo do barco.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t05-8",
+          "term": "beside",
+          "start": 30,
+          "end": 36,
+          "senseId": "beside",
+          "lemma": "beside",
+          "translation": "ao lado de",
+          "meaning": "Indica que duas coisas parecem próximas.",
+          "kind": "preposição"
+        },
+        {
+          "id": "t05-9",
+          "term": "the",
+          "start": 37,
+          "end": 40,
+          "senseId": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "t05-10",
+          "term": "moon",
+          "start": 41,
+          "end": 45,
+          "senseId": "moon",
+          "lemma": "moon",
+          "translation": "lua",
+          "meaning": "A imagem da Lua vista da janela.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "en": "Then the tunnel swallowed them both.",
+      "pt": "Então o túnel engoliu os dois.",
+      "annotations": [
+        {
+          "id": "t06-1",
+          "term": "Then",
+          "start": 0,
+          "end": 4,
+          "senseId": "then",
+          "lemma": "then",
+          "translation": "então",
+          "meaning": "Indica o que aconteceu em seguida.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "t06-2",
+          "term": "the",
+          "start": 5,
+          "end": 8,
+          "senseId": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "t06-3",
+          "term": "tunnel",
+          "start": 9,
+          "end": 15,
+          "senseId": "tunnel",
+          "lemma": "tunnel",
+          "translation": "túnel",
+          "meaning": "Passagem coberta por onde o trem entra.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t06-4",
+          "term": "swallowed",
+          "start": 16,
+          "end": 25,
+          "senseId": "swallowed",
+          "lemma": "swallow",
+          "translation": "engoliu",
+          "meaning": "Passado de swallow. Em sentido figurado, a escuridão fez os dois sumirem.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t06-5",
+          "term": "them",
+          "start": 26,
+          "end": 30,
+          "senseId": "them",
+          "lemma": "them",
+          "translation": "os",
+          "meaning": "Retoma o barco e a lua, que deixaram de ser vistos.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t06-6",
+          "term": "them both",
+          "start": 26,
+          "end": 35,
+          "senseId": "them-both",
+          "lemma": "them both",
+          "translation": "os dois",
+          "meaning": "Retoma em conjunto os dois elementos da frase anterior.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t06-7",
+          "term": "both",
+          "start": 31,
+          "end": 35,
+          "senseId": "both",
+          "lemma": "both",
+          "translation": "ambos",
+          "meaning": "Enfatiza que os dois desapareceram.",
+          "kind": "pronome"
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "en": "At the next stop, she handed me a paper star.",
+      "pt": "Na parada seguinte, ela me entregou uma estrela de papel.",
+      "annotations": [
+        {
+          "id": "t07-1",
+          "term": "At",
+          "start": 0,
+          "end": 2,
+          "senseId": "at",
+          "lemma": "at",
+          "translation": "em",
+          "meaning": "Indica o lugar em que ocorre a ação.",
+          "kind": "preposição"
+        },
+        {
+          "id": "t07-2",
+          "term": "the",
+          "start": 3,
+          "end": 6,
+          "senseId": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "t07-3",
+          "term": "next",
+          "start": 7,
+          "end": 11,
+          "senseId": "next-following",
+          "lemma": "next",
+          "translation": "próxima",
+          "meaning": "A primeira parada que viria a seguir.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "t07-4",
+          "term": "stop",
+          "start": 12,
+          "end": 16,
+          "senseId": "stop",
+          "lemma": "stop",
+          "translation": "parada",
+          "meaning": "Lugar em que o trem para para receber ou deixar passageiros.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t07-5",
+          "term": "she",
+          "start": 18,
+          "end": 21,
+          "senseId": "she",
+          "lemma": "she",
+          "translation": "ela",
+          "meaning": "Pronome que retoma a garota.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t07-6",
+          "term": "handed",
+          "start": 22,
+          "end": 28,
+          "senseId": "handed",
+          "lemma": "hand",
+          "translation": "entregou",
+          "meaning": "Passado de hand. Passou algo diretamente para as mãos de alguém.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t07-7",
+          "term": "me",
+          "start": 29,
+          "end": 31,
+          "senseId": "me",
+          "lemma": "me",
+          "translation": "me",
+          "meaning": "Aqui indica quem recebeu o presente.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t07-8",
+          "term": "a",
+          "start": 32,
+          "end": 33,
+          "senseId": "a",
+          "lemma": "a",
+          "translation": "um, uma",
+          "meaning": "Artigo indefinido que apresenta algo ou alguém.",
+          "kind": "artigo"
+        },
+        {
+          "id": "t07-9",
+          "term": "paper",
+          "start": 34,
+          "end": 39,
+          "senseId": "paper",
+          "lemma": "paper",
+          "translation": "de papel",
+          "meaning": "Indica o material de que o objeto é feito.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t07-10",
+          "term": "paper star",
+          "start": 34,
+          "end": 44,
+          "senseId": "paper-star",
+          "lemma": "paper star",
+          "translation": "estrela de papel",
+          "meaning": "Dobradura que imita uma estrela.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t07-11",
+          "term": "star",
+          "start": 40,
+          "end": 44,
+          "senseId": "star",
+          "lemma": "star",
+          "translation": "estrela",
+          "meaning": "Uma dobradura em forma de estrela.",
+          "kind": "substantivo"
+        }
+      ]
+    }
+  ]
+}

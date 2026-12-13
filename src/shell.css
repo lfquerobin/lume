@@ -1,0 +1,70 @@
+main:focus {
+  outline: none;
+}
+nav button {
+  position: relative;
+}
+nav [data-count] {
+  background: #6845c1;
+  color: white;
+  font-size: 11px;
+  min-width: 19px;
+  border-radius: 20px;
+  padding: 1px 4px;
+}
+#preferences {
+  overscroll-behavior: contain;
+}
+#preferences h2 {
+  font-size: 25px;
+  margin: 0;
+}
+#preferences select {
+  padding: 8px;
+}
+#preferences button {
+  min-height: 42px;
+}
+#preferences .backup-item {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  justify-content: start;
+  text-align: left;
+}
+#preferences .error {
+  color: var(--accent);
+  margin: 10px 0;
+}
+#preferences [role='status']:empty {
+  display: none;
+}
+#preferences [role='status'] {
+  margin-top: 12px;
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+#toast {
+  pointer-events: none;
+}
+@media (max-width: 800px) {
+  nav [data-count] {
+    position: absolute;
+    top: 0;
+    right: 8%;
+  }
+  header > div:not(.bar) {
+    padding-top: env(safe-area-inset-top);
+    height: calc(56px + env(safe-area-inset-top));
+  }
+}
+@media (max-width: 360px) {
+  nav button {
+    font-size: 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
