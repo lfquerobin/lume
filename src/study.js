@@ -1,4 +1,6 @@
 import { fsrs, FSRSVersion, createEmptyCard, State, Rating } from 'ts-fsrs'
+import { canonicalSense, cardForExample, hasSource } from './senses.js'
+import { normalizeAnswer as normalized, tokens } from './text.js'
 
 export const config = {
   request_retention: 0.9,
@@ -24,17 +26,17 @@ const day = (t) => {
 const midnight = (t) => new Date(t).setHours(24, 0, 0, 0)
 const direction = (reverse) => (reverse ? 'production' : 'comprehension')
 const current = (c) => c.examples[c.primary]
-const normalized = (x) => x.toLowerCase().replace(/[‘’]/g, "'").replace(/\s+/g, ' ').trim()
 const sameSource = (a, b) => a.bookId === b.bookId && a.sentenceId === b.sentenceId
 const getCard = (s, id) => s.cards.find((c) => c.senseId === id)
-export const hasSense = (s, id) => !!getCard(s, id)
+export const hasSense = (s, id) =>
+  s.cards.some((c) => canonicalSense(c.senseId) === canonicalSense(id))
 
 export function addExample(s, e, now = Date.now()) {
-  let c = getCard(s, e.senseId)
-  if (c?.examples.some((v) => sameSource(v, e))) return false
+  let c = cardForExample(s.cards, e)
+  if (c && hasSource(c, e)) return false
   if (!c) {
     c = {
-      senseId: e.senseId,
+      senseId: canonicalSense(e.senseId),
       examples: [],
       primary: 0,
       note: '',
@@ -45,12 +47,12 @@ export function addExample(s, e, now = Date.now()) {
     }
     s.cards.push(c)
   }
-  c.examples.push(asJSON(e))
+  c.examples.push(asJSON({ ...e, senseId: c.senseId }))
   return true
 }
 
 export function undoExample(s, e) {
-  const c = getCard(s, e.senseId)
+  const c = cardForExample(s.cards, e)
   const i = c?.examples.findIndex((v) => sameSource(v, e))
   if (!c || i < 0 || (c.examples.length === 1 && c.comprehension.reps)) return false
   c.examples.splice(i, 1)
@@ -263,6 +265,29 @@ const shuffled = (arr) => {
   }
   return arr
 }
+const practiceSize = 6
+export function practiceExamples(cards, pool) {
+  const seen = new Set()
+  const examples = []
+  for (const card of shuffled(cards.filter((c) => !c.paused))) {
+    const id = canonicalSense(card.senseId)
+    if (seen.has(id)) continue
+    seen.add(id)
+    examples.push({ e: current(card), note: card.note })
+    if (examples.length === practiceSize) return examples
+  }
+  // Each sense gets one chance, even if a chorus repeats it many times.
+  for (const card of cards) seen.add(canonicalSense(card.senseId))
+  const library = new Map()
+  for (const e of pool) {
+    const id = canonicalSense(e.senseId)
+    if (!seen.has(id) && !library.has(id)) library.set(id, e)
+  }
+  for (const e of shuffled([...library.values()]).slice(0, practiceSize - examples.length))
+    examples.push({ e })
+  return examples
+}
+
 const reviewAt = (t) => {
   if (!Number.isFinite(t)) return 'Sem previsão'
   if (t <= Date.now()) return 'Agora'
@@ -273,92 +298,44 @@ const reviewAt = (t) => {
     minute: '2-digit',
   })
 }
-export function maskAnswer(e) {
-  const escaped = e.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/['’]/g, "['’]")
-  return e.en.replace(new RegExp('(?<![a-z])' + escaped + '(?![a-z])', 'gi'), '_____')
-}
-// Keep distractors in the same tense and semantic category for introductory exercises.
-const distractors = new Map([
-  [
-    'had collapsed',
-    [
-      ['had stumbled', 'had recovered', 'had vanished'],
-      ['havia tropeçado', 'havia se recuperado', 'havia sumido'],
-    ],
-  ],
-  [
-    'collapsed',
-    [
-      ['stumbled', 'recovered', 'vanished'],
-      ['tropeçou', 'se recuperou', 'sumiu'],
-    ],
-  ],
-  [
-    'strength',
-    [
-      ['breath', 'voice', 'balance'],
-      ['respiração', 'voz', 'equilíbrio'],
-    ],
-  ],
-  [
-    'cheek',
-    [
-      ['neck', 'forehead', 'shoulder'],
-      ['pescoço', 'testa', 'ombro'],
-    ],
-  ],
-  [
-    'excruciating',
-    [
-      ['unusual', 'pleasant', 'distant'],
-      ['incomum', 'agradável', 'distante'],
-    ],
-  ],
-  [
-    'ripples',
-    [
-      ['circles', 'shadows', 'cracks'],
-      ['círculos', 'sombras', 'rachaduras'],
-    ],
-  ],
-  [
-    'safety',
-    [
-      ['return', 'voice', 'future'],
-      ['volta', 'voz', 'futuro'],
-    ],
-  ],
-  [
-    'got on',
-    [
-      ['ran to', 'got off', 'missed'],
-      ['corri até', 'desembarquei', 'perdi'],
-    ],
-  ],
-  [
-    'paper boat',
-    [
-      ['paper plane', 'paper flower', 'paper hat'],
-      ['avião de papel', 'flor de papel', 'chapéu de papel'],
-    ],
-  ],
-])
-function alternatives(pool, e, reverse) {
-  const field = reverse ? 'term' : 'translation'
-  const options = [e[field]]
-  const authored = distractors.get(normalized(e.term))?.[reverse ? 0 : 1]
-  if (authored && !authored.some((x) => normalized(x) === normalized(e[field])))
-    return shuffled([...options, ...authored])
-  const type = (a) => (a.term.includes(' ') ? 'phrase' : a.kind)
-  const candidates = shuffled(pool.filter((a) => a.senseId !== e.senseId))
-  candidates.sort((a, b) => Number(type(b) === type(e)) - Number(type(a) === type(e)))
-  for (const a of candidates) {
-    if (options.length >= 4) break
-    if (options.some((v) => normalized(a[field]) === normalized(v))) continue
-    if (!reverse && normalized(e.term) === normalized(a.term)) continue
-    options.push(a[field])
+export function maskAnswer({ en, term }) {
+  const words = tokens(en)
+  const count = tokens(term).length
+  if (!count) return en
+  const answer = normalized(term)
+  let output = '',
+    cursor = 0
+  // Compare trechos completos. Só o original fornece posições para o recorte.
+  for (let i = 0; i + count <= words.length; i++) {
+    const start = words[i].index
+    const last = words[i + count - 1]
+    const end = last.index + last[0].length
+    if (normalized(en.slice(start, end)) !== answer) continue
+    if (start >= cursor) output += en.slice(cursor, start) + '_____'
+    cursor = end
   }
-  return shuffled(options)
+  return output + en.slice(cursor)
+}
+// Draw alternatives from the library, preferring the same grammatical class.
+export function alternatives(pool, e, reverse) {
+  const field = reverse ? 'term' : 'translation'
+  const cue = reverse ? 'translation' : 'term'
+  const prompt = normalized(e[cue])
+  const answer = normalized(e[field])
+  const sense = canonicalSense(e.senseId)
+  const type = (a) => (/\s/.test(a.term) ? 'phrase' : a.kind)
+  const choices = new Map()
+  const candidates = shuffled(pool.slice())
+  for (const sameType of [true, false]) {
+    for (const a of candidates) {
+      if ((type(a) === type(e)) !== sameType || canonicalSense(a.senseId) === sense) continue
+      const value = normalized(a[field])
+      if (value === answer || choices.has(value) || normalized(a[cue]) === prompt) continue
+      choices.set(value, a[field])
+      if (choices.size === 3) return shuffled([e[field], ...choices.values()])
+    }
+  }
+  return shuffled([e[field], ...choices.values()])
 }
 
 export function renderStudy(ctx) {
@@ -504,7 +481,7 @@ export function renderStudy(ctx) {
 
   function createTask(q, selected) {
     const c = q && getCard(s, q.senseId)
-    const e = free ? free[session.length % free.length] : current(c)
+    const { e, note } = free ? free[session.length % free.length] : { e: current(c), note: c.note }
     const sequence = free
       ? s.production
         ? ['choice', 'gap', 'write', 'flip']
@@ -529,7 +506,7 @@ export function renderStudy(ctx) {
       revealed: false,
       result: null,
       given: '',
-      note: c?.note,
+      note,
     }
   }
   function modes(selected, locked) {
@@ -572,7 +549,7 @@ export function renderStudy(ctx) {
           body +
           button(
             'advance',
-            session.length === (free ? 6 : 20) ? 'Ver resultado' : 'Continuar',
+            session.length === (free ? practiceSize : 20) ? 'Ver resultado' : 'Continuar',
             'primary full',
           )
         )
@@ -592,7 +569,7 @@ export function renderStudy(ctx) {
   function review() {
     clearTimeout(timer)
     const agenda = schedule(s),
-      limit = free ? 6 : 20
+      limit = free ? practiceSize : 20
     const preferred = free ? practiceMode : s.mode
     const selected =
       !s.production && ['write', 'gap'].includes(preferred) ? 'mix' : preferred || 'mix'
@@ -602,7 +579,8 @@ export function renderStudy(ctx) {
         selected === 'flip' ||
         (selected === 'choice' ? !q.reverse : q.reverse),
     )
-    if (!quiz && session.length < limit && (free || next)) quiz = createTask(next, selected)
+    if (!quiz && session.length < limit && (free || next))
+      quiz = createTask(free ? undefined : next, selected)
     const n = session.length,
       score = session.filter((a) => a.good).length
     const first = session.filter(
@@ -631,10 +609,10 @@ export function renderStudy(ctx) {
         body += `<p>Próxima revisão em ${reviewAt(agenda.next)}.</p>`
       if (!free && !n)
         body += `<p class="muted">${s.cards.some((c) => !c.paused) ? 'Pratique sem alterar a agenda.' : 'Marque uma palavra no leitor ou pratique com exemplos da biblioteca.'}</p>`
-      if (free || pool.length || s.cards.some((c) => !c.paused))
+      if (free || s.cards.some((c) => !c.paused) || pool.some((e) => !hasSense(s, e.senseId)))
         body += button(
           'practice',
-          free ? 'Praticar novamente' : 'Treino livre · 6 exercícios',
+          free ? 'Praticar novamente' : `Treino livre · ${practiceSize} exercícios`,
           (count ? 'outline' : 'primary') + ' full tall',
           'cards',
         )
@@ -645,7 +623,7 @@ export function renderStudy(ctx) {
     wrap.innerHTML =
       top(
         'Revisão',
-        `<small>${free ? 'Livre · ' + Math.min(6, n + (quiz?.result === null ? 1 : 0)) + '/6' : n + ' respostas · ' + score + ' acertos'}</small>`,
+        `<small>${free ? 'Livre · ' + Math.min(limit, n + (quiz?.result === null ? 1 : 0)) + '/' + limit : n + ' respostas · ' + score + ' acertos'}</small>`,
       ) +
       modes(selected, quiz?.revealed) +
       `<section class="panel study-quiz">${body}</section><div class="study-foot">
@@ -745,16 +723,8 @@ export function renderStudy(ctx) {
       case 'practice':
         if (!free) practiceMode = s.mode
         reset()
-        free = shuffled(s.cards.filter((c) => !c.paused).map(current))
-        if (!free.length) {
-          const selected = ['collapsed', 'strength', 'cheek', 'excruciating', 'ripples', 'safety']
-          free = shuffled(selected.map((k) => pool.find((a) => a.senseId === k)).filter(Boolean))
-          if (!free.length) free = shuffled(pool.slice())
-          if (!free.length) {
-            free = null
-            return
-          }
-        }
+        free = practiceExamples(s.cards, pool)
+        if (!free.length) free = null
         break
       case 'leave':
         reset()

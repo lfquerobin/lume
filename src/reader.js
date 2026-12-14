@@ -1,3 +1,5 @@
+import { cardForExample, hasSource } from './senses.js'
+
 function landscape() {
   let seed = 291192,
     r = () => (seed = (seed * 16807) % 2147483647) / 2147483647,
@@ -381,8 +383,8 @@ function renderReader(ctx) {
       side.innerHTML = `<div class="panel">${head}<p class="muted">Toque em uma palavra para consultar seu significado, ouvir a pronúncia e adicionar ao treino.</p></div>`
       return
     }
-    const card = state.cards.find((c) => c.senseId === w.senseId)
-    const saved = card?.examples.some((e) => e.bookId === w.bookId && e.sentenceId === w.sentenceId)
+    const card = cardForExample(state.cards, w)
+    const saved = card && hasSource(card, w)
     const choices = variants
       .map(
         (v, i) =>
@@ -531,9 +533,8 @@ function renderReader(ctx) {
   const initial =
     !mobile.matches &&
     (selected ||
-      (index === 0
-        ? words.find((w) => w.term === 'collapsed') || phrases[0] || words[0]
-        : words.find((w) => w.sentenceId === rows[index].id)))
+      phrases.find((w) => w.sentenceId === rows[index].id) ||
+      words.find((w) => w.sentenceId === rows[index].id))
   consult(initial || null)
   if (selected && mobile.matches)
     buttons.forEach((btn, i) => btn.classList.toggle('selected', contains(selected, words[i])))

@@ -134,7 +134,10 @@ if (!existsSync(ks)) {
     'CN=Lume Android',
   )
 }
-const out = resolve('Lume-1.0.0.apk')
+const { version } = JSON.parse(readFileSync('package.json', 'utf8'))
+if (!readFileSync('android/AndroidManifest.xml', 'utf8').includes(`android:versionName="${version}"`))
+  throw Error('Versão do manifesto diferente da versão do pacote')
+const out = resolve(`Lume-${version}.apk`)
 const signer = (...args) => java('-jar', join(tools, 'lib', 'apksigner.jar'), ...args)
 signer(
   'sign',

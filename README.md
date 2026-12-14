@@ -1,6 +1,6 @@
 # Lume
 
-[Baixar o APK para Android](https://github.com/lfquerobin/lume/releases/latest) · [Instalação e créditos](android/README.md)
+[Baixar APK 1.0.1 para Android](https://github.com/lfquerobin/lume/releases/download/v1.0.1/Lume-1.0.1.apk) · [Instalação e créditos](android/README.md) · [Histórico de mudanças](CHANGELOG.md) · [Todas as versões](https://github.com/lfquerobin/lume/releases)
 
 Leitor bilíngue com biblioteca offline, dicionário contextual, pronúncia local e revisão por repetição espaçada. [Abrir o Lume](https://lfquerobin.github.io/lume/).
 
@@ -15,7 +15,9 @@ A página HTML da pasta dist precisa ser servida por HTTP local ou HTTPS. Abrir 
 ## Estudar e proteger os dados
 
 - O FSRS usa retenção de 90%, uma etapa de 10 minutos e a hora real da resposta. A cota inicial é de 10 cartões novos por dia local. Ajuste em Configurações. Os dados ficam no IndexedDB do navegador.
-- O primeiro treino mede compreensão. Dois acertos em dias diferentes habilitam produção a partir do dia seguinte. Produção e compreensão têm agendas próprias. As alternativas são geradas localmente a partir do catálogo e de exemplos preparados. Escrita pede a forma do trecho, com normalização de caixa, espaços e apóstrofo.
+- O primeiro treino mede compreensão. Dois acertos em dias diferentes habilitam produção a partir do dia seguinte. Produção e compreensão têm agendas próprias. O treino livre prioriza cartões ativos e completa a seleção com sentidos da biblioteca. As alternativas são geradas localmente e priorizam a mesma classe gramatical.
+- A escrita pede a forma do trecho. A comparação aceita variações de maiúsculas, espaços, apóstrofos, hífens tipográficos e algumas letras cirílicas visualmente iguais às latinas em palavras de alfabeto misto. O leitor preserva a grafia original.
+- [Equivalências revisadas](src/senses.js) permitem adicionar exemplos de um mesmo sentido a um cartão existente. Se já houver dois cartões equivalentes, cada um mantém seus exemplos, notas, pausas, histórico e datas de revisão. Para um novo exemplo, o cartão com o ID exato tem preferência.
 - Em **Configurações → Backup e restauração**, exporte um JSON ou use o compartilhamento do celular para enviá-lo ao Drive quando disponível. Para restaurar, abra o app no dispositivo de destino e escolha **Importar JSON**. A substituição exige confirmação e guarda o estado anterior. O arquivo é legível, mantenha-o privado. O checksum verifica a integridade, sem atestar a origem. Importe apenas cópias confiáveis.
 - O backup inclui o progresso e os exemplos estudados. Guarde os textos pessoais originais separadamente. A exclusão de dados do navegador pode apagar o banco local. Evite estudar em duas janelas simultâneas.
 - Para levar um texto anotado a outro aparelho sem distribuí-lo publicamente, transfira de forma privada seu arquivo JSON e escolha **Configurações → Textos pessoais → Escolher arquivo JSON** na instalação de destino. Os materiais pessoais não são enviados ao GitHub.
@@ -37,8 +39,10 @@ Defina apenas o ID público na variável de repositório **VITE_GOOGLE_CLIENT_ID
 
 ## Adicionar textos e testar
 
-Use `content/Contos/paper-boat.json` como referência de formato. Cada texto tem um ID estável, revisão inteira crescente e frases anotadas. As posições são intervalos UTF-16 com fim exclusivo. Reutilize o senseId apenas para o mesmo significado. A validação do catálogo ocorre antes da compilação.
+Siga o [guia de preparação e revisão de textos](AGENTS.md) e use [A Paper Boat](content/Contos/paper-boat.json) como modelo. O catálogo lê os arquivos JSON de todas as subpastas de `content/`. Para uma nova obra pessoal, use `content/Local/<obra>/<id>.json` com `permission: "local"`. Essa pasta é ignorada pelo Git.
 
+- `npm run catalog` valida os textos e gera o catálogo. A qualidade das traduções e o uso de cada `senseId` exigem revisão contextual.
+- `npm run audit:content` verifica também os arquivos locais e aponta grafias suspeitas, variações de contrações, expressões sobrepostas e possíveis conflitos entre sentidos e lemas. Os avisos pedem revisão humana e não alteram os textos. Erros estruturais ou de codificação UTF-8 inválida fazem o comando falhar.
 - `npm run dev` abre o servidor de desenvolvimento, sem service worker.
 - `npm run build` valida e compila o catálogo, os recursos e o service worker.
 - `npm test` exercita a agenda, a persistência, o backup, o catálogo e o Drive com respostas simuladas.

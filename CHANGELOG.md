@@ -1,0 +1,16 @@
+# Histórico de mudanças do Lume
+
+## 1.0.1 · 14 de dezembro de 2026
+
+### Leitura e treino
+
+- O leitor abre a consulta no parágrafo atual. O treino livre prioriza cartões ativos, respeita pausas e completa os seis exercícios com exemplos da biblioteca.
+- As respostas e a busca no vocabulário reconhecem variações de caixa, espaços, apóstrofos, hífens e algumas letras cirílicas semelhantes às latinas em palavras de alfabeto misto. A grafia original permanece visível.
+- As lacunas respeitam os limites de palavras, contrações, compostos com hífen e percentuais. Ocultar `I` preserva `I'm`.
+- Novos exemplos de sentidos equivalentes podem usar um cartão já existente. Quando ambos os cartões têm histórico, cada um conserva sua agenda, seus exemplos e suas notas.
+
+### Catálogo e Android
+
+- O comando `npm run audit:content` aponta grafias suspeitas, contrações, expressões sobrepostas e possíveis conflitos de vocabulário para revisão humana.
+- O [APK 1.0.1](android/README.md) inclui *Navigating* com 52 versos anotados, além de *A Paper Boat* e do prólogo de *Re:Zero*. O README e o guia Android apontam diretamente para o APK publicado. O catálogo web permanece com um texto.
+- O código de versão do Android passou de 1 para 2. O identificador e o certificado de assinatura foram mantidos. O teste de atualização simulada comparou cartões e revisões antes e depois da troca de versão.

@@ -1,6 +1,6 @@
 {
   "name": "lume-reader",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "scripts": {
@@ -8,6 +8,7 @@
     "start": "npm run build && vite preview --host 127.0.0.1 --port 4174 --strictPort",
     "test:browser": "node tests/browser.mjs",
     "catalog": "node scripts/catalog.mjs",
+    "audit:content": "node scripts/audit-content.mjs",
     "dev": "npm run catalog && vite --base ./",
     "build": "npm run catalog && vite build --base ./ && node scripts/sw.mjs",
     "preview": "vite preview",

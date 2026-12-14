@@ -1,4 +1,5 @@
 import { openDB } from 'idb'
+import { tokens } from './text.js'
 
 const schema = 1
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
@@ -39,9 +40,9 @@ export function validateBook(book) {
     unique(sentenceIds, sentence.id, id)
     const where = id + '/' + sentence.id
     ensure(Array.isArray(annotations), where + ' · anotações ausentes')
-    const tokens = [...en.matchAll(/[\p{L}]+(?:[’'-][\p{L}]+)*|\d+%?/gu)]
-    const starts = new Set(tokens.map((t) => t.index)),
-      ends = new Set(tokens.map((t) => t.index + t[0].length))
+    const words = tokens(en)
+    const starts = new Set(words.map((t) => t.index)),
+      ends = new Set(words.map((t) => t.index + t[0].length))
     const spans = new Set()
     for (const a of annotations) {
       fields(
@@ -60,7 +61,7 @@ export function validateBook(book) {
       )
       unique(spans, a.start + ':' + a.end, where + ' · trecho')
     }
-    for (const token of tokens) {
+    for (const token of words) {
       ensure(
         spans.has(token.index + ':' + (token.index + token[0].length)),
         where + ' · falta anotar ' + token[0],
