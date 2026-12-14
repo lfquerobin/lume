@@ -1,0 +1,3753 @@
+{
+  "id": "navigating",
+  "title": "Navigating",
+  "folder": "Twenty One Pilots",
+  "author": "Paul Meany e Tyler Joseph",
+  "source": "https://genius.com/Twenty-one-pilots-navigating-lyrics",
+  "published": "2024-05-24",
+  "permission": "public",
+  "revision": 2,
+  "sentences": [
+    {
+      "id": "t01",
+      "en": "(Eh-oh, eh-oh, eh-oh)",
+      "pt": "(Ê-ô, ê-ô, ê-ô)",
+      "annotations": [
+        {
+          "id": "t01-1",
+          "term": "Eh-oh",
+          "start": 1,
+          "end": 6,
+          "senseId": "eh-oh",
+          "lemma": "eh-oh",
+          "translation": "ê-ô",
+          "meaning": "Vocalização que marca o ritmo da abertura sem formar uma frase.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t01-2",
+          "term": "eh-oh",
+          "start": 8,
+          "end": 13,
+          "senseId": "eh-oh",
+          "lemma": "eh-oh",
+          "translation": "ê-ô",
+          "meaning": "Vocalização que marca o ritmo da abertura sem formar uma frase.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t01-3",
+          "term": "eh-oh",
+          "start": 15,
+          "end": 20,
+          "senseId": "eh-oh",
+          "lemma": "eh-oh",
+          "translation": "ê-ô",
+          "meaning": "Vocalização que marca o ritmo da abertura sem formar uma frase.",
+          "kind": "interjeição"
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "en": "Eh-oh, eh-oh, eh-oh-oh",
+      "pt": "Ê-ô, ê-ô, ê-ô-ô",
+      "annotations": [
+        {
+          "id": "t02-1",
+          "term": "Eh-oh",
+          "start": 0,
+          "end": 5,
+          "senseId": "eh-oh",
+          "lemma": "eh-oh",
+          "translation": "ê-ô",
+          "meaning": "Vocalização que marca o ritmo da abertura sem formar uma frase.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t02-2",
+          "term": "eh-oh",
+          "start": 7,
+          "end": 12,
+          "senseId": "eh-oh",
+          "lemma": "eh-oh",
+          "translation": "ê-ô",
+          "meaning": "Vocalização que marca o ritmo da abertura sem formar uma frase.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t02-3",
+          "term": "eh-oh-oh",
+          "start": 14,
+          "end": 22,
+          "senseId": "eh-oh-oh",
+          "lemma": "eh-oh-oh",
+          "translation": "ê-ô-ô",
+          "meaning": "A sílaba extra prolonga o canto no fim do verso.",
+          "kind": "interjeição"
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "en": "(Eh-oh, eh-oh, eh-oh)",
+      "pt": "(Ê-ô, ê-ô, ê-ô)",
+      "annotations": [
+        {
+          "id": "t03-1",
+          "term": "Eh-oh",
+          "start": 1,
+          "end": 6,
+          "senseId": "eh-oh",
+          "lemma": "eh-oh",
+          "translation": "ê-ô",
+          "meaning": "Vocalização que marca o ritmo da abertura sem formar uma frase.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t03-2",
+          "term": "eh-oh",
+          "start": 8,
+          "end": 13,
+          "senseId": "eh-oh",
+          "lemma": "eh-oh",
+          "translation": "ê-ô",
+          "meaning": "Vocalização que marca o ritmo da abertura sem formar uma frase.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t03-3",
+          "term": "eh-oh",
+          "start": 15,
+          "end": 20,
+          "senseId": "eh-oh",
+          "lemma": "eh-oh",
+          "translation": "ê-ô",
+          "meaning": "Vocalização que marca o ritmo da abertura sem formar uma frase.",
+          "kind": "interjeição"
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "en": "(Eh-oh, eh-oh, eh-oh-oh)",
+      "pt": "(Ê-ô, ê-ô, ê-ô-ô)",
+      "annotations": [
+        {
+          "id": "t04-1",
+          "term": "Eh-oh",
+          "start": 1,
+          "end": 6,
+          "senseId": "eh-oh",
+          "lemma": "eh-oh",
+          "translation": "ê-ô",
+          "meaning": "Vocalização que marca o ritmo da abertura sem formar uma frase.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t04-2",
+          "term": "eh-oh",
+          "start": 8,
+          "end": 13,
+          "senseId": "eh-oh",
+          "lemma": "eh-oh",
+          "translation": "ê-ô",
+          "meaning": "Vocalização que marca o ritmo da abertura sem formar uma frase.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t04-3",
+          "term": "eh-oh-oh",
+          "start": 15,
+          "end": 23,
+          "senseId": "eh-oh-oh",
+          "lemma": "eh-oh-oh",
+          "translation": "ê-ô-ô",
+          "meaning": "A sílaba extra prolonga o canto no fim do verso.",
+          "kind": "interjeição"
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "en": "(Eh-oh, eh-oh, eh-oh)",
+      "pt": "(Ê-ô, ê-ô, ê-ô)",
+      "annotations": [
+        {
+          "id": "t05-1",
+          "term": "Eh-oh",
+          "start": 1,
+          "end": 6,
+          "senseId": "eh-oh",
+          "lemma": "eh-oh",
+          "translation": "ê-ô",
+          "meaning": "Vocalização que marca o ritmo da abertura sem formar uma frase.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t05-2",
+          "term": "eh-oh",
+          "start": 8,
+          "end": 13,
+          "senseId": "eh-oh",
+          "lemma": "eh-oh",
+          "translation": "ê-ô",
+          "meaning": "Vocalização que marca o ritmo da abertura sem formar uma frase.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t05-3",
+          "term": "eh-oh",
+          "start": 15,
+          "end": 20,
+          "senseId": "eh-oh",
+          "lemma": "eh-oh",
+          "translation": "ê-ô",
+          "meaning": "Vocalização que marca o ritmo da abertura sem formar uma frase.",
+          "kind": "interjeição"
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "en": "(Eh-oh, eh-oh, eh-oh-oh)",
+      "pt": "(Ê-ô, ê-ô, ê-ô-ô)",
+      "annotations": [
+        {
+          "id": "t06-1",
+          "term": "Eh-oh",
+          "start": 1,
+          "end": 6,
+          "senseId": "eh-oh",
+          "lemma": "eh-oh",
+          "translation": "ê-ô",
+          "meaning": "Vocalização que marca o ritmo da abertura sem formar uma frase.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t06-2",
+          "term": "eh-oh",
+          "start": 8,
+          "end": 13,
+          "senseId": "eh-oh",
+          "lemma": "eh-oh",
+          "translation": "ê-ô",
+          "meaning": "Vocalização que marca o ritmo da abertura sem formar uma frase.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t06-3",
+          "term": "eh-oh-oh",
+          "start": 15,
+          "end": 23,
+          "senseId": "eh-oh-oh",
+          "lemma": "eh-oh-oh",
+          "translation": "ê-ô-ô",
+          "meaning": "A sílaba extra prolonga o canto no fim do verso.",
+          "kind": "interjeição"
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "en": "My, oh my",
+      "pt": "Nossa, minha nossa!",
+      "annotations": [
+        {
+          "id": "t07-1",
+          "term": "My",
+          "start": 0,
+          "end": 2,
+          "senseId": "my-exclaim",
+          "lemma": "my",
+          "translation": "nossa",
+          "meaning": "Em “my, oh my”, expressa espanto. Aqui não indica posse.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t07-4",
+          "term": "My, oh my",
+          "start": 0,
+          "end": 9,
+          "senseId": "my-oh-my",
+          "lemma": "my, oh my",
+          "translation": "nossa, minha nossa",
+          "meaning": "Exclamação de espanto que se repete ao longo da música.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t07-2",
+          "term": "oh",
+          "start": 4,
+          "end": 6,
+          "senseId": "oh-exclaim",
+          "lemma": "oh",
+          "translation": "ah",
+          "meaning": "Reforça a surpresa entre as duas exclamações.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t07-3",
+          "term": "my",
+          "start": 7,
+          "end": 9,
+          "senseId": "my-exclaim",
+          "lemma": "my",
+          "translation": "nossa",
+          "meaning": "Em “my, oh my”, expressa espanto. Aqui não indica posse.",
+          "kind": "interjeição"
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "en": "Don't know how long it's been",
+      "pt": "Nem sei quanto tempo faz",
+      "annotations": [
+        {
+          "id": "t08-1",
+          "term": "Don't",
+          "start": 0,
+          "end": 5,
+          "senseId": "do-not",
+          "lemma": "do",
+          "translation": "não",
+          "meaning": "“Don’t” reúne do e not para negar know no presente. O sujeito I fica implícito.",
+          "kind": "contração"
+        },
+        {
+          "id": "t08-2",
+          "term": "know",
+          "start": 6,
+          "end": 10,
+          "senseId": "know-information",
+          "lemma": "know",
+          "translation": "saber",
+          "meaning": "Refere-se a saber quanto tempo passou.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t08-3",
+          "term": "how",
+          "start": 11,
+          "end": 14,
+          "senseId": "how-duration",
+          "lemma": "how",
+          "translation": "quanto",
+          "meaning": "Com long, pergunta pela duração.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "t08-7",
+          "term": "how long",
+          "start": 11,
+          "end": 19,
+          "senseId": "how-long-duration",
+          "lemma": "how long",
+          "translation": "quanto tempo",
+          "meaning": "Pergunta pela duração de um intervalo.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t08-4",
+          "term": "long",
+          "start": 15,
+          "end": 19,
+          "senseId": "long-duration",
+          "lemma": "long",
+          "translation": "tempo",
+          "meaning": "Em “how long”, indica que se mede a duração.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "t08-5",
+          "term": "it's",
+          "start": 20,
+          "end": 24,
+          "senseId": "it-has",
+          "lemma": "it",
+          "translation": "faz",
+          "meaning": "“It’s” abrevia it has. O sujeito impessoal it acompanha has been para indicar tempo decorrido.",
+          "kind": "contração"
+        },
+        {
+          "id": "t08-8",
+          "term": "it's been",
+          "start": 20,
+          "end": 29,
+          "senseId": "it-has-been-time",
+          "lemma": "it has been",
+          "translation": "faz",
+          "meaning": "Indica quanto tempo se passou até o presente.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t08-6",
+          "term": "been",
+          "start": 25,
+          "end": 29,
+          "senseId": "be-elapsed",
+          "lemma": "be",
+          "translation": "passou",
+          "meaning": "Particípio de be em “it has been”, que mede o intervalo até agora.",
+          "kind": "verbo"
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "en": "My, oh my",
+      "pt": "Nossa, minha nossa!",
+      "annotations": [
+        {
+          "id": "t09-1",
+          "term": "My",
+          "start": 0,
+          "end": 2,
+          "senseId": "my-exclaim",
+          "lemma": "my",
+          "translation": "nossa",
+          "meaning": "Em “my, oh my”, expressa espanto. Aqui não indica posse.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t09-4",
+          "term": "My, oh my",
+          "start": 0,
+          "end": 9,
+          "senseId": "my-oh-my",
+          "lemma": "my, oh my",
+          "translation": "nossa, minha nossa",
+          "meaning": "Exclamação de espanto que se repete ao longo da música.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t09-2",
+          "term": "oh",
+          "start": 4,
+          "end": 6,
+          "senseId": "oh-exclaim",
+          "lemma": "oh",
+          "translation": "ah",
+          "meaning": "Reforça a surpresa entre as duas exclamações.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t09-3",
+          "term": "my",
+          "start": 7,
+          "end": 9,
+          "senseId": "my-exclaim",
+          "lemma": "my",
+          "translation": "nossa",
+          "meaning": "Em “my, oh my”, expressa espanto. Aqui não indica posse.",
+          "kind": "interjeição"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "en": "I can't seem to turn the page",
+      "pt": "Parece que não consigo virar a página",
+      "annotations": [
+        {
+          "id": "t10-1",
+          "term": "I",
+          "start": 0,
+          "end": 1,
+          "senseId": "i",
+          "lemma": "i",
+          "translation": "eu",
+          "meaning": "Identifica quem canta como sujeito da ação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t10-2",
+          "term": "can't",
+          "start": 2,
+          "end": 7,
+          "senseId": "cannot",
+          "lemma": "can",
+          "translation": "não consigo",
+          "meaning": "“Can’t” é a forma reduzida de cannot. Com seem, expressa dificuldade apesar das tentativas.",
+          "kind": "contração"
+        },
+        {
+          "id": "t10-8",
+          "term": "can't seem to",
+          "start": 2,
+          "end": 15,
+          "senseId": "cannot-seem-to",
+          "lemma": "can’t seem to",
+          "translation": "parece que não consigo",
+          "meaning": "Expressa a frustração de tentar algo sem conseguir.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t10-3",
+          "term": "seem",
+          "start": 8,
+          "end": 12,
+          "senseId": "seemed",
+          "lemma": "seem",
+          "translation": "parecer",
+          "meaning": "Apresenta a dificuldade de seguir em frente como uma impressão.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t10-4",
+          "term": "to",
+          "start": 13,
+          "end": 15,
+          "senseId": "to",
+          "lemma": "to",
+          "translation": "marca do infinitivo",
+          "meaning": "Liga seem ao infinitivo turn.",
+          "kind": "partícula"
+        },
+        {
+          "id": "t10-5",
+          "term": "turn",
+          "start": 16,
+          "end": 20,
+          "senseId": "turn-page",
+          "lemma": "turn",
+          "translation": "virar",
+          "meaning": "A imagem de virar uma página representa deixar uma fase para trás.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t10-9",
+          "term": "turn the page",
+          "start": 16,
+          "end": 29,
+          "senseId": "turn-the-page",
+          "lemma": "turn the page",
+          "translation": "virar a página",
+          "meaning": "Deixar o passado para trás e seguir em frente.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t10-6",
+          "term": "the",
+          "start": 21,
+          "end": 24,
+          "senseId": "the",
+          "lemma": "the",
+          "translation": "a",
+          "meaning": "Determina a página que se tenta virar.",
+          "kind": "artigo"
+        },
+        {
+          "id": "t10-7",
+          "term": "page",
+          "start": 25,
+          "end": 29,
+          "senseId": "page",
+          "lemma": "page",
+          "translation": "página",
+          "meaning": "A página representa uma etapa da vida.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "en": "This haze around my face makes me feel all alone",
+      "pt": "Essa névoa em volta do meu rosto me faz sentir completamente sozinho",
+      "annotations": [
+        {
+          "id": "t11-1",
+          "term": "This",
+          "start": 0,
+          "end": 4,
+          "senseId": "this-p023",
+          "lemma": "this",
+          "translation": "essa",
+          "meaning": "Aponta para a névoa que o cantor percebe ao redor do rosto.",
+          "kind": "determinante"
+        },
+        {
+          "id": "t11-2",
+          "term": "haze",
+          "start": 5,
+          "end": 9,
+          "senseId": "haze",
+          "lemma": "haze",
+          "translation": "névoa",
+          "meaning": "Algo que dificulta a visão e sugere confusão mental.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t11-3",
+          "term": "around",
+          "start": 10,
+          "end": 16,
+          "senseId": "around-surrounding",
+          "lemma": "around",
+          "translation": "em volta de",
+          "meaning": "Situa a névoa ao redor do rosto.",
+          "kind": "preposição"
+        },
+        {
+          "id": "t11-4",
+          "term": "my",
+          "start": 17,
+          "end": 19,
+          "senseId": "my",
+          "lemma": "my",
+          "translation": "meu",
+          "meaning": "Identifica o rosto de quem canta.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t11-5",
+          "term": "face",
+          "start": 20,
+          "end": 24,
+          "senseId": "face",
+          "lemma": "face",
+          "translation": "rosto",
+          "meaning": "Parte da cabeça que a névoa envolve.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t11-6",
+          "term": "makes",
+          "start": 25,
+          "end": 30,
+          "senseId": "made",
+          "lemma": "make",
+          "translation": "faz",
+          "meaning": "No presente, concorda com haze. A construção make someone feel mostra o efeito da névoa.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t11-7",
+          "term": "me",
+          "start": 31,
+          "end": 33,
+          "senseId": "me",
+          "lemma": "me",
+          "translation": "me",
+          "meaning": "É quem sente a solidão provocada pela névoa.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t11-8",
+          "term": "feel",
+          "start": 34,
+          "end": 38,
+          "senseId": "feel",
+          "lemma": "feel",
+          "translation": "sentir",
+          "meaning": "Descreve a experiência emocional de estar só.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t11-9",
+          "term": "all",
+          "start": 39,
+          "end": 42,
+          "senseId": "all-completely",
+          "lemma": "all",
+          "translation": "completamente",
+          "meaning": "Intensifica alone e acentua a solidão.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "t11-11",
+          "term": "all alone",
+          "start": 39,
+          "end": 48,
+          "senseId": "all-alone",
+          "lemma": "all alone",
+          "translation": "completamente sozinho",
+          "meaning": "Realça o sentimento de isolamento.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t11-10",
+          "term": "alone",
+          "start": 43,
+          "end": 48,
+          "senseId": "alone",
+          "lemma": "alone",
+          "translation": "sozinho",
+          "meaning": "Descreve a sensação de estar sem companhia.",
+          "kind": "adjetivo"
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "en": "I know you see me standin' still",
+      "pt": "Sei que você me vê parado",
+      "annotations": [
+        {
+          "id": "t12-1",
+          "term": "I",
+          "start": 0,
+          "end": 1,
+          "senseId": "i",
+          "lemma": "i",
+          "translation": "eu",
+          "meaning": "Identifica quem canta como sujeito da ação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t12-2",
+          "term": "know",
+          "start": 2,
+          "end": 6,
+          "senseId": "know-information",
+          "lemma": "know",
+          "translation": "sei",
+          "meaning": "O cantor afirma ter certeza do que a outra pessoa vê.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t12-3",
+          "term": "you",
+          "start": 7,
+          "end": 10,
+          "senseId": "you",
+          "lemma": "you",
+          "translation": "você",
+          "meaning": "Indica a pessoa a quem o cantor se dirige.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t12-4",
+          "term": "see",
+          "start": 11,
+          "end": 14,
+          "senseId": "see-perceive",
+          "lemma": "see",
+          "translation": "vê",
+          "meaning": "Indica que a outra pessoa percebe o cantor parado.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t12-5",
+          "term": "me",
+          "start": 15,
+          "end": 17,
+          "senseId": "me",
+          "lemma": "me",
+          "translation": "me",
+          "meaning": "Indica a pessoa que você vê parada.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t12-6",
+          "term": "standin",
+          "start": 18,
+          "end": 25,
+          "senseId": "stand-stationary",
+          "lemma": "stand",
+          "translation": "estar parado",
+          "meaning": "“Standin’” representa standing na fala. Depois de see me, mostra a cena observada.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t12-8",
+          "term": "standin' still",
+          "start": 18,
+          "end": 32,
+          "senseId": "stand-still",
+          "lemma": "stand still",
+          "translation": "ficar parado",
+          "meaning": "Permanecer no mesmo lugar sem se mover.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t12-7",
+          "term": "still",
+          "start": 27,
+          "end": 32,
+          "senseId": "still-motionless",
+          "lemma": "still",
+          "translation": "imóvel",
+          "meaning": "Com stand, indica ausência de movimento.",
+          "kind": "adjetivo"
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "en": "But when our fingers touch, I feel my way back home",
+      "pt": "Mas, quando nossos dedos se tocam, vou tateando o caminho de volta pra casa",
+      "annotations": [
+        {
+          "id": "t13-1",
+          "term": "But",
+          "start": 0,
+          "end": 3,
+          "senseId": "but",
+          "lemma": "but",
+          "translation": "mas",
+          "meaning": "Contrasta a imobilidade com o efeito do toque.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "t13-2",
+          "term": "when",
+          "start": 4,
+          "end": 8,
+          "senseId": "when-time",
+          "lemma": "when",
+          "translation": "quando",
+          "meaning": "Introduz o momento em que os dedos se tocam.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "t13-3",
+          "term": "our",
+          "start": 9,
+          "end": 12,
+          "senseId": "our",
+          "lemma": "our",
+          "translation": "nossos",
+          "meaning": "Inclui os dedos do cantor e os da outra pessoa.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t13-4",
+          "term": "fingers",
+          "start": 13,
+          "end": 20,
+          "senseId": "fingers",
+          "lemma": "finger",
+          "translation": "dedos",
+          "meaning": "Plural de finger, dedo da mão.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t13-5",
+          "term": "touch",
+          "start": 21,
+          "end": 26,
+          "senseId": "touch-contact",
+          "lemma": "touch",
+          "translation": "se tocam",
+          "meaning": "Indica o contato entre os dedos das duas pessoas.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t13-6",
+          "term": "I",
+          "start": 28,
+          "end": 29,
+          "senseId": "i",
+          "lemma": "i",
+          "translation": "eu",
+          "meaning": "Identifica quem canta como sujeito da ação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t13-7",
+          "term": "feel",
+          "start": 30,
+          "end": 34,
+          "senseId": "feel-way-touch",
+          "lemma": "feel",
+          "translation": "tateio",
+          "meaning": "Em “feel my way”, o toque serve de guia para encontrar o caminho.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t13-12",
+          "term": "feel my way",
+          "start": 30,
+          "end": 41,
+          "senseId": "feel-ones-way",
+          "lemma": "feel one’s way",
+          "translation": "ir tateando",
+          "meaning": "Encontrar o caminho pelo tato. Na música, o contato com alguém devolve o senso de direção.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t13-8",
+          "term": "my",
+          "start": 35,
+          "end": 37,
+          "senseId": "my",
+          "lemma": "my",
+          "translation": "meu",
+          "meaning": "Em “feel my way”, corresponde ao sujeito I, que procura o caminho.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t13-9",
+          "term": "way",
+          "start": 38,
+          "end": 41,
+          "senseId": "way-path",
+          "lemma": "way",
+          "translation": "caminho",
+          "meaning": "Em “feel my way”, é o percurso que se descobre pelo tato.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t13-10",
+          "term": "back",
+          "start": 42,
+          "end": 46,
+          "senseId": "back-return",
+          "lemma": "back",
+          "translation": "de volta",
+          "meaning": "Indica o retorno a um lugar familiar.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "t13-13",
+          "term": "back home",
+          "start": 42,
+          "end": 51,
+          "senseId": "back-home",
+          "lemma": "back home",
+          "translation": "de volta pra casa",
+          "meaning": "Indica o retorno ao lar ou à sensação de estar em casa.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t13-11",
+          "term": "home",
+          "start": 47,
+          "end": 51,
+          "senseId": "home",
+          "lemma": "home",
+          "translation": "pra casa",
+          "meaning": "Indica o destino da volta sem precisar de to.",
+          "kind": "advérbio"
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "en": "Pardon my delay",
+      "pt": "Desculpe a demora",
+      "annotations": [
+        {
+          "id": "t14-1",
+          "term": "Pardon",
+          "start": 0,
+          "end": 6,
+          "senseId": "pardon-forgive",
+          "lemma": "pardon",
+          "translation": "desculpe",
+          "meaning": "Imperativo usado para pedir que a outra pessoa perdoe a demora.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t14-4",
+          "term": "Pardon my delay",
+          "start": 0,
+          "end": 15,
+          "senseId": "pardon-my-delay",
+          "lemma": "pardon my delay",
+          "translation": "desculpe a demora",
+          "meaning": "Pedido de desculpas por ter demorado a responder.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t14-2",
+          "term": "my",
+          "start": 7,
+          "end": 9,
+          "senseId": "my",
+          "lemma": "my",
+          "translation": "minha",
+          "meaning": "A demora é de quem pede desculpas.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t14-3",
+          "term": "delay",
+          "start": 10,
+          "end": 15,
+          "senseId": "delay",
+          "lemma": "delay",
+          "translation": "demora",
+          "meaning": "Tempo que o cantor leva para dar uma resposta.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t15",
+      "en": "I'm navigating, I'm navigating my head",
+      "pt": "Tô navegando, tô navegando pela minha mente",
+      "annotations": [
+        {
+          "id": "t15-1",
+          "term": "I'm",
+          "start": 0,
+          "end": 3,
+          "senseId": "i-am-progressive",
+          "lemma": "I am",
+          "translation": "tô",
+          "meaning": "“I’m” equivale a I am e auxilia o verbo em -ing que vem a seguir.",
+          "kind": "contração"
+        },
+        {
+          "id": "t15-2",
+          "term": "navigating",
+          "start": 4,
+          "end": 14,
+          "senseId": "navigate-mind",
+          "lemma": "navigate",
+          "translation": "navegando",
+          "meaning": "A forma em -ing compara a tentativa de entender os pensamentos a buscar um rumo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t15-3",
+          "term": "I'm",
+          "start": 16,
+          "end": 19,
+          "senseId": "i-am-progressive",
+          "lemma": "I am",
+          "translation": "tô",
+          "meaning": "“I’m” equivale a I am e auxilia o verbo em -ing que vem a seguir.",
+          "kind": "contração"
+        },
+        {
+          "id": "t15-4",
+          "term": "navigating",
+          "start": 20,
+          "end": 30,
+          "senseId": "navigate-mind",
+          "lemma": "navigate",
+          "translation": "navegando",
+          "meaning": "A forma em -ing compara a tentativa de entender os pensamentos a buscar um rumo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t15-5",
+          "term": "my",
+          "start": 31,
+          "end": 33,
+          "senseId": "my",
+          "lemma": "my",
+          "translation": "minha",
+          "meaning": "Indica que a mente é de quem canta.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t15-6",
+          "term": "head",
+          "start": 34,
+          "end": 38,
+          "senseId": "head-mind",
+          "lemma": "head",
+          "translation": "mente",
+          "meaning": "Representa o mundo interior por onde o cantor tenta se orientar.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t16",
+      "en": "Disassociate",
+      "pt": "Me desligo",
+      "annotations": [
+        {
+          "id": "t16-1",
+          "term": "Disassociate",
+          "start": 0,
+          "end": 12,
+          "senseId": "disassociate-detach",
+          "lemma": "disassociate",
+          "translation": "me desligo",
+          "meaning": "O verbo aparece sozinho e sugere um afastamento mental do que acontece ao redor.",
+          "kind": "verbo"
+        }
+      ]
+    },
+    {
+      "id": "t17",
+      "en": "I'm navigating, I'm navigating my head",
+      "pt": "Tô navegando, tô navegando pela minha mente",
+      "annotations": [
+        {
+          "id": "t17-1",
+          "term": "I'm",
+          "start": 0,
+          "end": 3,
+          "senseId": "i-am-progressive",
+          "lemma": "I am",
+          "translation": "tô",
+          "meaning": "“I’m” equivale a I am e auxilia o verbo em -ing que vem a seguir.",
+          "kind": "contração"
+        },
+        {
+          "id": "t17-2",
+          "term": "navigating",
+          "start": 4,
+          "end": 14,
+          "senseId": "navigate-mind",
+          "lemma": "navigate",
+          "translation": "navegando",
+          "meaning": "A forma em -ing compara a tentativa de entender os pensamentos a buscar um rumo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t17-3",
+          "term": "I'm",
+          "start": 16,
+          "end": 19,
+          "senseId": "i-am-progressive",
+          "lemma": "I am",
+          "translation": "tô",
+          "meaning": "“I’m” equivale a I am e auxilia o verbo em -ing que vem a seguir.",
+          "kind": "contração"
+        },
+        {
+          "id": "t17-4",
+          "term": "navigating",
+          "start": 20,
+          "end": 30,
+          "senseId": "navigate-mind",
+          "lemma": "navigate",
+          "translation": "navegando",
+          "meaning": "A forma em -ing compara a tentativa de entender os pensamentos a buscar um rumo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t17-5",
+          "term": "my",
+          "start": 31,
+          "end": 33,
+          "senseId": "my",
+          "lemma": "my",
+          "translation": "minha",
+          "meaning": "Indica que a mente é de quem canta.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t17-6",
+          "term": "head",
+          "start": 34,
+          "end": 38,
+          "senseId": "head-mind",
+          "lemma": "head",
+          "translation": "mente",
+          "meaning": "Representa o mundo interior por onde o cantor tenta se orientar.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t18",
+      "en": "Give me some advice",
+      "pt": "Me dê um conselho",
+      "annotations": [
+        {
+          "id": "t18-1",
+          "term": "Give",
+          "start": 0,
+          "end": 4,
+          "senseId": "gave",
+          "lemma": "give",
+          "translation": "dê",
+          "meaning": "No imperativo, pede à outra pessoa que ofereça orientação.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t18-2",
+          "term": "me",
+          "start": 5,
+          "end": 7,
+          "senseId": "me",
+          "lemma": "me",
+          "translation": "me",
+          "meaning": "Indica quem recebe o conselho pedido.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t18-3",
+          "term": "some",
+          "start": 8,
+          "end": 12,
+          "senseId": "some-unspecified",
+          "lemma": "some",
+          "translation": "um pouco de",
+          "meaning": "Indica quantidade indefinida. Com advice, a tradução natural pode ser “um conselho”.",
+          "kind": "determinante"
+        },
+        {
+          "id": "t18-5",
+          "term": "some advice",
+          "start": 8,
+          "end": 19,
+          "senseId": "some-advice",
+          "lemma": "some advice",
+          "translation": "um conselho",
+          "meaning": "Uma forma de pedir orientação sem contar os conselhos individualmente.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t18-4",
+          "term": "advice",
+          "start": 13,
+          "end": 19,
+          "senseId": "advice",
+          "lemma": "advice",
+          "translation": "conselho",
+          "meaning": "Orientação sobre como agir. Em inglês, advice é incontável e não recebe artigo indefinido.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t19",
+      "en": "I am wasting all this time",
+      "pt": "Estou desperdiçando esse tempo todo",
+      "annotations": [
+        {
+          "id": "t19-1",
+          "term": "I",
+          "start": 0,
+          "end": 1,
+          "senseId": "i",
+          "lemma": "i",
+          "translation": "eu",
+          "meaning": "Identifica quem canta como sujeito da ação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t19-2",
+          "term": "am",
+          "start": 2,
+          "end": 4,
+          "senseId": "be-progressive",
+          "lemma": "be",
+          "translation": "estou",
+          "meaning": "Forma de be usada com I para construir o presente contínuo com wasting.",
+          "kind": "auxiliar"
+        },
+        {
+          "id": "t19-3",
+          "term": "wasting",
+          "start": 5,
+          "end": 12,
+          "senseId": "wasting",
+          "lemma": "waste",
+          "translation": "desperdiçando",
+          "meaning": "A forma em -ing mostra que o cantor sente que continua perdendo tempo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t19-7",
+          "term": "wasting all this time",
+          "start": 5,
+          "end": 26,
+          "senseId": "waste-time",
+          "lemma": "waste time",
+          "translation": "desperdiçar todo esse tempo",
+          "meaning": "Deixar passar o tempo sem aproveitá-lo.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t19-4",
+          "term": "all",
+          "start": 13,
+          "end": 16,
+          "senseId": "all",
+          "lemma": "all",
+          "translation": "todo",
+          "meaning": "Antes de this time, inclui todo o tempo que o cantor sente estar perdendo.",
+          "kind": "determinante"
+        },
+        {
+          "id": "t19-5",
+          "term": "this",
+          "start": 17,
+          "end": 21,
+          "senseId": "this-p023",
+          "lemma": "this",
+          "translation": "esse",
+          "meaning": "Antes de time, aponta para o período de que o cantor está falando.",
+          "kind": "determinante"
+        },
+        {
+          "id": "t19-6",
+          "term": "time",
+          "start": 22,
+          "end": 26,
+          "senseId": "time",
+          "lemma": "time",
+          "translation": "tempo",
+          "meaning": "Duração que o cantor sente estar desperdiçando.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t20",
+      "en": "My, oh my",
+      "pt": "Nossa, minha nossa!",
+      "annotations": [
+        {
+          "id": "t20-1",
+          "term": "My",
+          "start": 0,
+          "end": 2,
+          "senseId": "my-exclaim",
+          "lemma": "my",
+          "translation": "nossa",
+          "meaning": "Em “my, oh my”, expressa espanto. Aqui não indica posse.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t20-4",
+          "term": "My, oh my",
+          "start": 0,
+          "end": 9,
+          "senseId": "my-oh-my",
+          "lemma": "my, oh my",
+          "translation": "nossa, minha nossa",
+          "meaning": "Exclamação de espanto que se repete ao longo da música.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t20-2",
+          "term": "oh",
+          "start": 4,
+          "end": 6,
+          "senseId": "oh-exclaim",
+          "lemma": "oh",
+          "translation": "ah",
+          "meaning": "Reforça a surpresa entre as duas exclamações.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t20-3",
+          "term": "my",
+          "start": 7,
+          "end": 9,
+          "senseId": "my-exclaim",
+          "lemma": "my",
+          "translation": "nossa",
+          "meaning": "Em “my, oh my”, expressa espanto. Aqui não indica posse.",
+          "kind": "interjeição"
+        }
+      ]
+    },
+    {
+      "id": "t21",
+      "en": "Don't know how long it's been",
+      "pt": "Nem sei quanto tempo faz",
+      "annotations": [
+        {
+          "id": "t21-1",
+          "term": "Don't",
+          "start": 0,
+          "end": 5,
+          "senseId": "do-not",
+          "lemma": "do",
+          "translation": "não",
+          "meaning": "“Don’t” reúne do e not para negar know no presente. O sujeito I fica implícito.",
+          "kind": "contração"
+        },
+        {
+          "id": "t21-2",
+          "term": "know",
+          "start": 6,
+          "end": 10,
+          "senseId": "know-information",
+          "lemma": "know",
+          "translation": "saber",
+          "meaning": "Refere-se a saber quanto tempo passou.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t21-3",
+          "term": "how",
+          "start": 11,
+          "end": 14,
+          "senseId": "how-duration",
+          "lemma": "how",
+          "translation": "quanto",
+          "meaning": "Com long, pergunta pela duração.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "t21-7",
+          "term": "how long",
+          "start": 11,
+          "end": 19,
+          "senseId": "how-long-duration",
+          "lemma": "how long",
+          "translation": "quanto tempo",
+          "meaning": "Pergunta pela duração de um intervalo.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t21-4",
+          "term": "long",
+          "start": 15,
+          "end": 19,
+          "senseId": "long-duration",
+          "lemma": "long",
+          "translation": "tempo",
+          "meaning": "Em “how long”, indica que se mede a duração.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "t21-5",
+          "term": "it's",
+          "start": 20,
+          "end": 24,
+          "senseId": "it-has",
+          "lemma": "it",
+          "translation": "faz",
+          "meaning": "“It’s” abrevia it has. O sujeito impessoal it acompanha has been para indicar tempo decorrido.",
+          "kind": "contração"
+        },
+        {
+          "id": "t21-8",
+          "term": "it's been",
+          "start": 20,
+          "end": 29,
+          "senseId": "it-has-been-time",
+          "lemma": "it has been",
+          "translation": "faz",
+          "meaning": "Indica quanto tempo se passou até o presente.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t21-6",
+          "term": "been",
+          "start": 25,
+          "end": 29,
+          "senseId": "be-elapsed",
+          "lemma": "be",
+          "translation": "passou",
+          "meaning": "Particípio de be em “it has been”, que mede o intervalo até agora.",
+          "kind": "verbo"
+        }
+      ]
+    },
+    {
+      "id": "t22",
+      "en": "My, oh my",
+      "pt": "Nossa, minha nossa!",
+      "annotations": [
+        {
+          "id": "t22-1",
+          "term": "My",
+          "start": 0,
+          "end": 2,
+          "senseId": "my-exclaim",
+          "lemma": "my",
+          "translation": "nossa",
+          "meaning": "Em “my, oh my”, expressa espanto. Aqui não indica posse.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t22-4",
+          "term": "My, oh my",
+          "start": 0,
+          "end": 9,
+          "senseId": "my-oh-my",
+          "lemma": "my, oh my",
+          "translation": "nossa, minha nossa",
+          "meaning": "Exclamação de espanto que se repete ao longo da música.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t22-2",
+          "term": "oh",
+          "start": 4,
+          "end": 6,
+          "senseId": "oh-exclaim",
+          "lemma": "oh",
+          "translation": "ah",
+          "meaning": "Reforça a surpresa entre as duas exclamações.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t22-3",
+          "term": "my",
+          "start": 7,
+          "end": 9,
+          "senseId": "my-exclaim",
+          "lemma": "my",
+          "translation": "nossa",
+          "meaning": "Em “my, oh my”, expressa espanto. Aqui não indica posse.",
+          "kind": "interjeição"
+        }
+      ]
+    },
+    {
+      "id": "t23",
+      "en": "How things change so rapidly",
+      "pt": "Como as coisas mudam tão depressa!",
+      "annotations": [
+        {
+          "id": "t23-1",
+          "term": "How",
+          "start": 0,
+          "end": 3,
+          "senseId": "how-exclaim",
+          "lemma": "how",
+          "translation": "como",
+          "meaning": "Abre uma exclamação de surpresa com a rapidez das mudanças.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "t23-2",
+          "term": "things",
+          "start": 4,
+          "end": 10,
+          "senseId": "thing-general",
+          "lemma": "thing",
+          "translation": "coisas",
+          "meaning": "Plural de thing. Refere-se às circunstâncias da vida.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t23-3",
+          "term": "change",
+          "start": 11,
+          "end": 17,
+          "senseId": "change-transform",
+          "lemma": "change",
+          "translation": "mudam",
+          "meaning": "Indica que as circunstâncias se transformam.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t23-4",
+          "term": "so",
+          "start": 18,
+          "end": 20,
+          "senseId": "so",
+          "lemma": "so",
+          "translation": "tão",
+          "meaning": "Intensifica a rapidez da mudança.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "t23-5",
+          "term": "rapidly",
+          "start": 21,
+          "end": 28,
+          "senseId": "rapidly",
+          "lemma": "rapidly",
+          "translation": "depressa",
+          "meaning": "Descreve a velocidade com que as coisas mudam.",
+          "kind": "advérbio"
+        }
+      ]
+    },
+    {
+      "id": "t24",
+      "en": "I find my self-esteem, then turn so cold",
+      "pt": "Encontro minha autoestima e logo fico tão frio",
+      "annotations": [
+        {
+          "id": "t24-1",
+          "term": "I",
+          "start": 0,
+          "end": 1,
+          "senseId": "i",
+          "lemma": "i",
+          "translation": "eu",
+          "meaning": "Identifica quem canta como sujeito da ação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t24-2",
+          "term": "find",
+          "start": 2,
+          "end": 6,
+          "senseId": "find-discover",
+          "lemma": "find",
+          "translation": "encontro",
+          "meaning": "Com self-esteem, sugere que o cantor reconhece o próprio valor.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t24-3",
+          "term": "my",
+          "start": 7,
+          "end": 9,
+          "senseId": "my",
+          "lemma": "my",
+          "translation": "minha",
+          "meaning": "A autoestima é a de quem canta.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t24-4",
+          "term": "self-esteem",
+          "start": 10,
+          "end": 21,
+          "senseId": "self-esteem",
+          "lemma": "self-esteem",
+          "translation": "autoestima",
+          "meaning": "Valor que a pessoa reconhece em si mesma.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t24-5",
+          "term": "then",
+          "start": 23,
+          "end": 27,
+          "senseId": "then",
+          "lemma": "then",
+          "translation": "depois",
+          "meaning": "Marca a mudança que vem logo em seguida.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "t24-6",
+          "term": "turn",
+          "start": 28,
+          "end": 32,
+          "senseId": "turn-become",
+          "lemma": "turn",
+          "translation": "fico",
+          "meaning": "Antes de um adjetivo, indica uma mudança de estado.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t24-9",
+          "term": "turn so cold",
+          "start": 28,
+          "end": 40,
+          "senseId": "turn-cold-emotional",
+          "lemma": "turn cold",
+          "translation": "ficar tão frio",
+          "meaning": "Passar a demonstrar frieza emocional. So intensifica cold.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t24-7",
+          "term": "so",
+          "start": 33,
+          "end": 35,
+          "senseId": "so",
+          "lemma": "so",
+          "translation": "tão",
+          "meaning": "Intensifica a frieza emocional.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "t24-8",
+          "term": "cold",
+          "start": 36,
+          "end": 40,
+          "senseId": "cold-emotional",
+          "lemma": "cold",
+          "translation": "frio",
+          "meaning": "Sugere distanciamento emocional.",
+          "kind": "adjetivo"
+        }
+      ]
+    },
+    {
+      "id": "t25",
+      "en": "Pardon my delay",
+      "pt": "Desculpe a demora",
+      "annotations": [
+        {
+          "id": "t25-1",
+          "term": "Pardon",
+          "start": 0,
+          "end": 6,
+          "senseId": "pardon-forgive",
+          "lemma": "pardon",
+          "translation": "desculpe",
+          "meaning": "Imperativo usado para pedir que a outra pessoa perdoe a demora.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t25-4",
+          "term": "Pardon my delay",
+          "start": 0,
+          "end": 15,
+          "senseId": "pardon-my-delay",
+          "lemma": "pardon my delay",
+          "translation": "desculpe a demora",
+          "meaning": "Pedido de desculpas por ter demorado a responder.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t25-2",
+          "term": "my",
+          "start": 7,
+          "end": 9,
+          "senseId": "my",
+          "lemma": "my",
+          "translation": "minha",
+          "meaning": "A demora é de quem pede desculpas.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t25-3",
+          "term": "delay",
+          "start": 10,
+          "end": 15,
+          "senseId": "delay",
+          "lemma": "delay",
+          "translation": "demora",
+          "meaning": "Tempo que o cantor leva para dar uma resposta.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t26",
+      "en": "I'm navigating, I'm navigating my head",
+      "pt": "Tô navegando, tô navegando pela minha mente",
+      "annotations": [
+        {
+          "id": "t26-1",
+          "term": "I'm",
+          "start": 0,
+          "end": 3,
+          "senseId": "i-am-progressive",
+          "lemma": "I am",
+          "translation": "tô",
+          "meaning": "“I’m” equivale a I am e auxilia o verbo em -ing que vem a seguir.",
+          "kind": "contração"
+        },
+        {
+          "id": "t26-2",
+          "term": "navigating",
+          "start": 4,
+          "end": 14,
+          "senseId": "navigate-mind",
+          "lemma": "navigate",
+          "translation": "navegando",
+          "meaning": "A forma em -ing compara a tentativa de entender os pensamentos a buscar um rumo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t26-3",
+          "term": "I'm",
+          "start": 16,
+          "end": 19,
+          "senseId": "i-am-progressive",
+          "lemma": "I am",
+          "translation": "tô",
+          "meaning": "“I’m” equivale a I am e auxilia o verbo em -ing que vem a seguir.",
+          "kind": "contração"
+        },
+        {
+          "id": "t26-4",
+          "term": "navigating",
+          "start": 20,
+          "end": 30,
+          "senseId": "navigate-mind",
+          "lemma": "navigate",
+          "translation": "navegando",
+          "meaning": "A forma em -ing compara a tentativa de entender os pensamentos a buscar um rumo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t26-5",
+          "term": "my",
+          "start": 31,
+          "end": 33,
+          "senseId": "my",
+          "lemma": "my",
+          "translation": "minha",
+          "meaning": "Indica que a mente é de quem canta.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t26-6",
+          "term": "head",
+          "start": 34,
+          "end": 38,
+          "senseId": "head-mind",
+          "lemma": "head",
+          "translation": "mente",
+          "meaning": "Representa o mundo interior por onde o cantor tenta se orientar.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t27",
+      "en": "Disassociate",
+      "pt": "Me desligo",
+      "annotations": [
+        {
+          "id": "t27-1",
+          "term": "Disassociate",
+          "start": 0,
+          "end": 12,
+          "senseId": "disassociate-detach",
+          "lemma": "disassociate",
+          "translation": "me desligo",
+          "meaning": "O verbo aparece sozinho e sugere um afastamento mental do que acontece ao redor.",
+          "kind": "verbo"
+        }
+      ]
+    },
+    {
+      "id": "t28",
+      "en": "I'm navigating, I'm navigating my head",
+      "pt": "Tô navegando, tô navegando pela minha mente",
+      "annotations": [
+        {
+          "id": "t28-1",
+          "term": "I'm",
+          "start": 0,
+          "end": 3,
+          "senseId": "i-am-progressive",
+          "lemma": "I am",
+          "translation": "tô",
+          "meaning": "“I’m” equivale a I am e auxilia o verbo em -ing que vem a seguir.",
+          "kind": "contração"
+        },
+        {
+          "id": "t28-2",
+          "term": "navigating",
+          "start": 4,
+          "end": 14,
+          "senseId": "navigate-mind",
+          "lemma": "navigate",
+          "translation": "navegando",
+          "meaning": "A forma em -ing compara a tentativa de entender os pensamentos a buscar um rumo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t28-3",
+          "term": "I'm",
+          "start": 16,
+          "end": 19,
+          "senseId": "i-am-progressive",
+          "lemma": "I am",
+          "translation": "tô",
+          "meaning": "“I’m” equivale a I am e auxilia o verbo em -ing que vem a seguir.",
+          "kind": "contração"
+        },
+        {
+          "id": "t28-4",
+          "term": "navigating",
+          "start": 20,
+          "end": 30,
+          "senseId": "navigate-mind",
+          "lemma": "navigate",
+          "translation": "navegando",
+          "meaning": "A forma em -ing compara a tentativa de entender os pensamentos a buscar um rumo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t28-5",
+          "term": "my",
+          "start": 31,
+          "end": 33,
+          "senseId": "my",
+          "lemma": "my",
+          "translation": "minha",
+          "meaning": "Indica que a mente é de quem canta.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t28-6",
+          "term": "head",
+          "start": 34,
+          "end": 38,
+          "senseId": "head-mind",
+          "lemma": "head",
+          "translation": "mente",
+          "meaning": "Representa o mundo interior por onde o cantor tenta se orientar.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t29",
+      "en": "Give me somе advice (Give me somе advice)",
+      "pt": "Me dê um conselho (me dê um conselho)",
+      "annotations": [
+        {
+          "id": "t29-1",
+          "term": "Give",
+          "start": 0,
+          "end": 4,
+          "senseId": "gave",
+          "lemma": "give",
+          "translation": "dê",
+          "meaning": "No imperativo, pede à outra pessoa que ofereça orientação.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t29-2",
+          "term": "me",
+          "start": 5,
+          "end": 7,
+          "senseId": "me",
+          "lemma": "me",
+          "translation": "me",
+          "meaning": "Indica quem recebe o conselho pedido.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t29-3",
+          "term": "somе",
+          "start": 8,
+          "end": 12,
+          "senseId": "some-unspecified",
+          "lemma": "some",
+          "translation": "um pouco de",
+          "meaning": "Indica uma quantidade indefinida de conselhos. A letra usa um “е” cirílico no fim de some, mas no treino você pode digitar some normalmente.",
+          "kind": "determinante"
+        },
+        {
+          "id": "t29-9",
+          "term": "somе advice",
+          "start": 8,
+          "end": 19,
+          "senseId": "some-advice",
+          "lemma": "some advice",
+          "translation": "um conselho",
+          "meaning": "Uma forma de pedir orientação sem contar os conselhos individualmente.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t29-4",
+          "term": "advice",
+          "start": 13,
+          "end": 19,
+          "senseId": "advice",
+          "lemma": "advice",
+          "translation": "conselho",
+          "meaning": "Orientação sobre como agir. Em inglês, advice é incontável e não recebe artigo indefinido.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t29-5",
+          "term": "Give",
+          "start": 21,
+          "end": 25,
+          "senseId": "gave",
+          "lemma": "give",
+          "translation": "dê",
+          "meaning": "No imperativo, pede à outra pessoa que ofereça orientação.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t29-6",
+          "term": "me",
+          "start": 26,
+          "end": 28,
+          "senseId": "me",
+          "lemma": "me",
+          "translation": "me",
+          "meaning": "Indica quem recebe o conselho pedido.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t29-7",
+          "term": "somе",
+          "start": 29,
+          "end": 33,
+          "senseId": "some-unspecified",
+          "lemma": "some",
+          "translation": "um pouco de",
+          "meaning": "Indica uma quantidade indefinida de conselhos. A letra usa um “е” cirílico no fim de some, mas no treino você pode digitar some normalmente.",
+          "kind": "determinante"
+        },
+        {
+          "id": "t29-10",
+          "term": "somе advice",
+          "start": 29,
+          "end": 40,
+          "senseId": "some-advice",
+          "lemma": "some advice",
+          "translation": "um conselho",
+          "meaning": "Uma forma de pedir orientação sem contar os conselhos individualmente.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t29-8",
+          "term": "advice",
+          "start": 34,
+          "end": 40,
+          "senseId": "advice",
+          "lemma": "advice",
+          "translation": "conselho",
+          "meaning": "Orientação sobre como agir. Em inglês, advice é incontável e não recebe artigo indefinido.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t30",
+      "en": "I am wasting all this time (Wasting)",
+      "pt": "Estou desperdiçando esse tempo todo (desperdiçando)",
+      "annotations": [
+        {
+          "id": "t30-1",
+          "term": "I",
+          "start": 0,
+          "end": 1,
+          "senseId": "i",
+          "lemma": "i",
+          "translation": "eu",
+          "meaning": "Identifica quem canta como sujeito da ação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t30-2",
+          "term": "am",
+          "start": 2,
+          "end": 4,
+          "senseId": "be-progressive",
+          "lemma": "be",
+          "translation": "estou",
+          "meaning": "Forma de be usada com I para construir o presente contínuo com wasting.",
+          "kind": "auxiliar"
+        },
+        {
+          "id": "t30-3",
+          "term": "wasting",
+          "start": 5,
+          "end": 12,
+          "senseId": "wasting",
+          "lemma": "waste",
+          "translation": "desperdiçando",
+          "meaning": "A forma em -ing mostra que o cantor sente que continua perdendo tempo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t30-8",
+          "term": "wasting all this time",
+          "start": 5,
+          "end": 26,
+          "senseId": "waste-time",
+          "lemma": "waste time",
+          "translation": "desperdiçar todo esse tempo",
+          "meaning": "Deixar passar o tempo sem aproveitá-lo.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t30-4",
+          "term": "all",
+          "start": 13,
+          "end": 16,
+          "senseId": "all",
+          "lemma": "all",
+          "translation": "todo",
+          "meaning": "Antes de this time, inclui todo o tempo que o cantor sente estar perdendo.",
+          "kind": "determinante"
+        },
+        {
+          "id": "t30-5",
+          "term": "this",
+          "start": 17,
+          "end": 21,
+          "senseId": "this-p023",
+          "lemma": "this",
+          "translation": "esse",
+          "meaning": "Antes de time, aponta para o período de que o cantor está falando.",
+          "kind": "determinante"
+        },
+        {
+          "id": "t30-6",
+          "term": "time",
+          "start": 22,
+          "end": 26,
+          "senseId": "time",
+          "lemma": "time",
+          "translation": "tempo",
+          "meaning": "Duração que o cantor sente estar desperdiçando.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t30-7",
+          "term": "Wasting",
+          "start": 28,
+          "end": 35,
+          "senseId": "wasting",
+          "lemma": "waste",
+          "translation": "desperdiçando",
+          "meaning": "A forma em -ing mostra que o cantor sente que continua perdendo tempo.",
+          "kind": "verbo"
+        }
+      ]
+    },
+    {
+      "id": "t31",
+      "en": "My, oh my",
+      "pt": "Nossa, minha nossa!",
+      "annotations": [
+        {
+          "id": "t31-1",
+          "term": "My",
+          "start": 0,
+          "end": 2,
+          "senseId": "my-exclaim",
+          "lemma": "my",
+          "translation": "nossa",
+          "meaning": "Em “my, oh my”, expressa espanto. Aqui não indica posse.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t31-4",
+          "term": "My, oh my",
+          "start": 0,
+          "end": 9,
+          "senseId": "my-oh-my",
+          "lemma": "my, oh my",
+          "translation": "nossa, minha nossa",
+          "meaning": "Exclamação de espanto que se repete ao longo da música.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t31-2",
+          "term": "oh",
+          "start": 4,
+          "end": 6,
+          "senseId": "oh-exclaim",
+          "lemma": "oh",
+          "translation": "ah",
+          "meaning": "Reforça a surpresa entre as duas exclamações.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t31-3",
+          "term": "my",
+          "start": 7,
+          "end": 9,
+          "senseId": "my-exclaim",
+          "lemma": "my",
+          "translation": "nossa",
+          "meaning": "Em “my, oh my”, expressa espanto. Aqui não indica posse.",
+          "kind": "interjeição"
+        }
+      ]
+    },
+    {
+      "id": "t32",
+      "en": "Don't know how long it's been",
+      "pt": "Nem sei quanto tempo faz",
+      "annotations": [
+        {
+          "id": "t32-1",
+          "term": "Don't",
+          "start": 0,
+          "end": 5,
+          "senseId": "do-not",
+          "lemma": "do",
+          "translation": "não",
+          "meaning": "“Don’t” reúne do e not para negar know no presente. O sujeito I fica implícito.",
+          "kind": "contração"
+        },
+        {
+          "id": "t32-2",
+          "term": "know",
+          "start": 6,
+          "end": 10,
+          "senseId": "know-information",
+          "lemma": "know",
+          "translation": "saber",
+          "meaning": "Refere-se a saber quanto tempo passou.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t32-3",
+          "term": "how",
+          "start": 11,
+          "end": 14,
+          "senseId": "how-duration",
+          "lemma": "how",
+          "translation": "quanto",
+          "meaning": "Com long, pergunta pela duração.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "t32-7",
+          "term": "how long",
+          "start": 11,
+          "end": 19,
+          "senseId": "how-long-duration",
+          "lemma": "how long",
+          "translation": "quanto tempo",
+          "meaning": "Pergunta pela duração de um intervalo.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t32-4",
+          "term": "long",
+          "start": 15,
+          "end": 19,
+          "senseId": "long-duration",
+          "lemma": "long",
+          "translation": "tempo",
+          "meaning": "Em “how long”, indica que se mede a duração.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "t32-5",
+          "term": "it's",
+          "start": 20,
+          "end": 24,
+          "senseId": "it-has",
+          "lemma": "it",
+          "translation": "faz",
+          "meaning": "“It’s” abrevia it has. O sujeito impessoal it acompanha has been para indicar tempo decorrido.",
+          "kind": "contração"
+        },
+        {
+          "id": "t32-8",
+          "term": "it's been",
+          "start": 20,
+          "end": 29,
+          "senseId": "it-has-been-time",
+          "lemma": "it has been",
+          "translation": "faz",
+          "meaning": "Indica quanto tempo se passou até o presente.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t32-6",
+          "term": "been",
+          "start": 25,
+          "end": 29,
+          "senseId": "be-elapsed",
+          "lemma": "be",
+          "translation": "passou",
+          "meaning": "Particípio de be em “it has been”, que mede o intervalo até agora.",
+          "kind": "verbo"
+        }
+      ]
+    },
+    {
+      "id": "t33",
+      "en": "Since I responded to your question",
+      "pt": "Desde que respondi à sua pergunta",
+      "annotations": [
+        {
+          "id": "t33-1",
+          "term": "Since",
+          "start": 0,
+          "end": 5,
+          "senseId": "since-time",
+          "lemma": "since",
+          "translation": "desde que",
+          "meaning": "Liga o tempo mencionado no verso anterior ao momento em que ele respondeu.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "t33-2",
+          "term": "I",
+          "start": 6,
+          "end": 7,
+          "senseId": "i",
+          "lemma": "i",
+          "translation": "eu",
+          "meaning": "Identifica quem canta como sujeito da ação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t33-3",
+          "term": "responded",
+          "start": 8,
+          "end": 17,
+          "senseId": "respond-answer",
+          "lemma": "respond",
+          "translation": "respondi",
+          "meaning": "Passado de respond. A pergunta respondida vem depois de to.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t33-7",
+          "term": "responded to",
+          "start": 8,
+          "end": 20,
+          "senseId": "respond-to",
+          "lemma": "respond to",
+          "translation": "respondi a",
+          "meaning": "Em inglês, respond pede to antes da pergunta respondida.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t33-4",
+          "term": "to",
+          "start": 18,
+          "end": 20,
+          "senseId": "to-response",
+          "lemma": "to",
+          "translation": "a",
+          "meaning": "Introduz a pergunta à qual o cantor respondeu.",
+          "kind": "preposição"
+        },
+        {
+          "id": "t33-5",
+          "term": "your",
+          "start": 21,
+          "end": 25,
+          "senseId": "your",
+          "lemma": "your",
+          "translation": "sua",
+          "meaning": "Indica que a pergunta veio da pessoa a quem o cantor se dirige.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t33-6",
+          "term": "question",
+          "start": 26,
+          "end": 34,
+          "senseId": "question",
+          "lemma": "question",
+          "translation": "pergunta",
+          "meaning": "Aquilo que a outra pessoa perguntou.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t34",
+      "en": "If you really want to know what I'm thinkin'",
+      "pt": "Se você quer mesmo saber o que eu tô pensando",
+      "annotations": [
+        {
+          "id": "t34-1",
+          "term": "If",
+          "start": 0,
+          "end": 2,
+          "senseId": "if-condition",
+          "lemma": "if",
+          "translation": "se",
+          "meaning": "Apresenta uma condição para revelar o que está pensando.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "t34-2",
+          "term": "you",
+          "start": 3,
+          "end": 6,
+          "senseId": "you",
+          "lemma": "you",
+          "translation": "você",
+          "meaning": "Indica a pessoa a quem o cantor se dirige.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t34-3",
+          "term": "really",
+          "start": 7,
+          "end": 13,
+          "senseId": "really",
+          "lemma": "really",
+          "translation": "mesmo",
+          "meaning": "Reforça a pergunta implícita sobre o desejo de saber.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "t34-9",
+          "term": "want",
+          "start": 14,
+          "end": 18,
+          "senseId": "want",
+          "lemma": "want",
+          "translation": "quer",
+          "meaning": "Indica o desejo de saber o que a outra pessoa pensa.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t34-4",
+          "term": "want to",
+          "start": 14,
+          "end": 21,
+          "senseId": "want-to",
+          "lemma": "want to",
+          "translation": "quer",
+          "meaning": "Want to seguido de um verbo expressa vontade de fazer algo. Na fala informal, pode soar como wanna.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t34-10",
+          "term": "to",
+          "start": 19,
+          "end": 21,
+          "senseId": "to",
+          "lemma": "to",
+          "translation": "marca do infinitivo",
+          "meaning": "Liga want à ação desejada, know.",
+          "kind": "partícula"
+        },
+        {
+          "id": "t34-5",
+          "term": "know",
+          "start": 22,
+          "end": 26,
+          "senseId": "know-information",
+          "lemma": "know",
+          "translation": "saber",
+          "meaning": "Refere-se a conhecer os pensamentos do cantor.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t34-6",
+          "term": "what",
+          "start": 27,
+          "end": 31,
+          "senseId": "what",
+          "lemma": "what",
+          "translation": "o que",
+          "meaning": "Introduz o conteúdo do pensamento que a outra pessoa quer conhecer.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t34-7",
+          "term": "I'm",
+          "start": 32,
+          "end": 35,
+          "senseId": "i-am-progressive",
+          "lemma": "I am",
+          "translation": "tô",
+          "meaning": "“I’m” equivale a I am e auxilia o verbo em -ing que vem a seguir.",
+          "kind": "contração"
+        },
+        {
+          "id": "t34-8",
+          "term": "thinkin",
+          "start": 36,
+          "end": 43,
+          "senseId": "think-thought",
+          "lemma": "think",
+          "translation": "pensando",
+          "meaning": "“Thinkin’” representa thinking na fala. Com I’m, indica um pensamento em curso.",
+          "kind": "verbo"
+        }
+      ]
+    },
+    {
+      "id": "t35",
+      "en": "Kind of feels like everybody leaves",
+      "pt": "É como se todo mundo fosse embora",
+      "annotations": [
+        {
+          "id": "t35-7",
+          "term": "Kind",
+          "start": 0,
+          "end": 4,
+          "senseId": "kind-hedge",
+          "lemma": "kind",
+          "translation": "meio",
+          "meaning": "Com of, torna a impressão menos categórica.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "t35-1",
+          "term": "Kind of",
+          "start": 0,
+          "end": 7,
+          "senseId": "kind-of-hedge",
+          "lemma": "kind of",
+          "translation": "meio que",
+          "meaning": "Kind of suaviza a afirmação. Na fala informal, pode soar como kinda.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t35-8",
+          "term": "of",
+          "start": 5,
+          "end": 7,
+          "senseId": "of-hedge",
+          "lemma": "of",
+          "translation": "parte de kind of",
+          "meaning": "Completa a expressão informal que suaviza o que vem a seguir.",
+          "kind": "preposição"
+        },
+        {
+          "id": "t35-2",
+          "term": "feels",
+          "start": 8,
+          "end": 13,
+          "senseId": "feel-impression",
+          "lemma": "feel",
+          "translation": "parece",
+          "meaning": "Em “feels like”, expressa uma impressão. O sujeito it está implícito.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t35-6",
+          "term": "feels like",
+          "start": 8,
+          "end": 18,
+          "senseId": "felt-like",
+          "lemma": "feel like",
+          "translation": "parece que",
+          "meaning": "Apresenta uma impressão sobre o que acontece.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t35-3",
+          "term": "like",
+          "start": 14,
+          "end": 18,
+          "senseId": "like-p033",
+          "lemma": "like",
+          "translation": "que",
+          "meaning": "Apresenta a impressão que vem depois de feels.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "t35-4",
+          "term": "everybody",
+          "start": 19,
+          "end": 28,
+          "senseId": "everybody",
+          "lemma": "everybody",
+          "translation": "todo mundo",
+          "meaning": "Abrange todas as pessoas e pede verbo no singular em inglês.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t35-5",
+          "term": "leaves",
+          "start": 29,
+          "end": 35,
+          "senseId": "leave-depart",
+          "lemma": "leave",
+          "translation": "vai embora",
+          "meaning": "Com everybody, leave recebe -s. A partida pode sugerir também a perda de alguém.",
+          "kind": "verbo"
+        }
+      ]
+    },
+    {
+      "id": "t36",
+      "en": "Feelin' the reality that everybody leaves",
+      "pt": "Sentindo na pele a realidade de que todo mundo vai embora",
+      "annotations": [
+        {
+          "id": "t36-1",
+          "term": "Feelin",
+          "start": 0,
+          "end": 6,
+          "senseId": "feel",
+          "lemma": "feel",
+          "translation": "sentindo",
+          "meaning": "“Feelin’” representa feeling na fala e indica que o cantor vivencia a perda.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t36-2",
+          "term": "the",
+          "start": 8,
+          "end": 11,
+          "senseId": "the",
+          "lemma": "the",
+          "translation": "a",
+          "meaning": "Determina a realidade explicada a seguir.",
+          "kind": "artigo"
+        },
+        {
+          "id": "t36-3",
+          "term": "reality",
+          "start": 12,
+          "end": 19,
+          "senseId": "reality",
+          "lemma": "reality",
+          "translation": "realidade",
+          "meaning": "É o fato doloroso que o cantor sente na pele.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t36-4",
+          "term": "that",
+          "start": 20,
+          "end": 24,
+          "senseId": "that",
+          "lemma": "that",
+          "translation": "que",
+          "meaning": "Introduz a ideia que explica qual é a realidade sentida.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "t36-5",
+          "term": "everybody",
+          "start": 25,
+          "end": 34,
+          "senseId": "everybody",
+          "lemma": "everybody",
+          "translation": "todo mundo",
+          "meaning": "Abrange todas as pessoas e pede verbo no singular em inglês.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t36-6",
+          "term": "leaves",
+          "start": 35,
+          "end": 41,
+          "senseId": "leave-depart",
+          "lemma": "leave",
+          "translation": "vai embora",
+          "meaning": "Com everybody, leave recebe -s. A partida pode sugerir também a perda de alguém.",
+          "kind": "verbo"
+        }
+      ]
+    },
+    {
+      "id": "t37",
+      "en": "My dad just lost his mom, I think that everybody leaves",
+      "pt": "Meu pai acabou de perder a mãe. Acho que todo mundo vai embora",
+      "annotations": [
+        {
+          "id": "t37-1",
+          "term": "My",
+          "start": 0,
+          "end": 2,
+          "senseId": "my",
+          "lemma": "my",
+          "translation": "meu",
+          "meaning": "Indica o pai de quem canta.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t37-2",
+          "term": "dad",
+          "start": 3,
+          "end": 6,
+          "senseId": "dad",
+          "lemma": "dad",
+          "translation": "pai",
+          "meaning": "Maneira familiar de se referir ao pai.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t37-3",
+          "term": "just",
+          "start": 7,
+          "end": 11,
+          "senseId": "just-recent",
+          "lemma": "just",
+          "translation": "acabou de",
+          "meaning": "Com lost, indica que a perda aconteceu há pouco.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "t37-4",
+          "term": "lost",
+          "start": 12,
+          "end": 16,
+          "senseId": "lose-bereavement",
+          "lemma": "lose",
+          "translation": "perdeu",
+          "meaning": "Passado de lose. Aqui se refere à morte de alguém querido.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t37-5",
+          "term": "his",
+          "start": 17,
+          "end": 20,
+          "senseId": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Refere-se ao pai do cantor, que perdeu a própria mãe.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t37-6",
+          "term": "mom",
+          "start": 21,
+          "end": 24,
+          "senseId": "mom",
+          "lemma": "mom",
+          "translation": "mãe",
+          "meaning": "Forma familiar de falar da mãe, aqui a avó do cantor.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t37-7",
+          "term": "I",
+          "start": 26,
+          "end": 27,
+          "senseId": "i",
+          "lemma": "i",
+          "translation": "eu",
+          "meaning": "Identifica quem canta como sujeito da ação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t37-8",
+          "term": "think",
+          "start": 28,
+          "end": 33,
+          "senseId": "think-opinion",
+          "lemma": "think",
+          "translation": "acho",
+          "meaning": "Introduz a opinião do cantor sobre as partidas.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t37-9",
+          "term": "that",
+          "start": 34,
+          "end": 38,
+          "senseId": "that",
+          "lemma": "that",
+          "translation": "que",
+          "meaning": "Liga think àquilo que o cantor acredita.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "t37-10",
+          "term": "everybody",
+          "start": 39,
+          "end": 48,
+          "senseId": "everybody",
+          "lemma": "everybody",
+          "translation": "todo mundo",
+          "meaning": "Abrange todas as pessoas e pede verbo no singular em inglês.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t37-11",
+          "term": "leaves",
+          "start": 49,
+          "end": 55,
+          "senseId": "leave-depart",
+          "lemma": "leave",
+          "translation": "vai embora",
+          "meaning": "Com everybody, leave recebe -s. A partida pode sugerir também a perda de alguém.",
+          "kind": "verbo"
+        }
+      ]
+    },
+    {
+      "id": "t38",
+      "en": "And now I'm tryin' to hold onto you 'cause everybody leaves",
+      "pt": "E agora tô tentando me agarrar a você porque todo mundo vai embora",
+      "annotations": [
+        {
+          "id": "t38-1",
+          "term": "And",
+          "start": 0,
+          "end": 3,
+          "senseId": "and",
+          "lemma": "and",
+          "translation": "e",
+          "meaning": "Liga a experiência da perda à reação atual.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "t38-2",
+          "term": "now",
+          "start": 4,
+          "end": 7,
+          "senseId": "now",
+          "lemma": "now",
+          "translation": "agora",
+          "meaning": "Situa a tentativa de manter o vínculo no presente.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "t38-3",
+          "term": "I'm",
+          "start": 8,
+          "end": 11,
+          "senseId": "i-am-progressive",
+          "lemma": "I am",
+          "translation": "tô",
+          "meaning": "“I’m” equivale a I am e auxilia o verbo em -ing que vem a seguir.",
+          "kind": "contração"
+        },
+        {
+          "id": "t38-4",
+          "term": "tryin",
+          "start": 12,
+          "end": 17,
+          "senseId": "try-attempt",
+          "lemma": "try",
+          "translation": "tentando",
+          "meaning": "“Tryin’” representa trying na fala. Com to, introduz o esforço de se manter perto de alguém.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t38-5",
+          "term": "to",
+          "start": 19,
+          "end": 21,
+          "senseId": "to",
+          "lemma": "to",
+          "translation": "marca do infinitivo",
+          "meaning": "Depois de try, introduz a ação que se tenta realizar.",
+          "kind": "partícula"
+        },
+        {
+          "id": "t38-6",
+          "term": "hold",
+          "start": 22,
+          "end": 26,
+          "senseId": "hold-cling",
+          "lemma": "hold",
+          "translation": "me agarrar",
+          "meaning": "Com onto, expressa o esforço de manter a ligação com alguém.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t38-12",
+          "term": "hold onto",
+          "start": 22,
+          "end": 31,
+          "senseId": "hold-onto-bond",
+          "lemma": "hold onto",
+          "translation": "me agarrar a",
+          "meaning": "Tentar manter alguém por perto por medo de perder o vínculo.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t38-7",
+          "term": "onto",
+          "start": 27,
+          "end": 31,
+          "senseId": "onto-cling",
+          "lemma": "onto",
+          "translation": "a",
+          "meaning": "Liga hold à pessoa de quem o cantor não quer se separar.",
+          "kind": "preposição"
+        },
+        {
+          "id": "t38-8",
+          "term": "you",
+          "start": 32,
+          "end": 35,
+          "senseId": "you",
+          "lemma": "you",
+          "translation": "você",
+          "meaning": "Indica a pessoa a quem o cantor se dirige.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t38-9",
+          "term": "cause",
+          "start": 37,
+          "end": 42,
+          "senseId": "because-reason",
+          "lemma": "because",
+          "translation": "porque",
+          "meaning": "“’Cause” é a forma abreviada de because e explica o motivo do apego.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "t38-10",
+          "term": "everybody",
+          "start": 43,
+          "end": 52,
+          "senseId": "everybody",
+          "lemma": "everybody",
+          "translation": "todo mundo",
+          "meaning": "Abrange todas as pessoas e pede verbo no singular em inglês.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t38-11",
+          "term": "leaves",
+          "start": 53,
+          "end": 59,
+          "senseId": "leave-depart",
+          "lemma": "leave",
+          "translation": "vai embora",
+          "meaning": "Com everybody, leave recebe -s. A partida pode sugerir também a perda de alguém.",
+          "kind": "verbo"
+        }
+      ]
+    },
+    {
+      "id": "t39",
+      "en": "Pardon my delay",
+      "pt": "Desculpe a demora",
+      "annotations": [
+        {
+          "id": "t39-1",
+          "term": "Pardon",
+          "start": 0,
+          "end": 6,
+          "senseId": "pardon-forgive",
+          "lemma": "pardon",
+          "translation": "desculpe",
+          "meaning": "Imperativo usado para pedir que a outra pessoa perdoe a demora.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t39-4",
+          "term": "Pardon my delay",
+          "start": 0,
+          "end": 15,
+          "senseId": "pardon-my-delay",
+          "lemma": "pardon my delay",
+          "translation": "desculpe a demora",
+          "meaning": "Pedido de desculpas por ter demorado a responder.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t39-2",
+          "term": "my",
+          "start": 7,
+          "end": 9,
+          "senseId": "my",
+          "lemma": "my",
+          "translation": "minha",
+          "meaning": "A demora é de quem pede desculpas.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t39-3",
+          "term": "delay",
+          "start": 10,
+          "end": 15,
+          "senseId": "delay",
+          "lemma": "delay",
+          "translation": "demora",
+          "meaning": "Tempo que o cantor leva para dar uma resposta.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t40",
+      "en": "I'm navigating, I'm navigating my head",
+      "pt": "Tô navegando, tô navegando pela minha mente",
+      "annotations": [
+        {
+          "id": "t40-1",
+          "term": "I'm",
+          "start": 0,
+          "end": 3,
+          "senseId": "i-am-progressive",
+          "lemma": "I am",
+          "translation": "tô",
+          "meaning": "“I’m” equivale a I am e auxilia o verbo em -ing que vem a seguir.",
+          "kind": "contração"
+        },
+        {
+          "id": "t40-2",
+          "term": "navigating",
+          "start": 4,
+          "end": 14,
+          "senseId": "navigate-mind",
+          "lemma": "navigate",
+          "translation": "navegando",
+          "meaning": "A forma em -ing compara a tentativa de entender os pensamentos a buscar um rumo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t40-3",
+          "term": "I'm",
+          "start": 16,
+          "end": 19,
+          "senseId": "i-am-progressive",
+          "lemma": "I am",
+          "translation": "tô",
+          "meaning": "“I’m” equivale a I am e auxilia o verbo em -ing que vem a seguir.",
+          "kind": "contração"
+        },
+        {
+          "id": "t40-4",
+          "term": "navigating",
+          "start": 20,
+          "end": 30,
+          "senseId": "navigate-mind",
+          "lemma": "navigate",
+          "translation": "navegando",
+          "meaning": "A forma em -ing compara a tentativa de entender os pensamentos a buscar um rumo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t40-5",
+          "term": "my",
+          "start": 31,
+          "end": 33,
+          "senseId": "my",
+          "lemma": "my",
+          "translation": "minha",
+          "meaning": "Indica que a mente é de quem canta.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t40-6",
+          "term": "head",
+          "start": 34,
+          "end": 38,
+          "senseId": "head-mind",
+          "lemma": "head",
+          "translation": "mente",
+          "meaning": "Representa o mundo interior por onde o cantor tenta se orientar.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t41",
+      "en": "Disassociate",
+      "pt": "Me desligo",
+      "annotations": [
+        {
+          "id": "t41-1",
+          "term": "Disassociate",
+          "start": 0,
+          "end": 12,
+          "senseId": "disassociate-detach",
+          "lemma": "disassociate",
+          "translation": "me desligo",
+          "meaning": "O verbo aparece sozinho e sugere um afastamento mental do que acontece ao redor.",
+          "kind": "verbo"
+        }
+      ]
+    },
+    {
+      "id": "t42",
+      "en": "I'm navigating, I'm navigating my head",
+      "pt": "Tô navegando, tô navegando pela minha mente",
+      "annotations": [
+        {
+          "id": "t42-1",
+          "term": "I'm",
+          "start": 0,
+          "end": 3,
+          "senseId": "i-am-progressive",
+          "lemma": "I am",
+          "translation": "tô",
+          "meaning": "“I’m” equivale a I am e auxilia o verbo em -ing que vem a seguir.",
+          "kind": "contração"
+        },
+        {
+          "id": "t42-2",
+          "term": "navigating",
+          "start": 4,
+          "end": 14,
+          "senseId": "navigate-mind",
+          "lemma": "navigate",
+          "translation": "navegando",
+          "meaning": "A forma em -ing compara a tentativa de entender os pensamentos a buscar um rumo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t42-3",
+          "term": "I'm",
+          "start": 16,
+          "end": 19,
+          "senseId": "i-am-progressive",
+          "lemma": "I am",
+          "translation": "tô",
+          "meaning": "“I’m” equivale a I am e auxilia o verbo em -ing que vem a seguir.",
+          "kind": "contração"
+        },
+        {
+          "id": "t42-4",
+          "term": "navigating",
+          "start": 20,
+          "end": 30,
+          "senseId": "navigate-mind",
+          "lemma": "navigate",
+          "translation": "navegando",
+          "meaning": "A forma em -ing compara a tentativa de entender os pensamentos a buscar um rumo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t42-5",
+          "term": "my",
+          "start": 31,
+          "end": 33,
+          "senseId": "my",
+          "lemma": "my",
+          "translation": "minha",
+          "meaning": "Indica que a mente é de quem canta.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t42-6",
+          "term": "head",
+          "start": 34,
+          "end": 38,
+          "senseId": "head-mind",
+          "lemma": "head",
+          "translation": "mente",
+          "meaning": "Representa o mundo interior por onde o cantor tenta se orientar.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t43",
+      "en": "Give me some advice",
+      "pt": "Me dê um conselho",
+      "annotations": [
+        {
+          "id": "t43-1",
+          "term": "Give",
+          "start": 0,
+          "end": 4,
+          "senseId": "gave",
+          "lemma": "give",
+          "translation": "dê",
+          "meaning": "No imperativo, pede à outra pessoa que ofereça orientação.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t43-2",
+          "term": "me",
+          "start": 5,
+          "end": 7,
+          "senseId": "me",
+          "lemma": "me",
+          "translation": "me",
+          "meaning": "Indica quem recebe o conselho pedido.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t43-3",
+          "term": "some",
+          "start": 8,
+          "end": 12,
+          "senseId": "some-unspecified",
+          "lemma": "some",
+          "translation": "um pouco de",
+          "meaning": "Indica quantidade indefinida. Com advice, a tradução natural pode ser “um conselho”.",
+          "kind": "determinante"
+        },
+        {
+          "id": "t43-5",
+          "term": "some advice",
+          "start": 8,
+          "end": 19,
+          "senseId": "some-advice",
+          "lemma": "some advice",
+          "translation": "um conselho",
+          "meaning": "Uma forma de pedir orientação sem contar os conselhos individualmente.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t43-4",
+          "term": "advice",
+          "start": 13,
+          "end": 19,
+          "senseId": "advice",
+          "lemma": "advice",
+          "translation": "conselho",
+          "meaning": "Orientação sobre como agir. Em inglês, advice é incontável e não recebe artigo indefinido.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t44",
+      "en": "I am wasting all this time",
+      "pt": "Estou desperdiçando esse tempo todo",
+      "annotations": [
+        {
+          "id": "t44-1",
+          "term": "I",
+          "start": 0,
+          "end": 1,
+          "senseId": "i",
+          "lemma": "i",
+          "translation": "eu",
+          "meaning": "Identifica quem canta como sujeito da ação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t44-2",
+          "term": "am",
+          "start": 2,
+          "end": 4,
+          "senseId": "be-progressive",
+          "lemma": "be",
+          "translation": "estou",
+          "meaning": "Forma de be usada com I para construir o presente contínuo com wasting.",
+          "kind": "auxiliar"
+        },
+        {
+          "id": "t44-3",
+          "term": "wasting",
+          "start": 5,
+          "end": 12,
+          "senseId": "wasting",
+          "lemma": "waste",
+          "translation": "desperdiçando",
+          "meaning": "A forma em -ing mostra que o cantor sente que continua perdendo tempo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t44-7",
+          "term": "wasting all this time",
+          "start": 5,
+          "end": 26,
+          "senseId": "waste-time",
+          "lemma": "waste time",
+          "translation": "desperdiçar todo esse tempo",
+          "meaning": "Deixar passar o tempo sem aproveitá-lo.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t44-4",
+          "term": "all",
+          "start": 13,
+          "end": 16,
+          "senseId": "all",
+          "lemma": "all",
+          "translation": "todo",
+          "meaning": "Antes de this time, inclui todo o tempo que o cantor sente estar perdendo.",
+          "kind": "determinante"
+        },
+        {
+          "id": "t44-5",
+          "term": "this",
+          "start": 17,
+          "end": 21,
+          "senseId": "this-p023",
+          "lemma": "this",
+          "translation": "esse",
+          "meaning": "Antes de time, aponta para o período de que o cantor está falando.",
+          "kind": "determinante"
+        },
+        {
+          "id": "t44-6",
+          "term": "time",
+          "start": 22,
+          "end": 26,
+          "senseId": "time",
+          "lemma": "time",
+          "translation": "tempo",
+          "meaning": "Duração que o cantor sente estar desperdiçando.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t45",
+      "en": "My, oh my",
+      "pt": "Nossa, minha nossa!",
+      "annotations": [
+        {
+          "id": "t45-1",
+          "term": "My",
+          "start": 0,
+          "end": 2,
+          "senseId": "my-exclaim",
+          "lemma": "my",
+          "translation": "nossa",
+          "meaning": "Em “my, oh my”, expressa espanto. Aqui não indica posse.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t45-4",
+          "term": "My, oh my",
+          "start": 0,
+          "end": 9,
+          "senseId": "my-oh-my",
+          "lemma": "my, oh my",
+          "translation": "nossa, minha nossa",
+          "meaning": "Exclamação de espanto que se repete ao longo da música.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t45-2",
+          "term": "oh",
+          "start": 4,
+          "end": 6,
+          "senseId": "oh-exclaim",
+          "lemma": "oh",
+          "translation": "ah",
+          "meaning": "Reforça a surpresa entre as duas exclamações.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t45-3",
+          "term": "my",
+          "start": 7,
+          "end": 9,
+          "senseId": "my-exclaim",
+          "lemma": "my",
+          "translation": "nossa",
+          "meaning": "Em “my, oh my”, expressa espanto. Aqui não indica posse.",
+          "kind": "interjeição"
+        }
+      ]
+    },
+    {
+      "id": "t46",
+      "en": "Pardon my delay",
+      "pt": "Desculpe a demora",
+      "annotations": [
+        {
+          "id": "t46-1",
+          "term": "Pardon",
+          "start": 0,
+          "end": 6,
+          "senseId": "pardon-forgive",
+          "lemma": "pardon",
+          "translation": "desculpe",
+          "meaning": "Imperativo usado para pedir que a outra pessoa perdoe a demora.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t46-4",
+          "term": "Pardon my delay",
+          "start": 0,
+          "end": 15,
+          "senseId": "pardon-my-delay",
+          "lemma": "pardon my delay",
+          "translation": "desculpe a demora",
+          "meaning": "Pedido de desculpas por ter demorado a responder.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t46-2",
+          "term": "my",
+          "start": 7,
+          "end": 9,
+          "senseId": "my",
+          "lemma": "my",
+          "translation": "minha",
+          "meaning": "A demora é de quem pede desculpas.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t46-3",
+          "term": "delay",
+          "start": 10,
+          "end": 15,
+          "senseId": "delay",
+          "lemma": "delay",
+          "translation": "demora",
+          "meaning": "Tempo que o cantor leva para dar uma resposta.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t47",
+      "en": "I'm navigating, I'm navigating my head",
+      "pt": "Tô navegando, tô navegando pela minha mente",
+      "annotations": [
+        {
+          "id": "t47-1",
+          "term": "I'm",
+          "start": 0,
+          "end": 3,
+          "senseId": "i-am-progressive",
+          "lemma": "I am",
+          "translation": "tô",
+          "meaning": "“I’m” equivale a I am e auxilia o verbo em -ing que vem a seguir.",
+          "kind": "contração"
+        },
+        {
+          "id": "t47-2",
+          "term": "navigating",
+          "start": 4,
+          "end": 14,
+          "senseId": "navigate-mind",
+          "lemma": "navigate",
+          "translation": "navegando",
+          "meaning": "A forma em -ing compara a tentativa de entender os pensamentos a buscar um rumo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t47-3",
+          "term": "I'm",
+          "start": 16,
+          "end": 19,
+          "senseId": "i-am-progressive",
+          "lemma": "I am",
+          "translation": "tô",
+          "meaning": "“I’m” equivale a I am e auxilia o verbo em -ing que vem a seguir.",
+          "kind": "contração"
+        },
+        {
+          "id": "t47-4",
+          "term": "navigating",
+          "start": 20,
+          "end": 30,
+          "senseId": "navigate-mind",
+          "lemma": "navigate",
+          "translation": "navegando",
+          "meaning": "A forma em -ing compara a tentativa de entender os pensamentos a buscar um rumo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t47-5",
+          "term": "my",
+          "start": 31,
+          "end": 33,
+          "senseId": "my",
+          "lemma": "my",
+          "translation": "minha",
+          "meaning": "Indica que a mente é de quem canta.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t47-6",
+          "term": "head",
+          "start": 34,
+          "end": 38,
+          "senseId": "head-mind",
+          "lemma": "head",
+          "translation": "mente",
+          "meaning": "Representa o mundo interior por onde o cantor tenta se orientar.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t48",
+      "en": "Disassociate",
+      "pt": "Me desligo",
+      "annotations": [
+        {
+          "id": "t48-1",
+          "term": "Disassociate",
+          "start": 0,
+          "end": 12,
+          "senseId": "disassociate-detach",
+          "lemma": "disassociate",
+          "translation": "me desligo",
+          "meaning": "O verbo aparece sozinho e sugere um afastamento mental do que acontece ao redor.",
+          "kind": "verbo"
+        }
+      ]
+    },
+    {
+      "id": "t49",
+      "en": "I'm navigating, I'm navigating my head",
+      "pt": "Tô navegando, tô navegando pela minha mente",
+      "annotations": [
+        {
+          "id": "t49-1",
+          "term": "I'm",
+          "start": 0,
+          "end": 3,
+          "senseId": "i-am-progressive",
+          "lemma": "I am",
+          "translation": "tô",
+          "meaning": "“I’m” equivale a I am e auxilia o verbo em -ing que vem a seguir.",
+          "kind": "contração"
+        },
+        {
+          "id": "t49-2",
+          "term": "navigating",
+          "start": 4,
+          "end": 14,
+          "senseId": "navigate-mind",
+          "lemma": "navigate",
+          "translation": "navegando",
+          "meaning": "A forma em -ing compara a tentativa de entender os pensamentos a buscar um rumo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t49-3",
+          "term": "I'm",
+          "start": 16,
+          "end": 19,
+          "senseId": "i-am-progressive",
+          "lemma": "I am",
+          "translation": "tô",
+          "meaning": "“I’m” equivale a I am e auxilia o verbo em -ing que vem a seguir.",
+          "kind": "contração"
+        },
+        {
+          "id": "t49-4",
+          "term": "navigating",
+          "start": 20,
+          "end": 30,
+          "senseId": "navigate-mind",
+          "lemma": "navigate",
+          "translation": "navegando",
+          "meaning": "A forma em -ing compara a tentativa de entender os pensamentos a buscar um rumo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t49-5",
+          "term": "my",
+          "start": 31,
+          "end": 33,
+          "senseId": "my",
+          "lemma": "my",
+          "translation": "minha",
+          "meaning": "Indica que a mente é de quem canta.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "t49-6",
+          "term": "head",
+          "start": 34,
+          "end": 38,
+          "senseId": "head-mind",
+          "lemma": "head",
+          "translation": "mente",
+          "meaning": "Representa o mundo interior por onde o cantor tenta se orientar.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t50",
+      "en": "Give me some advice (Give me some advice)",
+      "pt": "Me dê um conselho (me dê um conselho)",
+      "annotations": [
+        {
+          "id": "t50-1",
+          "term": "Give",
+          "start": 0,
+          "end": 4,
+          "senseId": "gave",
+          "lemma": "give",
+          "translation": "dê",
+          "meaning": "No imperativo, pede à outra pessoa que ofereça orientação.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t50-2",
+          "term": "me",
+          "start": 5,
+          "end": 7,
+          "senseId": "me",
+          "lemma": "me",
+          "translation": "me",
+          "meaning": "Indica quem recebe o conselho pedido.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t50-3",
+          "term": "some",
+          "start": 8,
+          "end": 12,
+          "senseId": "some-unspecified",
+          "lemma": "some",
+          "translation": "um pouco de",
+          "meaning": "Indica quantidade indefinida. Com advice, a tradução natural pode ser “um conselho”.",
+          "kind": "determinante"
+        },
+        {
+          "id": "t50-9",
+          "term": "some advice",
+          "start": 8,
+          "end": 19,
+          "senseId": "some-advice",
+          "lemma": "some advice",
+          "translation": "um conselho",
+          "meaning": "Uma forma de pedir orientação sem contar os conselhos individualmente.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t50-4",
+          "term": "advice",
+          "start": 13,
+          "end": 19,
+          "senseId": "advice",
+          "lemma": "advice",
+          "translation": "conselho",
+          "meaning": "Orientação sobre como agir. Em inglês, advice é incontável e não recebe artigo indefinido.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t50-5",
+          "term": "Give",
+          "start": 21,
+          "end": 25,
+          "senseId": "gave",
+          "lemma": "give",
+          "translation": "dê",
+          "meaning": "No imperativo, pede à outra pessoa que ofereça orientação.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t50-6",
+          "term": "me",
+          "start": 26,
+          "end": 28,
+          "senseId": "me",
+          "lemma": "me",
+          "translation": "me",
+          "meaning": "Indica quem recebe o conselho pedido.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t50-7",
+          "term": "some",
+          "start": 29,
+          "end": 33,
+          "senseId": "some-unspecified",
+          "lemma": "some",
+          "translation": "um pouco de",
+          "meaning": "Indica quantidade indefinida. Com advice, a tradução natural pode ser “um conselho”.",
+          "kind": "determinante"
+        },
+        {
+          "id": "t50-10",
+          "term": "some advice",
+          "start": 29,
+          "end": 40,
+          "senseId": "some-advice",
+          "lemma": "some advice",
+          "translation": "um conselho",
+          "meaning": "Uma forma de pedir orientação sem contar os conselhos individualmente.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t50-8",
+          "term": "advice",
+          "start": 34,
+          "end": 40,
+          "senseId": "advice",
+          "lemma": "advice",
+          "translation": "conselho",
+          "meaning": "Orientação sobre como agir. Em inglês, advice é incontável e não recebe artigo indefinido.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "t51",
+      "en": "I am wasting all this time (Wasting)",
+      "pt": "Estou desperdiçando esse tempo todo (desperdiçando)",
+      "annotations": [
+        {
+          "id": "t51-1",
+          "term": "I",
+          "start": 0,
+          "end": 1,
+          "senseId": "i",
+          "lemma": "i",
+          "translation": "eu",
+          "meaning": "Identifica quem canta como sujeito da ação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "t51-2",
+          "term": "am",
+          "start": 2,
+          "end": 4,
+          "senseId": "be-progressive",
+          "lemma": "be",
+          "translation": "estou",
+          "meaning": "Forma de be usada com I para construir o presente contínuo com wasting.",
+          "kind": "auxiliar"
+        },
+        {
+          "id": "t51-3",
+          "term": "wasting",
+          "start": 5,
+          "end": 12,
+          "senseId": "wasting",
+          "lemma": "waste",
+          "translation": "desperdiçando",
+          "meaning": "A forma em -ing mostra que o cantor sente que continua perdendo tempo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "t51-8",
+          "term": "wasting all this time",
+          "start": 5,
+          "end": 26,
+          "senseId": "waste-time",
+          "lemma": "waste time",
+          "translation": "desperdiçar todo esse tempo",
+          "meaning": "Deixar passar o tempo sem aproveitá-lo.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t51-4",
+          "term": "all",
+          "start": 13,
+          "end": 16,
+          "senseId": "all",
+          "lemma": "all",
+          "translation": "todo",
+          "meaning": "Antes de this time, inclui todo o tempo que o cantor sente estar perdendo.",
+          "kind": "determinante"
+        },
+        {
+          "id": "t51-5",
+          "term": "this",
+          "start": 17,
+          "end": 21,
+          "senseId": "this-p023",
+          "lemma": "this",
+          "translation": "esse",
+          "meaning": "Antes de time, aponta para o período de que o cantor está falando.",
+          "kind": "determinante"
+        },
+        {
+          "id": "t51-6",
+          "term": "time",
+          "start": 22,
+          "end": 26,
+          "senseId": "time",
+          "lemma": "time",
+          "translation": "tempo",
+          "meaning": "Duração que o cantor sente estar desperdiçando.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "t51-7",
+          "term": "Wasting",
+          "start": 28,
+          "end": 35,
+          "senseId": "wasting",
+          "lemma": "waste",
+          "translation": "desperdiçando",
+          "meaning": "A forma em -ing mostra que o cantor sente que continua perdendo tempo.",
+          "kind": "verbo"
+        }
+      ]
+    },
+    {
+      "id": "t52",
+      "en": "My, oh my",
+      "pt": "Nossa, minha nossa!",
+      "annotations": [
+        {
+          "id": "t52-1",
+          "term": "My",
+          "start": 0,
+          "end": 2,
+          "senseId": "my-exclaim",
+          "lemma": "my",
+          "translation": "nossa",
+          "meaning": "Em “my, oh my”, expressa espanto. Aqui não indica posse.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t52-4",
+          "term": "My, oh my",
+          "start": 0,
+          "end": 9,
+          "senseId": "my-oh-my",
+          "lemma": "my, oh my",
+          "translation": "nossa, minha nossa",
+          "meaning": "Exclamação de espanto que se repete ao longo da música.",
+          "kind": "expressão"
+        },
+        {
+          "id": "t52-2",
+          "term": "oh",
+          "start": 4,
+          "end": 6,
+          "senseId": "oh-exclaim",
+          "lemma": "oh",
+          "translation": "ah",
+          "meaning": "Reforça a surpresa entre as duas exclamações.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "t52-3",
+          "term": "my",
+          "start": 7,
+          "end": 9,
+          "senseId": "my-exclaim",
+          "lemma": "my",
+          "translation": "nossa",
+          "meaning": "Em “my, oh my”, expressa espanto. Aqui não indica posse.",
+          "kind": "interjeição"
+        }
+      ]
+    }
+  ]
+}

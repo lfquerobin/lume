@@ -8,13 +8,10 @@ playwright-report/
 *.log
 *.local
 .lume/
-# Conteúdo de leitura fornecido para uso local
-content/ReZero/
 prototipo/
 scripts/content.mjs
 
 SPEC.md
-content/Local/
 *.apk
 *.idsig
 *.keystore

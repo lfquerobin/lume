@@ -33,10 +33,11 @@ test('textos pessoais são validados e atualizados por versão', async () => {
   book.id = 'pessoal'
   await importBook(book)
   await assert.rejects(importBook(book))
-  await assert.rejects(importBook({ ...book, revision: 2, sentences: [] }))
+  const revision = book.revision + 1
+  await assert.rejects(importBook({ ...book, revision, sentences: [] }))
   assert.deepEqual(await personalBooks(), [book])
-  await importBook({ ...book, revision: 2 })
-  assert.equal((await personalBooks())[0].revision, 2)
+  await importBook({ ...book, revision })
+  assert.equal((await personalBooks())[0].revision, revision)
   await removeBook(book.id)
   assert.deepEqual(await personalBooks(), [])
 })

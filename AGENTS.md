@@ -32,24 +32,22 @@ as explicações em português brasileiro. O leitor funciona offline.
 - Leia o material completo antes de anotar. Confira início, fim, ordem, falas e
   créditos. Se o link estiver inacessível ou faltar um trecho, peça o original
   necessário. Não complete lacunas por conta própria.
-- Procure a obra em `content/`, inclusive nas pastas ignoradas pelo Git. Verifique
+- Procure a obra em `content/`. Verifique
   se é uma correção, um capítulo novo ou outro texto. Consulte o modelo
   [A Paper Boat](content/Contos/paper-boat.json) e o [validador](src/catalog.js).
 - Use um JSON UTF-8 por texto ou capítulo, com recuo de dois espaços. O
   [gerador](scripts/catalog.mjs) lê recursivamente todo arquivo `.json` em
   `content/`. Guarde rascunhos e glossários auxiliares fora dessa árvore.
 
-| Situação | Destino de um texto novo | `permission` |
-| --- | --- | --- |
-| Uso pessoal ou autorização de redistribuição incerta | `content/Local/<obra>/<id>.json` | `"local"` |
-| Obra privada já organizada em pasta ignorada | Mesma pasta e convenção dos demais capítulos | `"local"` |
-| Texto destinado ao catálogo público com redistribuição autorizada | `content/<coleção>/<id>.json` | `"public"` |
+O projeto tem um catálogo único. Salve textos em `content/<coleção>/<id>.json`
+com `permission: "public"` e inclua os JSON no Git. Mantenha a pasta e os IDs
+das obras existentes. Site e APK leem todos os textos com [readBooks](scripts/books.mjs).
+Uma permissão diferente interrompe a compilação. Mantenha rascunhos, backups e
+originais de trabalho fora de `content/` e do Git.
 
-Um link acessível não comprova autorização de redistribuição. Para material
-privado, confirme que `git check-ignore -v -- <caminho>` identifica a regra
-esperada e que `git ls-files -- <caminho>` não lista o arquivo. A permissão
-`local` filtra a distribuição pública, mas não impede um commit. Proteja também
-originais e arquivos intermediários. Nunca force sua inclusão no Git.
+Ao publicar textos na `main`, confira a execução do GitHub Pages, o manifesto
+e os arquivos publicados. O APK 1.0.1 já recebe atualizações pela biblioteca.
+Uma nova edição do catálogo dispensa uma nova release do aplicativo.
 
 ## 2. Organize a obra e preserve o progresso
 
@@ -142,7 +140,7 @@ outro sentido.
 
 O [treino](src/study.js) agrupa exemplos por `senseId` em toda a biblioteca.
 Antes de criar um ID, procure pelo lema, pelas formas flexionadas e pelas
-expressões correspondentes nos JSON existentes, inclusive os locais. Compare
+expressões correspondentes nos JSON existentes. Compare
 as frases e explicações, pois a tradução isolada pode ser ambígua.
 
 Consulte também as [equivalências revisadas](src/senses.js). Use o ID
@@ -172,10 +170,9 @@ dos cartões salvos.
 - [ ] Verifiquei IDs e revisão contra a versão anterior, quando houver.
 - [ ] Executei `npm run audit:content` na raiz. Corrigi erros estruturais e
       de UTF-8 e examinei os avisos de grafia, contrações, expressões sobrepostas
-      e possíveis conflitos entre lemas e sentidos. O comando inclui os textos
-      locais e não altera arquivos. Um aviso pode corresponder a uma escolha
+      e possíveis conflitos entre lemas e sentidos. O comando verifica o catálogo e não altera arquivos. Um aviso pode corresponder a uma escolha
       legítima da fonte. Registre pendências sem expor trechos privados.
-- [ ] Executei `npm run build` na raiz em modo local e conferi a quantidade de
+- [ ] Executei `npm run build` na raiz e conferi a quantidade de
       textos. O comando inclui `npm run catalog`, que valida campos, IDs de
       textos, frases e anotações, intervalos e cobertura. Ele não avalia a
       tradução, a escolha de sentidos ou o aumento da revisão entre versões.
@@ -185,8 +182,7 @@ dos cartões salvos.
 - [ ] Atualizei a documentação e o histórico de mudanças conforme a regra
       geral deste guia. Conferi os créditos e o escopo da distribuição.
 - [ ] Conferi `git status --short` e os arquivos alterados. Não editei
-      `public/catalog/` nem `dist/` manualmente. Uma compilação local pode
-      conter textos privados. Não publique seus artefatos.
+      `public/catalog/` nem `dist/` manualmente. Publique pelo fluxo do GitHub Pages.
 
 Ao entregar, informe o caminho do JSON, a revisão, a quantidade de trechos,
 a permissão, os testes executados e qualquer pendência de fonte ou revisão.

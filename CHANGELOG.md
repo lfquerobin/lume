@@ -1,5 +1,11 @@
 # Histórico de mudanças do Lume
 
+## Ainda sem versão
+
+- O site e o Android usam o mesmo catálogo do GitHub Pages. A biblioteca reúne *A Paper Boat*, *Navigating*, o prólogo e o capítulo 1 do arco 1 de *Re:Zero*. Em **Biblioteca → Verificar agora**, o APK 1.0.1 recebe os textos sem reinstalação.
+- O novo capítulo inclui 117 trechos traduzidos, 1.590 ocorrências de palavras e números e 132 expressões na revisão 1. Os três textos anteriores estão na revisão 2 e mantêm seus IDs.
+- A compilação do site e a do Android validam a mesma lista de arquivos. O teste do catálogo confere a inclusão de subpastas, a remoção das edições antigas e a rejeição de arquivos sem marcação pública.
+
 ## 1.0.1 · 14 de dezembro de 2026
 
 ### Leitura e treino

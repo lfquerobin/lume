@@ -14,7 +14,8 @@ let assets = process.argv[2] ? extract(process.argv[2]) : latest
 const library = JSON.parse(readFileSync(join(latest, 'library.json'), 'utf8'))
 const re = library.find((b) => b.folder === 'Re:Zero')
 assert.equal(re.sentences.length, 50)
-assert.equal(re.sentences.flatMap((s) => s.annotations).length, 580)
+const phrases = re.revision === 1 ? 21 : 29
+assert.equal(re.sentences.flatMap((s) => s.annotations).length, 559 + phrases)
 assert.equal(re.author, 'Tappei Nagatsuki')
 assert.equal(re.translator, 'SNUserTL')
 const browser = await chromium.launch({ channel: 'msedge' })
@@ -89,7 +90,7 @@ try {
   }
   assert.deepEqual(errors, [])
   console.log(
-    'APK offline OK: Re:Zero, 50 frases, 559 palavras, 21 expressões, treino persistido, interfaces de voz e cópia simuladas.',
+    `APK offline OK: Re:Zero, 50 frases, 559 palavras, ${phrases} expressões, treino persistido, interfaces de voz e cópia simuladas.`,
   )
 } finally {
   await browser.close()

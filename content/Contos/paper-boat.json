@@ -6,7 +6,7 @@
   "chapter": "Viagem de trem",
   "source": "Original",
   "permission": "public",
-  "revision": 1,
+  "revision": 2,
   "sentences": [
     {
       "id": "t01",
@@ -76,7 +76,7 @@
           "senseId": "last-final",
           "lemma": "last",
           "translation": "último",
-          "meaning": "Indica que já não passariam outros trens naquela noite.",
+          "meaning": "Identifica o último trem disponível para voltar para casa.",
           "kind": "adjetivo"
         },
         {
@@ -412,8 +412,8 @@
           "senseId": "our",
           "lemma": "our",
           "translation": "nosso",
-          "meaning": "Inclui a pessoa que conta a história e a garota.",
-          "kind": "pronome"
+          "meaning": "Antes de boat, indica que o barco é apresentado como algo que a garota e quem conta a história compartilham.",
+          "kind": "possessivo"
         },
         {
           "id": "t05-6",
@@ -434,7 +434,7 @@
           "senseId": "sailed",
           "lemma": "sail",
           "translation": "navegou",
-          "meaning": "Passado de sail. Aqui descreve o movimento imaginado do reflexo do barco.",
+          "meaning": "Passado de sail. Quem conta a história imagina o barquinho navegando ao lado da lua.",
           "kind": "verbo"
         },
         {
@@ -590,8 +590,8 @@
           "end": 11,
           "senseId": "next-following",
           "lemma": "next",
-          "translation": "próxima",
-          "meaning": "A primeira parada que viria a seguir.",
+          "translation": "seguinte",
+          "meaning": "Indica a primeira parada depois de o trem entrar no túnel.",
           "kind": "adjetivo"
         },
         {

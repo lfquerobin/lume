@@ -20,34 +20,40 @@ const book = JSON.parse(
 )
 const encode = (input) => new TextEncoder().encode(JSON.stringify(input))
 
-test('o catálogo público não contém arquivos locais de uma compilação anterior', async (t) => {
+test('o catálogo reúne todas as coleções e remove arquivos de edições antigas', async (t) => {
   const cwd = await mkdtemp(join(tmpdir(), 'lume-catalog-'))
   t.after(() => rm(cwd, { recursive: true, force: true }))
-  const run = (mode) =>
+  const run = () =>
     execFileSync(
       process.execPath,
       [fileURLToPath(new URL('../scripts/catalog.mjs', import.meta.url))],
-      {
-        cwd,
-        env: { ...process.env, LUME_PUBLIC_BUILD: mode },
-      },
+      { cwd, stdio: 'pipe' },
     )
-  await mkdir(join(cwd, 'content'))
-  await writeFile(join(cwd, 'content', 'original.json'), encode(book))
-  await writeFile(
-    join(cwd, 'content', 'local.json'),
-    encode({ ...book, id: 'personal', permission: 'local' }),
-  )
-  run('0')
+  const content = join(cwd, 'content')
+  await mkdir(join(content, 'serie'), { recursive: true })
+  await writeFile(join(content, 'original.json'), encode(book))
+  const path = join(content, 'serie', 'capitulo.json')
+  const chapter = { ...book, id: 'capitulo' }
+  await writeFile(path, encode(chapter))
+  run()
   const dir = join(cwd, 'public', 'catalog')
-  assert.equal((await readdir(dir)).length, 3)
-  run('1')
-  const manifest = JSON.parse(await readFile(join(dir, 'manifest.json'), 'utf8'))
+  const manifest = async () => JSON.parse(await readFile(join(dir, 'manifest.json'), 'utf8'))
+  const first = await manifest()
   assert.deepEqual(
-    manifest.files.map((f) => f.id),
-    [book.id],
+    first.files.map((f) => f.id),
+    [book.id, chapter.id],
   )
-  assert.deepEqual((await readdir(dir)).sort(), ['manifest.json', manifest.files[0].path].sort())
+  await writeFile(path, encode({ ...chapter, revision: chapter.revision + 1 }))
+  run()
+  const second = await manifest()
+  assert.notEqual(first.files[1].path, second.files[1].path)
+  assert.deepEqual(
+    (await readdir(dir)).sort(),
+    ['manifest.json', ...second.files.map((f) => f.path)].sort(),
+  )
+  await writeFile(path, encode({ ...chapter, permission: 'local' }))
+  assert.throws(run, /permission/)
+  assert.deepEqual(await manifest(), second)
 })
 
 test('valida palavras, expressões, IDs e permissões de distribuição', () => {
@@ -132,7 +138,11 @@ test('sincronização incremental preserva a versão local e reaproveita arquivo
   await syncCatalog()
   assert.deepEqual(requests, ['manifest.json'])
 
-  const changed = { ...book, revision: 2, title: 'Nova edição' }
+  const changed = {
+    ...book,
+    revision: book.revision + 1,
+    title: 'Nova edição',
+  }
   const second = { ...book, id: 'second-book' }
   release = await prepare(changed, second)
   interrupted = release.files[1].path

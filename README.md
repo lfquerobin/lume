@@ -27,7 +27,7 @@ A página HTML da pasta dist precisa ser servida por HTTP local ou HTTPS. Abrir 
 O endereço 127.0.0.1 só vale no computador que está rodando o servidor. Para instalar no telefone, sirva a versão publicada por HTTPS. O fluxo está em `.github/workflows/pages.yml`.
 
 1. Use um repositório com os arquivos do projeto e a branch principal `main`. Confira os arquivos antes do envio. Mantenha materiais pessoais fora do repositório. Não envie arquivos privados ao repositório.
-2. Em Settings → Pages → Build and deployment, selecione **GitHub Actions**. A execução manual do fluxo ou um envio à main valida e publica o catálogo público. O fluxo usa `LUME_PUBLIC_BUILD=1` e inclui apenas livros marcados com `permission: "public"`. O conto original *A Paper Boat* é o exemplo público. A cópia de desenvolvimento de dist contém textos privados. Não publique essa pasta manualmente.
+2. Em Settings → Pages → Build and deployment, selecione **GitHub Actions**. O fluxo publica o site e o [catálogo único](https://lfquerobin.github.io/lume/catalog/manifest.json) a cada envio à `main` ou execução manual. Após a publicação, use **Biblioteca → Verificar agora** no site ou no APK 1.0.1. Saia do texto aberto e volte à biblioteca para ver a atualização. O conteúdo baixado fica disponível offline.
 3. No Android, abra o site e escolha instalar pelo menu do navegador. No iPhone, use Safari → Compartilhar → Adicionar à Tela de Início. Abra o ícone e aguarde a indicação de disponibilidade offline. O app consulta o catálogo ao abrir, ao voltar ao primeiro plano e quando a rede retorna. O conteúdo em leitura é preservado até sair do leitor. A nova interface é ativada ao fechar todas as abas da versão anterior e voltar a abrir.
 4. A instalação pública tem armazenamento próprio. Use o backup para transferir o progresso. Não há sincronização automática de dados pessoais entre aparelhos.
 
@@ -39,13 +39,11 @@ Defina apenas o ID público na variável de repositório **VITE_GOOGLE_CLIENT_ID
 
 ## Adicionar textos e testar
 
-Siga o [guia de preparação e revisão de textos](AGENTS.md) e use [A Paper Boat](content/Contos/paper-boat.json) como modelo. O catálogo lê os arquivos JSON de todas as subpastas de `content/`. Para uma nova obra pessoal, use `content/Local/<obra>/<id>.json` com `permission: "local"`. Essa pasta é ignorada pelo Git.
+Siga o [guia de preparação e revisão de textos](AGENTS.md) e use [A Paper Boat](content/Contos/paper-boat.json) como modelo. O catálogo lê os arquivos JSON de todas as subpastas de `content/`. Salve cada obra ou capítulo em `content/<coleção>/<id>.json` com `permission: "public"`. Todos os JSON dessa pasta entram no catálogo. A compilação para se encontrar uma permissão diferente. Mantenha rascunhos e backups fora de `content/`.
 
 - `npm run catalog` valida os textos e gera o catálogo. A qualidade das traduções e o uso de cada `senseId` exigem revisão contextual.
-- `npm run audit:content` verifica também os arquivos locais e aponta grafias suspeitas, variações de contrações, expressões sobrepostas e possíveis conflitos entre sentidos e lemas. Os avisos pedem revisão humana e não alteram os textos. Erros estruturais ou de codificação UTF-8 inválida fazem o comando falhar.
+- `npm run audit:content` verifica os textos da biblioteca e aponta grafias suspeitas, variações de contrações, expressões sobrepostas e possíveis conflitos entre sentidos e lemas. Os avisos pedem revisão humana e não alteram os textos. Erros estruturais ou de codificação UTF-8 inválida fazem o comando falhar.
 - `npm run dev` abre o servidor de desenvolvimento, sem service worker.
 - `npm run build` valida e compila o catálogo, os recursos e o service worker.
 - `npm test` exercita a agenda, a persistência, o backup, o catálogo e o Drive com respostas simuladas.
 - `npm run test:browser` usa a versão compilada já servida na porta 4174. No Windows usa o Edge. Nos demais sistemas instale o Chromium do Playwright. As variáveis LUME_URL e BROWSER_CHANNEL permitem selecionar outro endereço e navegador. O teste usa perfis isolados.
-
-

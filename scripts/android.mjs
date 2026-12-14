@@ -10,7 +10,7 @@ import {
 } from 'node:fs'
 import { resolve, join } from 'node:path'
 import { randomBytes, createHash } from 'node:crypto'
-import { validateBook } from '../src/catalog.js'
+import { readBooks } from './books.mjs'
 import { build } from 'vite'
 
 const sdk = process.env.ANDROID_HOME
@@ -28,24 +28,21 @@ const assets = join(dir, 'www'),
   classes = join(dir, 'classes')
 for (const path of [assets, res, dex, classes, join(res, 'drawable-nodpi')])
   mkdirSync(path, { recursive: true })
-const books = []
-for (const path of readdirSync('content', { recursive: true }).sort()) {
-  if (!path.endsWith('.json')) continue
-  const book = JSON.parse(readFileSync(join('content', path), 'utf8').replace(/^\uFEFF/, ''))
-  validateBook(book)
-  if (books.some((b) => b.id === book.id)) throw Error('ID repetido')
-  books.push(book)
-}
-if (!books.length) throw Error('Catálogo vazio')
+const books = await readBooks()
 console.log(
-  'Materiais incorporados ao APK privado:',
+  'Materiais incorporados ao APK:',
   books.map((b) => b.title),
 )
 writeFileSync(join(assets, 'library.json'), JSON.stringify(books))
 await build({
   mode: 'android',
   base: './',
-  build: { assetsDir: '', outDir: join(dir, 'build'), copyPublicDir: false, target: 'chrome100' },
+  build: {
+    assetsDir: '',
+    outDir: join(dir, 'build'),
+    copyPublicDir: false,
+    target: 'chrome100',
+  },
 })
 cpSync(join(dir, 'build'), assets, { recursive: true })
 for (const file of ['icon.svg', 'icon-192.png', 'icon-512.png', 'manifest.webmanifest'])
@@ -112,7 +109,10 @@ const ks = join(signing, 'lume.p12'),
 if (!existsSync(ks)) {
   mkdirSync(signing, { recursive: true, mode: 0o700 })
   if (!existsSync(pw))
-    writeFileSync(pw, randomBytes(36).toString('hex'), { flag: 'wx', mode: 0o600 })
+    writeFileSync(pw, randomBytes(36).toString('hex'), {
+      flag: 'wx',
+      mode: 0o600,
+    })
   run(
     'keytool',
     '-genkeypair',
@@ -135,7 +135,9 @@ if (!existsSync(ks)) {
   )
 }
 const { version } = JSON.parse(readFileSync('package.json', 'utf8'))
-if (!readFileSync('android/AndroidManifest.xml', 'utf8').includes(`android:versionName="${version}"`))
+if (
+  !readFileSync('android/AndroidManifest.xml', 'utf8').includes(`android:versionName="${version}"`)
+)
   throw Error('Versão do manifesto diferente da versão do pacote')
 const out = resolve(`Lume-${version}.apk`)
 const signer = (...args) => java('-jar', join(tools, 'lib', 'apksigner.jar'), ...args)

@@ -1,0 +1,6833 @@
+{
+  "id": "rezero-prologo",
+  "folder": "Re:Zero",
+  "title": "Waste Heat Of The Beginning",
+  "chapter": "Prólogo",
+  "arc": "Arco 1",
+  "author": "Tappei Nagatsuki",
+  "source": "https://witchculttranslation.com/2021/05/19/prologue-waste-heat-of-the-beginning/",
+  "original": "https://ncode.syosetu.com/n2267be/503/",
+  "translator": "SNUserTL",
+  "published": "2021-05-19",
+  "permission": "public",
+  "revision": 2,
+  "sentences": [
+    {
+      "id": "p001",
+      "en": "―This is really bad.",
+      "pt": "―A coisa tá feia mesmo.",
+      "annotations": [
+        {
+          "id": "p001-1",
+          "senseId": "this",
+          "start": 1,
+          "end": 5,
+          "term": "This",
+          "lemma": "this",
+          "translation": "a situação",
+          "meaning": "This aponta para o que está acontecendo com ele naquele instante.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p001-2",
+          "senseId": "is",
+          "start": 6,
+          "end": 8,
+          "term": "is",
+          "lemma": "be",
+          "translation": "é",
+          "meaning": "Presente do verbo be na terceira pessoa.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p001-3",
+          "senseId": "really",
+          "start": 9,
+          "end": 15,
+          "term": "really",
+          "lemma": "really",
+          "translation": "mesmo",
+          "meaning": "Reforça a gravidade da situação.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p001-4",
+          "senseId": "bad",
+          "start": 16,
+          "end": 19,
+          "term": "bad",
+          "lemma": "bad",
+          "translation": "ruim, feia",
+          "meaning": "Bad descreve a gravidade da situação. Em português informal, dizemos que a coisa está feia.",
+          "kind": "adjetivo"
+        }
+      ]
+    },
+    {
+      "id": "p002",
+      "en": "He felt the hard floor against his cheek, and realized that he had collapsed onto his face.",
+      "pt": "Sentiu o chão duro contra a bochecha e percebeu que havia caído de bruços.",
+      "annotations": [
+        {
+          "id": "p002-1",
+          "senseId": "he",
+          "start": 0,
+          "end": 2,
+          "term": "He",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p002-2",
+          "senseId": "felt",
+          "start": 3,
+          "end": 7,
+          "term": "felt",
+          "lemma": "feel",
+          "translation": "sentiu",
+          "meaning": "Passado de feel. Percebeu pelo tato ou teve uma sensação.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p002-3",
+          "senseId": "the",
+          "start": 8,
+          "end": 11,
+          "term": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p002-4",
+          "senseId": "hard",
+          "start": 12,
+          "end": 16,
+          "term": "hard",
+          "lemma": "hard",
+          "translation": "duro",
+          "meaning": "Descreve uma superfície firme, que não cede ao toque.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p002-5",
+          "senseId": "floor",
+          "start": 17,
+          "end": 22,
+          "term": "floor",
+          "lemma": "floor",
+          "translation": "chão",
+          "meaning": "Superfície sobre a qual ele caiu.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p002-6",
+          "senseId": "against",
+          "start": 23,
+          "end": 30,
+          "term": "against",
+          "lemma": "against",
+          "translation": "contra",
+          "meaning": "Indica contato direto com uma superfície.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p002-7",
+          "senseId": "his",
+          "start": 31,
+          "end": 34,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p002-8",
+          "senseId": "cheek",
+          "start": 35,
+          "end": 40,
+          "term": "cheek",
+          "lemma": "cheek",
+          "translation": "bochecha",
+          "meaning": "Parte lateral do rosto.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p002-9",
+          "senseId": "and",
+          "start": 42,
+          "end": 45,
+          "term": "and",
+          "lemma": "and",
+          "translation": "e",
+          "meaning": "Une palavras ou ideias.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p002-10",
+          "senseId": "realized",
+          "start": 46,
+          "end": 54,
+          "term": "realized",
+          "lemma": "realize",
+          "translation": "percebeu",
+          "meaning": "Passado de realize. Deu-se conta de algo que já tinha acontecido.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p002-11",
+          "senseId": "that",
+          "start": 55,
+          "end": 59,
+          "term": "that",
+          "lemma": "that",
+          "translation": "que",
+          "meaning": "Introduz o conteúdo do que alguém percebe, diz ou pensa.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p002-12",
+          "senseId": "he",
+          "start": 60,
+          "end": 62,
+          "term": "he",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p002-13",
+          "senseId": "had",
+          "start": 63,
+          "end": 66,
+          "term": "had",
+          "lemma": "have",
+          "translation": "havia",
+          "meaning": "Com o particípio, indica uma ação anterior a outra no passado.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p002-14",
+          "senseId": "collapsed",
+          "start": 67,
+          "end": 76,
+          "term": "collapsed",
+          "lemma": "collapse",
+          "translation": "caído",
+          "meaning": "Particípio de collapse. A queda aconteceu antes de ele perceber o que havia acontecido.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p002-15",
+          "senseId": "onto",
+          "start": 77,
+          "end": 81,
+          "term": "onto",
+          "lemma": "onto",
+          "translation": "sobre",
+          "meaning": "Indica a parte do corpo que atingiu o chão na queda.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p002-16",
+          "senseId": "his",
+          "start": 82,
+          "end": 85,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p002-17",
+          "senseId": "face",
+          "start": 86,
+          "end": 90,
+          "term": "face",
+          "lemma": "face",
+          "translation": "rosto",
+          "meaning": "Parte da frente da cabeça.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p002-18",
+          "senseId": "had-collapsed",
+          "start": 63,
+          "end": 76,
+          "term": "had collapsed",
+          "lemma": "collapse",
+          "translation": "havia caído",
+          "meaning": "Had seguido do particípio de collapse situa a queda antes da percepção.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p003",
+      "en": "His strength was completely gone, and he had already lost sensation in his fingers.",
+      "pt": "Suas forças tinham se esgotado por completo, e ele já não sentia os dedos.",
+      "annotations": [
+        {
+          "id": "p003-1",
+          "senseId": "his",
+          "start": 0,
+          "end": 3,
+          "term": "His",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p003-2",
+          "senseId": "strength",
+          "start": 4,
+          "end": 12,
+          "term": "strength",
+          "lemma": "strength",
+          "translation": "força",
+          "meaning": "Capacidade física que lhe faltava.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p003-3",
+          "senseId": "was",
+          "start": 13,
+          "end": 16,
+          "term": "was",
+          "lemma": "be",
+          "translation": "era, estava",
+          "meaning": "Passado de be, também usado como auxiliar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p003-4",
+          "senseId": "completely",
+          "start": 17,
+          "end": 27,
+          "term": "completely",
+          "lemma": "completely",
+          "translation": "por completo",
+          "meaning": "Sem deixar nada de fora.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p003-5",
+          "senseId": "gone",
+          "start": 28,
+          "end": 32,
+          "term": "gone",
+          "lemma": "go",
+          "translation": "esgotada",
+          "meaning": "Já não restava força alguma.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p003-6",
+          "senseId": "and",
+          "start": 34,
+          "end": 37,
+          "term": "and",
+          "lemma": "and",
+          "translation": "e",
+          "meaning": "Une palavras ou ideias.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p003-7",
+          "senseId": "he",
+          "start": 38,
+          "end": 40,
+          "term": "he",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p003-8",
+          "senseId": "had",
+          "start": 41,
+          "end": 44,
+          "term": "had",
+          "lemma": "have",
+          "translation": "havia",
+          "meaning": "Com o particípio, indica uma ação anterior a outra no passado.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p003-9",
+          "senseId": "already",
+          "start": 45,
+          "end": 52,
+          "term": "already",
+          "lemma": "already",
+          "translation": "já",
+          "meaning": "Algo ocorreu antes do momento de referência.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p003-10",
+          "senseId": "lost",
+          "start": 53,
+          "end": 57,
+          "term": "lost",
+          "lemma": "lose",
+          "translation": "perdido",
+          "meaning": "Particípio de lose. Ele já não tinha sensibilidade nos dedos.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p003-11",
+          "senseId": "sensation",
+          "start": 58,
+          "end": 67,
+          "term": "sensation",
+          "lemma": "sensation",
+          "translation": "sensação",
+          "meaning": "Percepção física de uma parte do corpo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p003-12",
+          "senseId": "in",
+          "start": 68,
+          "end": 70,
+          "term": "in",
+          "lemma": "in",
+          "translation": "em",
+          "meaning": "Indica lugar, condição ou modo.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p003-13",
+          "senseId": "his",
+          "start": 71,
+          "end": 74,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p003-14",
+          "senseId": "fingers",
+          "start": 75,
+          "end": 82,
+          "term": "fingers",
+          "lemma": "finger",
+          "translation": "dedos",
+          "meaning": "Dedos das mãos.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "p004",
+      "en": "The heat from his core was so excruciating it made him want to tear his throat out.",
+      "pt": "O calor que vinha de dentro dele era tão insuportável que lhe dava vontade de arrancar a própria garganta.",
+      "annotations": [
+        {
+          "id": "p004-1",
+          "senseId": "the",
+          "start": 0,
+          "end": 3,
+          "term": "The",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p004-2",
+          "senseId": "heat",
+          "start": 4,
+          "end": 8,
+          "term": "heat",
+          "lemma": "heat",
+          "translation": "calor",
+          "meaning": "Sensação de temperatura alta, associada à dor.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p004-3",
+          "senseId": "from",
+          "start": 9,
+          "end": 13,
+          "term": "from",
+          "lemma": "from",
+          "translation": "de",
+          "meaning": "Marca a origem de algo.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p004-4",
+          "senseId": "his",
+          "start": 14,
+          "end": 17,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p004-5",
+          "senseId": "core",
+          "start": 18,
+          "end": 22,
+          "term": "core",
+          "lemma": "core",
+          "translation": "interior",
+          "meaning": "A parte mais profunda do corpo, de onde vinha o calor.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p004-6",
+          "senseId": "was",
+          "start": 23,
+          "end": 26,
+          "term": "was",
+          "lemma": "be",
+          "translation": "era, estava",
+          "meaning": "Passado de be, também usado como auxiliar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p004-7",
+          "senseId": "so",
+          "start": 27,
+          "end": 29,
+          "term": "so",
+          "lemma": "so",
+          "translation": "tão",
+          "meaning": "Indica intensidade antes de um adjetivo.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p004-8",
+          "senseId": "excruciating",
+          "start": 30,
+          "end": 42,
+          "term": "excruciating",
+          "lemma": "excruciating",
+          "translation": "insuportável",
+          "meaning": "Descreve uma dor ou sensação tão intensa que é quase impossível suportá-la.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p004-9",
+          "senseId": "it",
+          "start": 43,
+          "end": 45,
+          "term": "it",
+          "lemma": "it",
+          "translation": "ele",
+          "meaning": "Retoma o calor que provoca a reação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p004-10",
+          "senseId": "made",
+          "start": 46,
+          "end": 50,
+          "term": "made",
+          "lemma": "make",
+          "translation": "fez",
+          "meaning": "Passado de make. Indica que algo provocou uma reação.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p004-11",
+          "senseId": "him",
+          "start": 51,
+          "end": 54,
+          "term": "him",
+          "lemma": "him",
+          "translation": "o, a ele",
+          "meaning": "Pronome usado quando ele recebe a ação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p004-12",
+          "senseId": "want",
+          "start": 55,
+          "end": 59,
+          "term": "want",
+          "lemma": "want",
+          "translation": "querer",
+          "meaning": "Sentir vontade de fazer algo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p004-13",
+          "senseId": "to",
+          "start": 60,
+          "end": 62,
+          "term": "to",
+          "lemma": "to",
+          "translation": "marca do infinitivo",
+          "meaning": "Introduz a ação expressa pelo verbo seguinte, mesmo quando há um advérbio entre os dois.",
+          "kind": "partícula"
+        },
+        {
+          "id": "p004-14",
+          "senseId": "tear-remove",
+          "start": 63,
+          "end": 67,
+          "term": "tear",
+          "lemma": "tear",
+          "translation": "arrancar",
+          "meaning": "Em tear something out, significa arrancar algo à força.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p004-15",
+          "senseId": "his",
+          "start": 68,
+          "end": 71,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p004-16",
+          "senseId": "throat",
+          "start": 72,
+          "end": 78,
+          "term": "throat",
+          "lemma": "throat",
+          "translation": "garganta",
+          "meaning": "Parte interna do pescoço.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p004-17",
+          "senseId": "out",
+          "start": 79,
+          "end": 82,
+          "term": "out",
+          "lemma": "out",
+          "translation": "para fora",
+          "meaning": "Com tear, indica remoção à força.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p004-18",
+          "term": "tear his throat out",
+          "start": 63,
+          "end": 82,
+          "senseId": "tear-out",
+          "lemma": "tear out",
+          "translation": "arrancar a própria garganta",
+          "meaning": "Tear out indica arrancar algo à força. O objeto fica entre o verbo e a partícula.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p005",
+      "en": "―Hot, hot, hot, hot, hot, hot, hot.",
+      "pt": "―Quente, quente, quente, quente, quente, quente, quente.",
+      "annotations": [
+        {
+          "id": "p005-1",
+          "senseId": "hot",
+          "start": 1,
+          "end": 4,
+          "term": "Hot",
+          "lemma": "hot",
+          "translation": "quente",
+          "meaning": "Expressa a sensação de calor extremo.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p005-2",
+          "senseId": "hot",
+          "start": 6,
+          "end": 9,
+          "term": "hot",
+          "lemma": "hot",
+          "translation": "quente",
+          "meaning": "Expressa a sensação de calor extremo.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p005-3",
+          "senseId": "hot",
+          "start": 11,
+          "end": 14,
+          "term": "hot",
+          "lemma": "hot",
+          "translation": "quente",
+          "meaning": "Expressa a sensação de calor extremo.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p005-4",
+          "senseId": "hot",
+          "start": 16,
+          "end": 19,
+          "term": "hot",
+          "lemma": "hot",
+          "translation": "quente",
+          "meaning": "Expressa a sensação de calor extremo.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p005-5",
+          "senseId": "hot",
+          "start": 21,
+          "end": 24,
+          "term": "hot",
+          "lemma": "hot",
+          "translation": "quente",
+          "meaning": "Expressa a sensação de calor extremo.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p005-6",
+          "senseId": "hot",
+          "start": 26,
+          "end": 29,
+          "term": "hot",
+          "lemma": "hot",
+          "translation": "quente",
+          "meaning": "Expressa a sensação de calor extremo.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p005-7",
+          "senseId": "hot",
+          "start": 31,
+          "end": 34,
+          "term": "hot",
+          "lemma": "hot",
+          "translation": "quente",
+          "meaning": "Expressa a sensação de calor extremo.",
+          "kind": "adjetivo"
+        }
+      ]
+    },
+    {
+      "id": "p006",
+      "en": "The moment he opened his mouth to scream, what spilled forth was no shriek, it was a clump of blood.",
+      "pt": "No instante em que abriu a boca para gritar, o que saiu foi um coágulo de sangue em vez de um grito agudo.",
+      "annotations": [
+        {
+          "id": "p006-1",
+          "senseId": "the",
+          "start": 0,
+          "end": 3,
+          "term": "The",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p006-2",
+          "senseId": "moment",
+          "start": 4,
+          "end": 10,
+          "term": "moment",
+          "lemma": "moment",
+          "translation": "instante",
+          "meaning": "Um intervalo muito breve de tempo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p006-3",
+          "senseId": "he",
+          "start": 11,
+          "end": 13,
+          "term": "he",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p006-4",
+          "senseId": "opened",
+          "start": 14,
+          "end": 20,
+          "term": "opened",
+          "lemma": "open",
+          "translation": "abriu",
+          "meaning": "Passado de open.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p006-5",
+          "senseId": "his",
+          "start": 21,
+          "end": 24,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p006-6",
+          "senseId": "mouth",
+          "start": 25,
+          "end": 30,
+          "term": "mouth",
+          "lemma": "mouth",
+          "translation": "boca",
+          "meaning": "Parte do rosto usada para falar.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p006-7",
+          "senseId": "to",
+          "start": 31,
+          "end": 33,
+          "term": "to",
+          "lemma": "to",
+          "translation": "para",
+          "meaning": "Introduz um infinitivo que mostra a finalidade da ação ou o resultado possível.",
+          "kind": "partícula"
+        },
+        {
+          "id": "p006-8",
+          "senseId": "scream",
+          "start": 34,
+          "end": 40,
+          "term": "scream",
+          "lemma": "scream",
+          "translation": "gritar",
+          "meaning": "Emitir um som forte e agudo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p006-9",
+          "senseId": "what",
+          "start": 42,
+          "end": 46,
+          "term": "what",
+          "lemma": "what",
+          "translation": "o que",
+          "meaning": "Introduz aquilo que saiu da boca.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p006-10",
+          "senseId": "spilled",
+          "start": 47,
+          "end": 54,
+          "term": "spilled",
+          "lemma": "spill",
+          "translation": "jorrou",
+          "meaning": "Saiu sem controle, como um líquido derramado.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p006-11",
+          "senseId": "forth",
+          "start": 55,
+          "end": 60,
+          "term": "forth",
+          "lemma": "forth",
+          "translation": "para fora",
+          "meaning": "Indica movimento para a frente ou para fora.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p006-12",
+          "senseId": "was",
+          "start": 61,
+          "end": 64,
+          "term": "was",
+          "lemma": "be",
+          "translation": "era, estava",
+          "meaning": "Passado de be, também usado como auxiliar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p006-13",
+          "senseId": "no",
+          "start": 65,
+          "end": 67,
+          "term": "no",
+          "lemma": "no",
+          "translation": "não",
+          "meaning": "Em was no shriek, nega que o som esperado tenha saído.",
+          "kind": "determinante"
+        },
+        {
+          "id": "p006-14",
+          "senseId": "shriek",
+          "start": 68,
+          "end": 74,
+          "term": "shriek",
+          "lemma": "shriek",
+          "translation": "grito agudo",
+          "meaning": "Som estridente de dor ou medo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p006-15",
+          "senseId": "it",
+          "start": 76,
+          "end": 78,
+          "term": "it",
+          "lemma": "it",
+          "translation": "o que saiu",
+          "meaning": "Retoma o que saiu da boca quando ele tentou gritar.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p006-16",
+          "senseId": "was",
+          "start": 79,
+          "end": 82,
+          "term": "was",
+          "lemma": "be",
+          "translation": "era, estava",
+          "meaning": "Passado de be, também usado como auxiliar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p006-17",
+          "senseId": "a",
+          "start": 83,
+          "end": 84,
+          "term": "a",
+          "lemma": "a",
+          "translation": "um, uma",
+          "meaning": "Artigo indefinido antes de som consonantal.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p006-18",
+          "senseId": "clump",
+          "start": 85,
+          "end": 90,
+          "term": "clump",
+          "lemma": "clump",
+          "translation": "coágulo",
+          "meaning": "Clump indica uma massa compacta, aqui de sangue.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p006-19",
+          "senseId": "of",
+          "start": 91,
+          "end": 93,
+          "term": "of",
+          "lemma": "of",
+          "translation": "de",
+          "meaning": "Indica relação entre duas coisas.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p006-20",
+          "senseId": "blood",
+          "start": 94,
+          "end": 99,
+          "term": "blood",
+          "lemma": "blood",
+          "translation": "sangue",
+          "meaning": "Líquido que circula pelo corpo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p006-21",
+          "senseId": "spilled-forth",
+          "start": 47,
+          "end": 60,
+          "term": "spilled forth",
+          "lemma": "spill forth",
+          "translation": "jorrou",
+          "meaning": "Saiu em fluxo, de forma repentina.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p007",
+      "en": "He vomited up large quantities of his lifeblood as he coughed.",
+      "pt": "Ao tossir, vomitou uma grande quantidade do sangue que lhe sustentava a vida.",
+      "annotations": [
+        {
+          "id": "p007-1",
+          "senseId": "he",
+          "start": 0,
+          "end": 2,
+          "term": "He",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p007-2",
+          "senseId": "vomited",
+          "start": 3,
+          "end": 10,
+          "term": "vomited",
+          "lemma": "vomit",
+          "translation": "vomitou",
+          "meaning": "Expeliu pela boca.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p007-3",
+          "senseId": "up",
+          "start": 11,
+          "end": 13,
+          "term": "up",
+          "lemma": "up",
+          "translation": "partícula de vomit up",
+          "meaning": "Com vomit, reforça a ideia de expelir algo pela boca.",
+          "kind": "partícula"
+        },
+        {
+          "id": "p007-4",
+          "senseId": "large",
+          "start": 14,
+          "end": 19,
+          "term": "large",
+          "lemma": "large",
+          "translation": "grandes",
+          "meaning": "De tamanho ou volume elevado.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p007-5",
+          "senseId": "quantities",
+          "start": 20,
+          "end": 30,
+          "term": "quantities",
+          "lemma": "quantity",
+          "translation": "quantidades",
+          "meaning": "Volumes ou porções de algo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p007-6",
+          "senseId": "of",
+          "start": 31,
+          "end": 33,
+          "term": "of",
+          "lemma": "of",
+          "translation": "de",
+          "meaning": "Indica relação entre duas coisas.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p007-7",
+          "senseId": "his",
+          "start": 34,
+          "end": 37,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p007-8",
+          "senseId": "lifeblood",
+          "start": 38,
+          "end": 47,
+          "term": "lifeblood",
+          "lemma": "lifeblood",
+          "translation": "sangue vital",
+          "meaning": "O sangue que sustenta a vida.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p007-9",
+          "senseId": "as",
+          "start": 48,
+          "end": 50,
+          "term": "as",
+          "lemma": "as",
+          "translation": "enquanto",
+          "meaning": "Liga acontecimentos simultâneos.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p007-10",
+          "senseId": "he",
+          "start": 51,
+          "end": 53,
+          "term": "he",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p007-11",
+          "senseId": "coughed",
+          "start": 54,
+          "end": 61,
+          "term": "coughed",
+          "lemma": "cough",
+          "translation": "tossiu",
+          "meaning": "Passado de cough.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p007-12",
+          "term": "vomited up",
+          "start": 3,
+          "end": 13,
+          "senseId": "vomit-up",
+          "lemma": "vomit up",
+          "translation": "vomitou",
+          "meaning": "Expelir pela boca o que estava no estômago.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p008",
+      "en": "Frothy blood started foaming up at the corners of his mouth as he gurgled.",
+      "pt": "Enquanto ele gorgolejava, o sangue espumoso começou a borbulhar nos cantos da boca.",
+      "annotations": [
+        {
+          "id": "p008-1",
+          "senseId": "frothy",
+          "start": 0,
+          "end": 6,
+          "term": "Frothy",
+          "lemma": "frothy",
+          "translation": "espumoso",
+          "meaning": "Cheio de pequenas bolhas.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p008-2",
+          "senseId": "blood",
+          "start": 7,
+          "end": 12,
+          "term": "blood",
+          "lemma": "blood",
+          "translation": "sangue",
+          "meaning": "Líquido que circula pelo corpo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p008-3",
+          "senseId": "started",
+          "start": 13,
+          "end": 20,
+          "term": "started",
+          "lemma": "start",
+          "translation": "começou",
+          "meaning": "Marca o início de uma ação.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p008-4",
+          "senseId": "foaming",
+          "start": 21,
+          "end": 28,
+          "term": "foaming",
+          "lemma": "foam",
+          "translation": "borbulhar",
+          "meaning": "Depois de started, descreve o sangue começando a formar bolhas.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p008-5",
+          "senseId": "up-foam",
+          "start": 29,
+          "end": 31,
+          "term": "up",
+          "lemma": "up",
+          "translation": "partícula de foam up",
+          "meaning": "Com foam, indica a formação de espuma.",
+          "kind": "partícula"
+        },
+        {
+          "id": "p008-6",
+          "senseId": "at",
+          "start": 32,
+          "end": 34,
+          "term": "at",
+          "lemma": "at",
+          "translation": "em",
+          "meaning": "Localiza um ponto no espaço ou no tempo.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p008-7",
+          "senseId": "the",
+          "start": 35,
+          "end": 38,
+          "term": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p008-8",
+          "senseId": "corners",
+          "start": 39,
+          "end": 46,
+          "term": "corners",
+          "lemma": "corner",
+          "translation": "cantos",
+          "meaning": "Extremidades onde os lábios se encontram.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p008-9",
+          "senseId": "of",
+          "start": 47,
+          "end": 49,
+          "term": "of",
+          "lemma": "of",
+          "translation": "de",
+          "meaning": "Indica relação entre duas coisas.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p008-10",
+          "senseId": "his",
+          "start": 50,
+          "end": 53,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p008-11",
+          "senseId": "mouth",
+          "start": 54,
+          "end": 59,
+          "term": "mouth",
+          "lemma": "mouth",
+          "translation": "boca",
+          "meaning": "Parte do rosto usada para falar.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p008-12",
+          "senseId": "as",
+          "start": 60,
+          "end": 62,
+          "term": "as",
+          "lemma": "as",
+          "translation": "enquanto",
+          "meaning": "Liga acontecimentos simultâneos.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p008-13",
+          "senseId": "he",
+          "start": 63,
+          "end": 65,
+          "term": "he",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p008-14",
+          "senseId": "gurgled",
+          "start": 66,
+          "end": 73,
+          "term": "gurgled",
+          "lemma": "gurgle",
+          "translation": "gorgolejava",
+          "meaning": "Passado de gurgle. O líquido na garganta fazia um som de bolhas.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p008-15",
+          "term": "foaming up",
+          "start": 21,
+          "end": 31,
+          "senseId": "foam-up",
+          "lemma": "foam up",
+          "translation": "borbulhar",
+          "meaning": "Indica a formação de espuma ou de bolhas.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p009",
+      "en": "Within his dim field of view, the ground had been dyed red.",
+      "pt": "Em seu campo de visão turvo, o chão havia se tingido de vermelho.",
+      "annotations": [
+        {
+          "id": "p009-1",
+          "senseId": "within",
+          "start": 0,
+          "end": 6,
+          "term": "Within",
+          "lemma": "within",
+          "translation": "dentro de",
+          "meaning": "Nos limites de algo.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p009-2",
+          "senseId": "his",
+          "start": 7,
+          "end": 10,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p009-3",
+          "senseId": "dim",
+          "start": 11,
+          "end": 14,
+          "term": "dim",
+          "lemma": "dim",
+          "translation": "turvo",
+          "meaning": "Com pouca nitidez ou luminosidade.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p009-4",
+          "senseId": "field",
+          "start": 15,
+          "end": 20,
+          "term": "field",
+          "lemma": "field",
+          "translation": "campo",
+          "meaning": "Área alcançada pela visão.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p009-5",
+          "senseId": "of",
+          "start": 21,
+          "end": 23,
+          "term": "of",
+          "lemma": "of",
+          "translation": "de",
+          "meaning": "Indica relação entre duas coisas.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p009-6",
+          "senseId": "view",
+          "start": 24,
+          "end": 28,
+          "term": "view",
+          "lemma": "view",
+          "translation": "visão",
+          "meaning": "Aquilo que se consegue ver.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p009-7",
+          "senseId": "the",
+          "start": 30,
+          "end": 33,
+          "term": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p009-8",
+          "senseId": "ground",
+          "start": 34,
+          "end": 40,
+          "term": "ground",
+          "lemma": "ground",
+          "translation": "chão",
+          "meaning": "Superfície sob o personagem.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p009-9",
+          "senseId": "had",
+          "start": 41,
+          "end": 44,
+          "term": "had",
+          "lemma": "have",
+          "translation": "havia",
+          "meaning": "Com o particípio, indica uma ação anterior a outra no passado.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p009-10",
+          "senseId": "been",
+          "start": 45,
+          "end": 49,
+          "term": "been",
+          "lemma": "be",
+          "translation": "sido",
+          "meaning": "Particípio de be. Had been dyed indica que o chão já havia sido tingido.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p009-11",
+          "senseId": "dyed",
+          "start": 50,
+          "end": 54,
+          "term": "dyed",
+          "lemma": "dye",
+          "translation": "tingido",
+          "meaning": "Teve a cor alterada.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p009-12",
+          "senseId": "red",
+          "start": 55,
+          "end": 58,
+          "term": "red",
+          "lemma": "red",
+          "translation": "vermelho",
+          "meaning": "A cor que o sangue deu ao chão.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p009-13",
+          "senseId": "field-of-view",
+          "start": 15,
+          "end": 28,
+          "term": "field of view",
+          "lemma": "field of view",
+          "translation": "campo de visão",
+          "meaning": "Área que os olhos conseguem alcançar.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p010",
+      "en": "―Aah, this is all, my blood?",
+      "pt": "―Ah, isso tudo é meu sangue?",
+      "annotations": [
+        {
+          "id": "p010-1",
+          "senseId": "aah",
+          "start": 1,
+          "end": 4,
+          "term": "Aah",
+          "lemma": "aah",
+          "translation": "ah",
+          "meaning": "Interjeição de espanto.",
+          "kind": "interjeição"
+        },
+        {
+          "id": "p010-2",
+          "senseId": "this",
+          "start": 6,
+          "end": 10,
+          "term": "this",
+          "lemma": "this",
+          "translation": "isso",
+          "meaning": "Aponta para o sangue que ele acaba de ver.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p010-3",
+          "senseId": "is",
+          "start": 11,
+          "end": 13,
+          "term": "is",
+          "lemma": "be",
+          "translation": "é",
+          "meaning": "Presente do verbo be na terceira pessoa.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p010-4",
+          "senseId": "all-total",
+          "start": 14,
+          "end": 17,
+          "term": "all",
+          "lemma": "all",
+          "translation": "tudo",
+          "meaning": "Refere-se ao conjunto inteiro do que está em questão.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p010-5",
+          "senseId": "my",
+          "start": 19,
+          "end": 21,
+          "term": "my",
+          "lemma": "my",
+          "translation": "meu, minha",
+          "meaning": "Indica posse de quem está falando.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p010-6",
+          "senseId": "blood",
+          "start": 22,
+          "end": 27,
+          "term": "blood",
+          "lemma": "blood",
+          "translation": "sangue",
+          "meaning": "Líquido que circula pelo corpo.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "p011",
+      "en": "There was enough to soak his fallen body.",
+      "pt": "Havia o bastante para encharcar seu corpo caído.",
+      "annotations": [
+        {
+          "id": "p011-1",
+          "senseId": "there",
+          "start": 0,
+          "end": 5,
+          "term": "There",
+          "lemma": "there",
+          "translation": "marca de existência",
+          "meaning": "There introduz a existência de algo ou alguém. Com was, equivale a “havia”.",
+          "kind": "partícula"
+        },
+        {
+          "id": "p011-2",
+          "senseId": "be-exist",
+          "start": 6,
+          "end": 9,
+          "term": "was",
+          "lemma": "be",
+          "translation": "havia",
+          "meaning": "Com there, indica que algo ou alguém existia naquele momento.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p011-3",
+          "senseId": "enough",
+          "start": 10,
+          "end": 16,
+          "term": "enough",
+          "lemma": "enough",
+          "translation": "o bastante",
+          "meaning": "Quantidade suficiente para algo.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p011-4",
+          "senseId": "to",
+          "start": 17,
+          "end": 19,
+          "term": "to",
+          "lemma": "to",
+          "translation": "para",
+          "meaning": "Introduz um infinitivo que mostra a finalidade da ação ou o resultado possível.",
+          "kind": "partícula"
+        },
+        {
+          "id": "p011-5",
+          "senseId": "soak",
+          "start": 20,
+          "end": 24,
+          "term": "soak",
+          "lemma": "soak",
+          "translation": "encharcar",
+          "meaning": "Molhar completamente.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p011-6",
+          "senseId": "his",
+          "start": 25,
+          "end": 28,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p011-7",
+          "senseId": "fallen",
+          "start": 29,
+          "end": 35,
+          "term": "fallen",
+          "lemma": "fall",
+          "translation": "caído",
+          "meaning": "Particípio de fall. Descreve o corpo no chão.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p011-8",
+          "senseId": "body",
+          "start": 36,
+          "end": 40,
+          "term": "body",
+          "lemma": "body",
+          "translation": "corpo",
+          "meaning": "Parte física de uma pessoa.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p011-9",
+          "senseId": "there-was",
+          "start": 0,
+          "end": 9,
+          "term": "There was",
+          "lemma": "there be",
+          "translation": "havia",
+          "meaning": "Apresenta a existência de algo no passado.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p012",
+      "en": "Blood comprises about 8% of the human body, and it is said that losing about a third of that would be life-threatening, but ― It seemed to him that he’d already lost just about all of it.",
+      "pt": "O sangue corresponde a cerca de 8% do corpo humano, e dizem que perder aproximadamente um terço disso já colocaria a vida em risco, mas… ele tinha a impressão de que já havia perdido quase tudo.",
+      "annotations": [
+        {
+          "id": "p012-1",
+          "senseId": "blood",
+          "start": 0,
+          "end": 5,
+          "term": "Blood",
+          "lemma": "blood",
+          "translation": "sangue",
+          "meaning": "Líquido que circula pelo corpo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p012-2",
+          "senseId": "comprises",
+          "start": 6,
+          "end": 15,
+          "term": "comprises",
+          "lemma": "comprise",
+          "translation": "representa",
+          "meaning": "Corresponde a uma parcela de um total.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p012-3",
+          "senseId": "about",
+          "start": 16,
+          "end": 21,
+          "term": "about",
+          "lemma": "about",
+          "translation": "cerca de",
+          "meaning": "Indica um valor aproximado.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p012-4",
+          "senseId": "8-percent",
+          "start": 22,
+          "end": 24,
+          "term": "8%",
+          "lemma": "8%",
+          "translation": "oito por cento",
+          "meaning": "Lê-se eight percent.",
+          "kind": "numeral"
+        },
+        {
+          "id": "p012-5",
+          "senseId": "of",
+          "start": 25,
+          "end": 27,
+          "term": "of",
+          "lemma": "of",
+          "translation": "de",
+          "meaning": "Indica relação entre duas coisas.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p012-6",
+          "senseId": "the",
+          "start": 28,
+          "end": 31,
+          "term": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p012-7",
+          "senseId": "human",
+          "start": 32,
+          "end": 37,
+          "term": "human",
+          "lemma": "human",
+          "translation": "humano",
+          "meaning": "Relativo a uma pessoa.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p012-8",
+          "senseId": "body",
+          "start": 38,
+          "end": 42,
+          "term": "body",
+          "lemma": "body",
+          "translation": "corpo",
+          "meaning": "Parte física de uma pessoa.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p012-9",
+          "senseId": "and",
+          "start": 44,
+          "end": 47,
+          "term": "and",
+          "lemma": "and",
+          "translation": "e",
+          "meaning": "Une palavras ou ideias.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p012-10",
+          "senseId": "it-impersonal",
+          "start": 48,
+          "end": 50,
+          "term": "it",
+          "lemma": "it",
+          "translation": "sujeito impessoal",
+          "meaning": "Em it is said that, o inglês exige um sujeito. Em português, usamos “dizem que”.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p012-11",
+          "senseId": "is",
+          "start": 51,
+          "end": 53,
+          "term": "is",
+          "lemma": "be",
+          "translation": "é",
+          "meaning": "Presente do verbo be na terceira pessoa.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p012-12",
+          "senseId": "said",
+          "start": 54,
+          "end": 58,
+          "term": "said",
+          "lemma": "say",
+          "translation": "dito",
+          "meaning": "Em it is said, equivale a “dizem”.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p012-13",
+          "senseId": "that",
+          "start": 59,
+          "end": 63,
+          "term": "that",
+          "lemma": "that",
+          "translation": "que",
+          "meaning": "Introduz o conteúdo do que alguém percebe, diz ou pensa.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p012-14",
+          "senseId": "losing",
+          "start": 64,
+          "end": 70,
+          "term": "losing",
+          "lemma": "lose",
+          "translation": "perder",
+          "meaning": "Ato de sofrer uma perda.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p012-15",
+          "senseId": "about",
+          "start": 71,
+          "end": 76,
+          "term": "about",
+          "lemma": "about",
+          "translation": "cerca de",
+          "meaning": "Indica um valor aproximado.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p012-16",
+          "senseId": "a",
+          "start": 77,
+          "end": 78,
+          "term": "a",
+          "lemma": "a",
+          "translation": "um, uma",
+          "meaning": "Artigo indefinido antes de som consonantal.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p012-17",
+          "senseId": "third",
+          "start": 79,
+          "end": 84,
+          "term": "third",
+          "lemma": "third",
+          "translation": "terço",
+          "meaning": "Uma de três partes iguais.",
+          "kind": "numeral"
+        },
+        {
+          "id": "p012-18",
+          "senseId": "of",
+          "start": 85,
+          "end": 87,
+          "term": "of",
+          "lemma": "of",
+          "translation": "de",
+          "meaning": "Indica relação entre duas coisas.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p012-19",
+          "senseId": "that-p012",
+          "start": 88,
+          "end": 92,
+          "term": "that",
+          "lemma": "that",
+          "translation": "isso",
+          "meaning": "Retoma a quantidade de sangue.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p012-20",
+          "senseId": "would",
+          "start": 93,
+          "end": 98,
+          "term": "would",
+          "lemma": "would",
+          "translation": "colocaria",
+          "meaning": "Com be life-threatening, indica uma possível consequência da perda de sangue.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p012-21",
+          "senseId": "be",
+          "start": 99,
+          "end": 101,
+          "term": "be",
+          "lemma": "be",
+          "translation": "ser, estar",
+          "meaning": "Forma básica do verbo be.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p012-22",
+          "senseId": "life-threatening",
+          "start": 102,
+          "end": 118,
+          "term": "life-threatening",
+          "lemma": "life-threatening",
+          "translation": "que põe a vida em risco",
+          "meaning": "Qualifica uma situação em que há risco de morte. O desfecho é incerto.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p012-23",
+          "senseId": "but",
+          "start": 120,
+          "end": 123,
+          "term": "but",
+          "lemma": "but",
+          "translation": "mas",
+          "meaning": "Introduz contraste.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p012-24",
+          "senseId": "it-impersonal",
+          "start": 126,
+          "end": 128,
+          "term": "It",
+          "lemma": "it",
+          "translation": "sujeito impessoal",
+          "meaning": "Em it seemed, ocupa a posição de sujeito. Em português basta “parecia”.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p012-25",
+          "senseId": "seemed",
+          "start": 129,
+          "end": 135,
+          "term": "seemed",
+          "lemma": "seem",
+          "translation": "parecia",
+          "meaning": "Indica uma impressão.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p012-26",
+          "senseId": "to-experiencer",
+          "start": 136,
+          "end": 138,
+          "term": "to",
+          "lemma": "to",
+          "translation": "para",
+          "meaning": "Indica quem teve essa impressão. Em seemed to him, a impressão era dele.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p012-27",
+          "senseId": "him",
+          "start": 139,
+          "end": 142,
+          "term": "him",
+          "lemma": "him",
+          "translation": "o, a ele",
+          "meaning": "Pronome usado quando ele recebe a ação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p012-28",
+          "senseId": "that",
+          "start": 143,
+          "end": 147,
+          "term": "that",
+          "lemma": "that",
+          "translation": "que",
+          "meaning": "Introduz o conteúdo do que alguém percebe, diz ou pensa.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p012-29",
+          "senseId": "hed",
+          "start": 148,
+          "end": 152,
+          "term": "he’d",
+          "lemma": "he had",
+          "translation": "ele havia",
+          "meaning": "He’d abrevia he had. Mesmo com already entre as palavras, lost é o particípio que completa o passado perfeito.",
+          "kind": "contração"
+        },
+        {
+          "id": "p012-30",
+          "senseId": "already",
+          "start": 153,
+          "end": 160,
+          "term": "already",
+          "lemma": "already",
+          "translation": "já",
+          "meaning": "Algo ocorreu antes do momento de referência.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p012-31",
+          "senseId": "lost",
+          "start": 161,
+          "end": 165,
+          "term": "lost",
+          "lemma": "lose",
+          "translation": "perdido",
+          "meaning": "Particípio de lose. Ele tem a impressão de já ter perdido quase todo o sangue.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p012-32",
+          "senseId": "just-approx",
+          "start": 166,
+          "end": 170,
+          "term": "just",
+          "lemma": "just",
+          "translation": "quase",
+          "meaning": "Com about, indica que faltava muito pouco para a totalidade.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p012-33",
+          "senseId": "about",
+          "start": 171,
+          "end": 176,
+          "term": "about",
+          "lemma": "about",
+          "translation": "quase",
+          "meaning": "Com just, aproxima a quantidade de all, ou seja, quase tudo.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p012-34",
+          "senseId": "all-total",
+          "start": 177,
+          "end": 180,
+          "term": "all",
+          "lemma": "all",
+          "translation": "tudo",
+          "meaning": "Refere-se ao conjunto inteiro do que está em questão.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p012-35",
+          "senseId": "of",
+          "start": 181,
+          "end": 183,
+          "term": "of",
+          "lemma": "of",
+          "translation": "de",
+          "meaning": "Indica relação entre duas coisas.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p012-36",
+          "senseId": "it",
+          "start": 184,
+          "end": 186,
+          "term": "it",
+          "lemma": "it",
+          "translation": "dele",
+          "meaning": "Retoma o sangue. All of it é a quantidade inteira de sangue.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p012-37",
+          "senseId": "just-about",
+          "start": 166,
+          "end": 176,
+          "term": "just about",
+          "lemma": "just about",
+          "translation": "quase",
+          "meaning": "Indica que faltou pouco para atingir o total.",
+          "kind": "expressão"
+        },
+        {
+          "id": "p012-38",
+          "term": "it is said that",
+          "start": 48,
+          "end": 63,
+          "senseId": "it-is-said-that",
+          "lemma": "it is said that",
+          "translation": "dizem que",
+          "meaning": "Apresenta uma afirmação sem identificar quem a fez.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p013",
+      "en": "He had stopped vomiting blood, but the ‘heat’ that felt as though it would incinerate him still persisted.",
+      "pt": "Ele tinha parado de vomitar sangue, mas aquele “calor” que parecia prestes a incinerá-lo ainda persistia.",
+      "annotations": [
+        {
+          "id": "p013-1",
+          "senseId": "he",
+          "start": 0,
+          "end": 2,
+          "term": "He",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p013-2",
+          "senseId": "had",
+          "start": 3,
+          "end": 6,
+          "term": "had",
+          "lemma": "have",
+          "translation": "havia",
+          "meaning": "Com o particípio, indica uma ação anterior a outra no passado.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p013-3",
+          "senseId": "stopped",
+          "start": 7,
+          "end": 14,
+          "term": "stopped",
+          "lemma": "stop",
+          "translation": "parado",
+          "meaning": "Particípio de stop. Had stopped indica que ele já tinha parado de vomitar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p013-4",
+          "senseId": "vomiting",
+          "start": 15,
+          "end": 23,
+          "term": "vomiting",
+          "lemma": "vomit",
+          "translation": "vomitar",
+          "meaning": "Depois de stopped, indica a ação interrompida.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p013-5",
+          "senseId": "blood",
+          "start": 24,
+          "end": 29,
+          "term": "blood",
+          "lemma": "blood",
+          "translation": "sangue",
+          "meaning": "Líquido que circula pelo corpo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p013-6",
+          "senseId": "but",
+          "start": 31,
+          "end": 34,
+          "term": "but",
+          "lemma": "but",
+          "translation": "mas",
+          "meaning": "Introduz contraste.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p013-7",
+          "senseId": "the",
+          "start": 35,
+          "end": 38,
+          "term": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p013-8",
+          "senseId": "heat",
+          "start": 40,
+          "end": 44,
+          "term": "heat",
+          "lemma": "heat",
+          "translation": "calor",
+          "meaning": "Sensação de temperatura alta, associada à dor.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p013-9",
+          "senseId": "that-p022",
+          "start": 46,
+          "end": 50,
+          "term": "that",
+          "lemma": "that",
+          "translation": "que",
+          "meaning": "Retoma heat e introduz a descrição desse calor.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p013-10",
+          "senseId": "feel-impression",
+          "start": 51,
+          "end": 55,
+          "term": "felt",
+          "lemma": "feel",
+          "translation": "parecia",
+          "meaning": "Com as though, descreve a impressão que o calor provocava.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p013-11",
+          "senseId": "as-though-part",
+          "start": 56,
+          "end": 58,
+          "term": "as",
+          "lemma": "as",
+          "translation": "como",
+          "meaning": "Abre a expressão as though, que introduz uma comparação hipotética.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p013-12",
+          "senseId": "though",
+          "start": 59,
+          "end": 65,
+          "term": "though",
+          "lemma": "though",
+          "translation": "se",
+          "meaning": "Com as, apresenta uma situação imaginada para descrever a sensação de calor.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p013-13",
+          "senseId": "it",
+          "start": 66,
+          "end": 68,
+          "term": "it",
+          "lemma": "it",
+          "translation": "ele",
+          "meaning": "Retoma o calor que parecia capaz de queimá-lo.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p013-14",
+          "senseId": "would",
+          "start": 69,
+          "end": 74,
+          "term": "would",
+          "lemma": "would",
+          "translation": "iria",
+          "meaning": "Com incinerate, indica o que o calor parecia prestes a fazer.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p013-15",
+          "senseId": "incinerate",
+          "start": 75,
+          "end": 85,
+          "term": "incinerate",
+          "lemma": "incinerate",
+          "translation": "incinerar",
+          "meaning": "Queimar até virar cinzas.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p013-16",
+          "senseId": "him",
+          "start": 86,
+          "end": 89,
+          "term": "him",
+          "lemma": "him",
+          "translation": "o, a ele",
+          "meaning": "Pronome usado quando ele recebe a ação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p013-17",
+          "senseId": "still",
+          "start": 90,
+          "end": 95,
+          "term": "still",
+          "lemma": "still",
+          "translation": "ainda",
+          "meaning": "Indica continuidade.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p013-18",
+          "senseId": "persisted",
+          "start": 96,
+          "end": 105,
+          "term": "persisted",
+          "lemma": "persist",
+          "translation": "persistia",
+          "meaning": "Continuava presente.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p013-19",
+          "senseId": "as-though",
+          "start": 56,
+          "end": 65,
+          "term": "as though",
+          "lemma": "as though",
+          "translation": "como se",
+          "meaning": "Introduz uma comparação imaginada.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p014",
+      "en": "He moved his hand toward his abdomen with great difficulty, and having felt an impossible sensation there, he understood.",
+      "pt": "Com muita dificuldade, moveu a mão até o abdômen e, ao sentir ali algo que parecia impossível, entendeu.",
+      "annotations": [
+        {
+          "id": "p014-1",
+          "senseId": "he",
+          "start": 0,
+          "end": 2,
+          "term": "He",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p014-2",
+          "senseId": "moved",
+          "start": 3,
+          "end": 8,
+          "term": "moved",
+          "lemma": "move",
+          "translation": "moveu",
+          "meaning": "Mudou a posição de algo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p014-3",
+          "senseId": "his",
+          "start": 9,
+          "end": 12,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p014-4",
+          "senseId": "hand",
+          "start": 13,
+          "end": 17,
+          "term": "hand",
+          "lemma": "hand",
+          "translation": "mão",
+          "meaning": "Parte do corpo na extremidade do braço.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p014-5",
+          "senseId": "toward",
+          "start": 18,
+          "end": 24,
+          "term": "toward",
+          "lemma": "toward",
+          "translation": "em direção a",
+          "meaning": "Indica para onde algo se move.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p014-6",
+          "senseId": "his",
+          "start": 25,
+          "end": 28,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p014-7",
+          "senseId": "abdomen",
+          "start": 29,
+          "end": 36,
+          "term": "abdomen",
+          "lemma": "abdomen",
+          "translation": "abdômen",
+          "meaning": "Região da barriga.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p014-8",
+          "senseId": "with",
+          "start": 37,
+          "end": 41,
+          "term": "with",
+          "lemma": "with",
+          "translation": "com",
+          "meaning": "Indica companhia ou modo.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p014-9",
+          "senseId": "great",
+          "start": 42,
+          "end": 47,
+          "term": "great",
+          "lemma": "great",
+          "translation": "grande",
+          "meaning": "Marca intensidade.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p014-10",
+          "senseId": "difficulty",
+          "start": 48,
+          "end": 58,
+          "term": "difficulty",
+          "lemma": "difficulty",
+          "translation": "dificuldade",
+          "meaning": "Esforço necessário para agir.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p014-11",
+          "senseId": "and",
+          "start": 60,
+          "end": 63,
+          "term": "and",
+          "lemma": "and",
+          "translation": "e",
+          "meaning": "Une palavras ou ideias.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p014-12",
+          "senseId": "having",
+          "start": 64,
+          "end": 70,
+          "term": "having",
+          "lemma": "have",
+          "translation": "tendo",
+          "meaning": "Com o particípio, marca uma ação anterior.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p014-13",
+          "senseId": "felt",
+          "start": 71,
+          "end": 75,
+          "term": "felt",
+          "lemma": "feel",
+          "translation": "sentido",
+          "meaning": "Particípio de feel. A percepção pelo toque veio antes de ele entender a situação.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p014-14",
+          "senseId": "an",
+          "start": 76,
+          "end": 78,
+          "term": "an",
+          "lemma": "an",
+          "translation": "um, uma",
+          "meaning": "Artigo indefinido antes de som vocálico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p014-15",
+          "senseId": "impossible",
+          "start": 79,
+          "end": 89,
+          "term": "impossible",
+          "lemma": "impossible",
+          "translation": "impossível",
+          "meaning": "Algo que ele não acreditava poder sentir.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p014-16",
+          "senseId": "sensation",
+          "start": 90,
+          "end": 99,
+          "term": "sensation",
+          "lemma": "sensation",
+          "translation": "sensação",
+          "meaning": "Percepção física de uma parte do corpo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p014-17",
+          "senseId": "there-p014",
+          "start": 100,
+          "end": 105,
+          "term": "there",
+          "lemma": "there",
+          "translation": "ali",
+          "meaning": "Indica a região do abdômen.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p014-18",
+          "senseId": "he",
+          "start": 107,
+          "end": 109,
+          "term": "he",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p014-19",
+          "senseId": "understood",
+          "start": 110,
+          "end": 120,
+          "term": "understood",
+          "lemma": "understand",
+          "translation": "entendeu",
+          "meaning": "Passado de understand.",
+          "kind": "verbo"
+        }
+      ]
+    },
+    {
+      "id": "p015",
+      "en": "―My stomach’s been torn open, huh.",
+      "pt": "―Minha barriga foi rasgada, hein.",
+      "annotations": [
+        {
+          "id": "p015-1",
+          "senseId": "my",
+          "start": 1,
+          "end": 3,
+          "term": "My",
+          "lemma": "my",
+          "translation": "meu, minha",
+          "meaning": "Indica posse de quem está falando.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p015-2",
+          "senseId": "stomachs-p015",
+          "start": 4,
+          "end": 13,
+          "term": "stomach’s",
+          "lemma": "stomach has",
+          "translation": "barriga",
+          "meaning": "O ’s de stomach’s abrevia has. Com been torn, descreve o resultado visível de uma ação.",
+          "kind": "contração"
+        },
+        {
+          "id": "p015-3",
+          "senseId": "been",
+          "start": 14,
+          "end": 18,
+          "term": "been",
+          "lemma": "be",
+          "translation": "sido",
+          "meaning": "Com has e torn, forma a voz passiva. A barriga sofreu a ação.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p015-4",
+          "senseId": "torn",
+          "start": 19,
+          "end": 23,
+          "term": "torn",
+          "lemma": "tear",
+          "translation": "rasgado",
+          "meaning": "Particípio de tear.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p015-5",
+          "senseId": "open",
+          "start": 24,
+          "end": 28,
+          "term": "open",
+          "lemma": "open",
+          "translation": "aberto",
+          "meaning": "Resultado do rasgo.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p015-6",
+          "senseId": "huh",
+          "start": 30,
+          "end": 33,
+          "term": "huh",
+          "lemma": "huh",
+          "translation": "hein",
+          "meaning": "Interjeição de constatação.",
+          "kind": "interjeição"
+        }
+      ]
+    },
+    {
+      "id": "p016",
+      "en": "It was no wonder he felt so hot.",
+      "pt": "Não era de admirar que sentisse tanto calor.",
+      "annotations": [
+        {
+          "id": "p016-1",
+          "senseId": "it-impersonal",
+          "start": 0,
+          "end": 2,
+          "term": "It",
+          "lemma": "it",
+          "translation": "sujeito impessoal",
+          "meaning": "Em it was no wonder, ocupa o lugar do sujeito. Em português, dizemos “não era de admirar”.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p016-2",
+          "senseId": "was",
+          "start": 3,
+          "end": 6,
+          "term": "was",
+          "lemma": "be",
+          "translation": "era, estava",
+          "meaning": "Passado de be, também usado como auxiliar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p016-3",
+          "senseId": "no",
+          "start": 7,
+          "end": 9,
+          "term": "no",
+          "lemma": "no",
+          "translation": "nenhum",
+          "meaning": "Nega a presença de algo.",
+          "kind": "determinante"
+        },
+        {
+          "id": "p016-4",
+          "senseId": "wonder",
+          "start": 10,
+          "end": 16,
+          "term": "wonder",
+          "lemma": "wonder",
+          "translation": "surpresa",
+          "meaning": "Em no wonder, indica que algo é compreensível.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p016-5",
+          "senseId": "he",
+          "start": 17,
+          "end": 19,
+          "term": "he",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p016-6",
+          "senseId": "felt",
+          "start": 20,
+          "end": 24,
+          "term": "felt",
+          "lemma": "feel",
+          "translation": "sentiu",
+          "meaning": "Passado de feel. Percebeu pelo tato ou teve uma sensação.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p016-7",
+          "senseId": "so",
+          "start": 25,
+          "end": 27,
+          "term": "so",
+          "lemma": "so",
+          "translation": "tão",
+          "meaning": "Indica intensidade antes de um adjetivo.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p016-8",
+          "senseId": "hot",
+          "start": 28,
+          "end": 31,
+          "term": "hot",
+          "lemma": "hot",
+          "translation": "quente",
+          "meaning": "Expressa a sensação de calor extremo.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p016-9",
+          "senseId": "no-wonder",
+          "start": 7,
+          "end": 16,
+          "term": "no wonder",
+          "lemma": "no wonder",
+          "translation": "não é de admirar",
+          "meaning": "Indica uma consequência compreensível.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p017",
+      "en": "It seemed his brain had confused ‘pain’ for ‘heat’.",
+      "pt": "Parecia que seu cérebro havia confundido “dor” com “calor”.",
+      "annotations": [
+        {
+          "id": "p017-1",
+          "senseId": "it-impersonal",
+          "start": 0,
+          "end": 2,
+          "term": "It",
+          "lemma": "it",
+          "translation": "sujeito impessoal",
+          "meaning": "Em it seemed, ocupa a posição de sujeito. Em português basta “parecia”.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p017-2",
+          "senseId": "seemed",
+          "start": 3,
+          "end": 9,
+          "term": "seemed",
+          "lemma": "seem",
+          "translation": "parecia",
+          "meaning": "Indica uma impressão.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p017-3",
+          "senseId": "his",
+          "start": 10,
+          "end": 13,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p017-4",
+          "senseId": "brain",
+          "start": 14,
+          "end": 19,
+          "term": "brain",
+          "lemma": "brain",
+          "translation": "cérebro",
+          "meaning": "Órgão que interpreta as sensações.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p017-5",
+          "senseId": "had",
+          "start": 20,
+          "end": 23,
+          "term": "had",
+          "lemma": "have",
+          "translation": "havia",
+          "meaning": "Com o particípio, indica uma ação anterior a outra no passado.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p017-6",
+          "senseId": "confused",
+          "start": 24,
+          "end": 32,
+          "term": "confused",
+          "lemma": "confuse",
+          "translation": "confundido",
+          "meaning": "Particípio de confuse. Ele havia tomado a dor por calor.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p017-7",
+          "senseId": "pain",
+          "start": 34,
+          "end": 38,
+          "term": "pain",
+          "lemma": "pain",
+          "translation": "dor",
+          "meaning": "Sensação física de sofrimento.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p017-8",
+          "senseId": "for-mistaken",
+          "start": 40,
+          "end": 43,
+          "term": "for",
+          "lemma": "for",
+          "translation": "com",
+          "meaning": "Depois de confuse, introduz aquilo com que ele confundiu a dor.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p017-9",
+          "senseId": "heat",
+          "start": 45,
+          "end": 49,
+          "term": "heat",
+          "lemma": "heat",
+          "translation": "calor",
+          "meaning": "Sensação de temperatura alta, associada à dor.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "p018",
+      "en": "He was almost torn in half, only a bit of skin at his back held him together.",
+      "pt": "Ele estava quase partido ao meio. Só um pedaço de pele nas costas mantinha as duas partes unidas.",
+      "annotations": [
+        {
+          "id": "p018-1",
+          "senseId": "he",
+          "start": 0,
+          "end": 2,
+          "term": "He",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p018-2",
+          "senseId": "was",
+          "start": 3,
+          "end": 6,
+          "term": "was",
+          "lemma": "be",
+          "translation": "era, estava",
+          "meaning": "Passado de be, também usado como auxiliar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p018-3",
+          "senseId": "almost",
+          "start": 7,
+          "end": 13,
+          "term": "almost",
+          "lemma": "almost",
+          "translation": "quase",
+          "meaning": "Muito perto de uma condição.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p018-4",
+          "senseId": "torn",
+          "start": 14,
+          "end": 18,
+          "term": "torn",
+          "lemma": "tear",
+          "translation": "rasgado",
+          "meaning": "Particípio de tear.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p018-5",
+          "senseId": "in",
+          "start": 19,
+          "end": 21,
+          "term": "in",
+          "lemma": "in",
+          "translation": "em",
+          "meaning": "Indica lugar, condição ou modo.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p018-6",
+          "senseId": "half",
+          "start": 22,
+          "end": 26,
+          "term": "half",
+          "lemma": "half",
+          "translation": "metade",
+          "meaning": "Uma de duas partes iguais.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p018-7",
+          "senseId": "only",
+          "start": 28,
+          "end": 32,
+          "term": "only",
+          "lemma": "only",
+          "translation": "só",
+          "meaning": "Restringe a afirmação.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p018-8",
+          "senseId": "a",
+          "start": 33,
+          "end": 34,
+          "term": "a",
+          "lemma": "a",
+          "translation": "um, uma",
+          "meaning": "Artigo indefinido antes de som consonantal.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p018-9",
+          "senseId": "bit",
+          "start": 35,
+          "end": 38,
+          "term": "bit",
+          "lemma": "bit",
+          "translation": "pedaço",
+          "meaning": "Pequena porção.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p018-10",
+          "senseId": "of",
+          "start": 39,
+          "end": 41,
+          "term": "of",
+          "lemma": "of",
+          "translation": "de",
+          "meaning": "Indica relação entre duas coisas.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p018-11",
+          "senseId": "skin",
+          "start": 42,
+          "end": 46,
+          "term": "skin",
+          "lemma": "skin",
+          "translation": "pele",
+          "meaning": "Camada externa do corpo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p018-12",
+          "senseId": "at",
+          "start": 47,
+          "end": 49,
+          "term": "at",
+          "lemma": "at",
+          "translation": "em",
+          "meaning": "Localiza um ponto no espaço ou no tempo.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p018-13",
+          "senseId": "his",
+          "start": 50,
+          "end": 53,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p018-14",
+          "senseId": "back",
+          "start": 54,
+          "end": 58,
+          "term": "back",
+          "lemma": "back",
+          "translation": "costas",
+          "meaning": "Parte posterior do tronco.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p018-15",
+          "senseId": "held",
+          "start": 59,
+          "end": 63,
+          "term": "held",
+          "lemma": "hold",
+          "translation": "mantinha",
+          "meaning": "Passado de hold.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p018-16",
+          "senseId": "him",
+          "start": 64,
+          "end": 67,
+          "term": "him",
+          "lemma": "him",
+          "translation": "o, a ele",
+          "meaning": "Pronome usado quando ele recebe a ação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p018-17",
+          "senseId": "together",
+          "start": 68,
+          "end": 76,
+          "term": "together",
+          "lemma": "together",
+          "translation": "unido",
+          "meaning": "Sem que as partes se separem.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "p019",
+      "en": "In short, it seemed that this was ‘checkmate’ for him.",
+      "pt": "Em suma, parecia que aquilo era “xeque-mate” para ele.",
+      "annotations": [
+        {
+          "id": "p019-1",
+          "senseId": "in",
+          "start": 0,
+          "end": 2,
+          "term": "In",
+          "lemma": "in",
+          "translation": "em",
+          "meaning": "Indica lugar, condição ou modo.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p019-2",
+          "senseId": "short",
+          "start": 3,
+          "end": 8,
+          "term": "short",
+          "lemma": "short",
+          "translation": "breve",
+          "meaning": "De curta duração.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p019-3",
+          "senseId": "it-impersonal",
+          "start": 10,
+          "end": 12,
+          "term": "it",
+          "lemma": "it",
+          "translation": "sujeito impessoal",
+          "meaning": "Em it seemed, ocupa a posição de sujeito. Em português basta “parecia”.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p019-4",
+          "senseId": "seemed",
+          "start": 13,
+          "end": 19,
+          "term": "seemed",
+          "lemma": "seem",
+          "translation": "parecia",
+          "meaning": "Indica uma impressão.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p019-5",
+          "senseId": "that",
+          "start": 20,
+          "end": 24,
+          "term": "that",
+          "lemma": "that",
+          "translation": "que",
+          "meaning": "Introduz o conteúdo do que alguém percebe, diz ou pensa.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p019-6",
+          "senseId": "this-p019",
+          "start": 25,
+          "end": 29,
+          "term": "this",
+          "lemma": "this",
+          "translation": "aquilo",
+          "meaning": "Refere-se à situação do protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p019-7",
+          "senseId": "was",
+          "start": 30,
+          "end": 33,
+          "term": "was",
+          "lemma": "be",
+          "translation": "era, estava",
+          "meaning": "Passado de be, também usado como auxiliar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p019-8",
+          "senseId": "checkmate",
+          "start": 35,
+          "end": 44,
+          "term": "checkmate",
+          "lemma": "checkmate",
+          "translation": "xeque-mate",
+          "meaning": "Metáfora do xadrez para uma situação sem saída.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p019-9",
+          "senseId": "for",
+          "start": 46,
+          "end": 49,
+          "term": "for",
+          "lemma": "for",
+          "translation": "para",
+          "meaning": "Indica quem se encontrava sem saída.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p019-10",
+          "senseId": "him",
+          "start": 50,
+          "end": 53,
+          "term": "him",
+          "lemma": "him",
+          "translation": "o, a ele",
+          "meaning": "Pronome usado quando ele recebe a ação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p019-11",
+          "senseId": "in-short",
+          "start": 0,
+          "end": 8,
+          "term": "In short",
+          "lemma": "in short",
+          "translation": "em suma",
+          "meaning": "Introduz uma conclusão resumida.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p020",
+      "en": "The moment he realized this, his consciousness started fading.",
+      "pt": "No instante em que percebeu isso, sua consciência começou a se dissipar.",
+      "annotations": [
+        {
+          "id": "p020-1",
+          "senseId": "the",
+          "start": 0,
+          "end": 3,
+          "term": "The",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p020-2",
+          "senseId": "moment",
+          "start": 4,
+          "end": 10,
+          "term": "moment",
+          "lemma": "moment",
+          "translation": "instante",
+          "meaning": "Um intervalo muito breve de tempo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p020-3",
+          "senseId": "he",
+          "start": 11,
+          "end": 13,
+          "term": "he",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p020-4",
+          "senseId": "realized",
+          "start": 14,
+          "end": 22,
+          "term": "realized",
+          "lemma": "realize",
+          "translation": "percebeu",
+          "meaning": "Passado de realize. Deu-se conta de algo que já tinha acontecido.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p020-5",
+          "senseId": "this-p020",
+          "start": 23,
+          "end": 27,
+          "term": "this",
+          "lemma": "this",
+          "translation": "isso",
+          "meaning": "Retoma a conclusão do trecho anterior.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p020-6",
+          "senseId": "his",
+          "start": 29,
+          "end": 32,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p020-7",
+          "senseId": "consciousness",
+          "start": 33,
+          "end": 46,
+          "term": "consciousness",
+          "lemma": "consciousness",
+          "translation": "consciência",
+          "meaning": "Capacidade de perceber a si mesmo e o ambiente.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p020-8",
+          "senseId": "started",
+          "start": 47,
+          "end": 54,
+          "term": "started",
+          "lemma": "start",
+          "translation": "começou",
+          "meaning": "Marca o início de uma ação.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p020-9",
+          "senseId": "fading",
+          "start": 55,
+          "end": 61,
+          "term": "fading",
+          "lemma": "fade",
+          "translation": "se dissipando",
+          "meaning": "Desaparecendo aos poucos.",
+          "kind": "verbo"
+        }
+      ]
+    },
+    {
+      "id": "p021",
+      "en": "Even the heat which was making him writhe in agony had disappeared, Even the unpleasant feeling of blood and the sensation in the hand he’d used to feel his organs, it was all fading away along with his consciousness.",
+      "pt": "Até o calor que o fazia se contorcer de agonia havia desaparecido. A sensação desagradável do sangue e o que sentia na mão com que havia tocado os próprios órgãos, tudo isso se dissipava junto com sua consciência.",
+      "annotations": [
+        {
+          "id": "p021-1",
+          "senseId": "even",
+          "start": 0,
+          "end": 4,
+          "term": "Even",
+          "lemma": "even",
+          "translation": "até, mesmo",
+          "meaning": "Enfatiza algo inesperado.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p021-2",
+          "senseId": "the",
+          "start": 5,
+          "end": 8,
+          "term": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p021-3",
+          "senseId": "heat",
+          "start": 9,
+          "end": 13,
+          "term": "heat",
+          "lemma": "heat",
+          "translation": "calor",
+          "meaning": "Sensação de temperatura alta, associada à dor.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p021-4",
+          "senseId": "which",
+          "start": 14,
+          "end": 19,
+          "term": "which",
+          "lemma": "which",
+          "translation": "que",
+          "meaning": "Retoma o elemento anterior.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p021-5",
+          "senseId": "was",
+          "start": 20,
+          "end": 23,
+          "term": "was",
+          "lemma": "be",
+          "translation": "era, estava",
+          "meaning": "Passado de be, também usado como auxiliar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p021-6",
+          "senseId": "making",
+          "start": 24,
+          "end": 30,
+          "term": "making",
+          "lemma": "make",
+          "translation": "fazendo",
+          "meaning": "Provocando uma reação.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p021-7",
+          "senseId": "him",
+          "start": 31,
+          "end": 34,
+          "term": "him",
+          "lemma": "him",
+          "translation": "o, a ele",
+          "meaning": "Pronome usado quando ele recebe a ação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p021-8",
+          "senseId": "writhe",
+          "start": 35,
+          "end": 41,
+          "term": "writhe",
+          "lemma": "writhe",
+          "translation": "contorcer-se",
+          "meaning": "Mexer o corpo involuntariamente por causa da dor.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p021-9",
+          "senseId": "in",
+          "start": 42,
+          "end": 44,
+          "term": "in",
+          "lemma": "in",
+          "translation": "em",
+          "meaning": "Indica lugar, condição ou modo.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p021-10",
+          "senseId": "agony",
+          "start": 45,
+          "end": 50,
+          "term": "agony",
+          "lemma": "agony",
+          "translation": "agonia",
+          "meaning": "Sofrimento muito intenso.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p021-11",
+          "senseId": "had",
+          "start": 51,
+          "end": 54,
+          "term": "had",
+          "lemma": "have",
+          "translation": "havia",
+          "meaning": "Em had disappeared, situa o desaparecimento do calor antes das outras sensações.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p021-12",
+          "senseId": "disappeared",
+          "start": 55,
+          "end": 66,
+          "term": "disappeared",
+          "lemma": "disappear",
+          "translation": "desaparecido",
+          "meaning": "Deixou de estar presente.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p021-13",
+          "senseId": "even",
+          "start": 68,
+          "end": 72,
+          "term": "Even",
+          "lemma": "even",
+          "translation": "até, mesmo",
+          "meaning": "Enfatiza algo inesperado.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p021-14",
+          "senseId": "the",
+          "start": 73,
+          "end": 76,
+          "term": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p021-15",
+          "senseId": "unpleasant",
+          "start": 77,
+          "end": 87,
+          "term": "unpleasant",
+          "lemma": "unpleasant",
+          "translation": "desagradável",
+          "meaning": "Que causa desconforto.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p021-16",
+          "senseId": "feeling",
+          "start": 88,
+          "end": 95,
+          "term": "feeling",
+          "lemma": "feeling",
+          "translation": "sensação",
+          "meaning": "Percepção causada por um estímulo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p021-17",
+          "senseId": "of",
+          "start": 96,
+          "end": 98,
+          "term": "of",
+          "lemma": "of",
+          "translation": "de",
+          "meaning": "Indica relação entre duas coisas.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p021-18",
+          "senseId": "blood",
+          "start": 99,
+          "end": 104,
+          "term": "blood",
+          "lemma": "blood",
+          "translation": "sangue",
+          "meaning": "Líquido que circula pelo corpo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p021-19",
+          "senseId": "and",
+          "start": 105,
+          "end": 108,
+          "term": "and",
+          "lemma": "and",
+          "translation": "e",
+          "meaning": "Une palavras ou ideias.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p021-20",
+          "senseId": "the",
+          "start": 109,
+          "end": 112,
+          "term": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p021-21",
+          "senseId": "sensation",
+          "start": 113,
+          "end": 122,
+          "term": "sensation",
+          "lemma": "sensation",
+          "translation": "sensação",
+          "meaning": "Percepção física de uma parte do corpo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p021-22",
+          "senseId": "in",
+          "start": 123,
+          "end": 125,
+          "term": "in",
+          "lemma": "in",
+          "translation": "em",
+          "meaning": "Indica lugar, condição ou modo.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p021-23",
+          "senseId": "the",
+          "start": 126,
+          "end": 129,
+          "term": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p021-24",
+          "senseId": "hand",
+          "start": 130,
+          "end": 134,
+          "term": "hand",
+          "lemma": "hand",
+          "translation": "mão",
+          "meaning": "Parte do corpo na extremidade do braço.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p021-25",
+          "senseId": "hed",
+          "start": 135,
+          "end": 139,
+          "term": "he’d",
+          "lemma": "he had",
+          "translation": "ele havia",
+          "meaning": "He’d abrevia he had. Used é o particípio que indica o que ele já tinha feito com a mão.",
+          "kind": "contração"
+        },
+        {
+          "id": "p021-26",
+          "senseId": "used-p021",
+          "start": 140,
+          "end": 144,
+          "term": "used",
+          "lemma": "use",
+          "translation": "usado",
+          "meaning": "Com he’d, descreve o uso da mão para sentir os órgãos.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p021-27",
+          "senseId": "to",
+          "start": 145,
+          "end": 147,
+          "term": "to",
+          "lemma": "to",
+          "translation": "para",
+          "meaning": "Introduz um infinitivo que mostra a finalidade da ação ou o resultado possível.",
+          "kind": "partícula"
+        },
+        {
+          "id": "p021-28",
+          "senseId": "feel",
+          "start": 148,
+          "end": 152,
+          "term": "feel",
+          "lemma": "feel",
+          "translation": "sentir",
+          "meaning": "Perceber pelo toque ou pela emoção.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p021-29",
+          "senseId": "his",
+          "start": 153,
+          "end": 156,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p021-30",
+          "senseId": "organs",
+          "start": 157,
+          "end": 163,
+          "term": "organs",
+          "lemma": "organ",
+          "translation": "órgãos",
+          "meaning": "Partes internas do corpo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p021-31",
+          "senseId": "it",
+          "start": 165,
+          "end": 167,
+          "term": "it",
+          "lemma": "it",
+          "translation": "isso",
+          "meaning": "Reúne as sensações que estão desaparecendo.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p021-32",
+          "senseId": "was",
+          "start": 168,
+          "end": 171,
+          "term": "was",
+          "lemma": "be",
+          "translation": "era, estava",
+          "meaning": "Passado de be, também usado como auxiliar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p021-33",
+          "senseId": "all-total",
+          "start": 172,
+          "end": 175,
+          "term": "all",
+          "lemma": "all",
+          "translation": "tudo",
+          "meaning": "Refere-se ao conjunto inteiro do que está em questão.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p021-34",
+          "senseId": "fading",
+          "start": 176,
+          "end": 182,
+          "term": "fading",
+          "lemma": "fade",
+          "translation": "se dissipando",
+          "meaning": "Desaparecendo aos poucos.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p021-35",
+          "senseId": "away",
+          "start": 183,
+          "end": 187,
+          "term": "away",
+          "lemma": "away",
+          "translation": "partícula de fade away",
+          "meaning": "Com fade, indica que algo desaparece aos poucos.",
+          "kind": "partícula"
+        },
+        {
+          "id": "p021-36",
+          "senseId": "along",
+          "start": 188,
+          "end": 193,
+          "term": "along",
+          "lemma": "along",
+          "translation": "junto",
+          "meaning": "Em along with, indica companhia.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p021-37",
+          "senseId": "with",
+          "start": 194,
+          "end": 198,
+          "term": "with",
+          "lemma": "with",
+          "translation": "com",
+          "meaning": "Indica companhia ou modo.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p021-38",
+          "senseId": "his",
+          "start": 199,
+          "end": 202,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p021-39",
+          "senseId": "consciousness",
+          "start": 203,
+          "end": 216,
+          "term": "consciousness",
+          "lemma": "consciousness",
+          "translation": "consciência",
+          "meaning": "Capacidade de perceber a si mesmo e o ambiente.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p021-40",
+          "senseId": "fading-away",
+          "start": 176,
+          "end": 187,
+          "term": "fading away",
+          "lemma": "fade away",
+          "translation": "se dissipando",
+          "meaning": "Deixando de ser percebido aos poucos.",
+          "kind": "expressão"
+        },
+        {
+          "id": "p021-41",
+          "senseId": "along-with",
+          "start": 188,
+          "end": 198,
+          "term": "along with",
+          "lemma": "along with",
+          "translation": "junto com",
+          "meaning": "Indica algo que ocorre em paralelo.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p022",
+      "en": "All that was left was his body, which would not be able to accompany his soul.",
+      "pt": "Tudo o que restava era seu corpo, que não poderia acompanhar sua alma.",
+      "annotations": [
+        {
+          "id": "p022-1",
+          "senseId": "all-total",
+          "start": 0,
+          "end": 3,
+          "term": "All",
+          "lemma": "all",
+          "translation": "tudo",
+          "meaning": "Refere-se ao conjunto inteiro do que está em questão.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p022-2",
+          "senseId": "that-p022",
+          "start": 4,
+          "end": 8,
+          "term": "that",
+          "lemma": "that",
+          "translation": "que",
+          "meaning": "Retoma tudo o que ainda restava.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p022-3",
+          "senseId": "was",
+          "start": 9,
+          "end": 12,
+          "term": "was",
+          "lemma": "be",
+          "translation": "era, estava",
+          "meaning": "Passado de be, também usado como auxiliar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p022-4",
+          "senseId": "left",
+          "start": 13,
+          "end": 17,
+          "term": "left",
+          "lemma": "leave",
+          "translation": "restava",
+          "meaning": "Aquilo que ainda permanecia.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p022-5",
+          "senseId": "was",
+          "start": 18,
+          "end": 21,
+          "term": "was",
+          "lemma": "be",
+          "translation": "era, estava",
+          "meaning": "Passado de be, também usado como auxiliar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p022-6",
+          "senseId": "his",
+          "start": 22,
+          "end": 25,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p022-7",
+          "senseId": "body",
+          "start": 26,
+          "end": 30,
+          "term": "body",
+          "lemma": "body",
+          "translation": "corpo",
+          "meaning": "Parte física de uma pessoa.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p022-8",
+          "senseId": "which",
+          "start": 32,
+          "end": 37,
+          "term": "which",
+          "lemma": "which",
+          "translation": "que",
+          "meaning": "Retoma o elemento anterior.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p022-9",
+          "senseId": "would",
+          "start": 38,
+          "end": 43,
+          "term": "would",
+          "lemma": "would",
+          "translation": "poderia",
+          "meaning": "Em would not be able to, apresenta como impossível para o corpo acompanhar a alma.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p022-10",
+          "senseId": "not",
+          "start": 44,
+          "end": 47,
+          "term": "not",
+          "lemma": "not",
+          "translation": "não",
+          "meaning": "Nega uma ação ou condição.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p022-11",
+          "senseId": "be",
+          "start": 48,
+          "end": 50,
+          "term": "be",
+          "lemma": "be",
+          "translation": "ser, estar",
+          "meaning": "Forma básica do verbo be.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p022-12",
+          "senseId": "able",
+          "start": 51,
+          "end": 55,
+          "term": "able",
+          "lemma": "able",
+          "translation": "capaz",
+          "meaning": "Ter condições de fazer algo.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p022-13",
+          "senseId": "to",
+          "start": 56,
+          "end": 58,
+          "term": "to",
+          "lemma": "to",
+          "translation": "marca do infinitivo",
+          "meaning": "Introduz a ação expressa pelo verbo seguinte, mesmo quando há um advérbio entre os dois.",
+          "kind": "partícula"
+        },
+        {
+          "id": "p022-14",
+          "senseId": "accompany",
+          "start": 59,
+          "end": 68,
+          "term": "accompany",
+          "lemma": "accompany",
+          "translation": "acompanhar",
+          "meaning": "Ir junto com alguém.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p022-15",
+          "senseId": "his",
+          "start": 69,
+          "end": 72,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p022-16",
+          "senseId": "soul",
+          "start": 73,
+          "end": 77,
+          "term": "soul",
+          "lemma": "soul",
+          "translation": "alma",
+          "meaning": "Parte espiritual em contraste com o corpo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p022-17",
+          "term": "be able to",
+          "start": 48,
+          "end": 58,
+          "senseId": "be-able-to",
+          "lemma": "be able to",
+          "translation": "ser capaz de",
+          "meaning": "Indica capacidade. O not anterior nega essa possibilidade.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p023",
+      "en": "This body used the last of its disappearing consciousness to move just a little.",
+      "pt": "Aquele corpo usou o que lhe restava de consciência para se mover só um pouquinho.",
+      "annotations": [
+        {
+          "id": "p023-1",
+          "senseId": "this-p023",
+          "start": 0,
+          "end": 4,
+          "term": "This",
+          "lemma": "this",
+          "translation": "aquele",
+          "meaning": "Indica o corpo que acaba de ser mencionado.",
+          "kind": "determinante"
+        },
+        {
+          "id": "p023-2",
+          "senseId": "body",
+          "start": 5,
+          "end": 9,
+          "term": "body",
+          "lemma": "body",
+          "translation": "corpo",
+          "meaning": "Parte física de uma pessoa.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p023-3",
+          "senseId": "used",
+          "start": 10,
+          "end": 14,
+          "term": "used",
+          "lemma": "use",
+          "translation": "usou",
+          "meaning": "Empregou algo para uma finalidade.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p023-4",
+          "senseId": "the",
+          "start": 15,
+          "end": 18,
+          "term": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p023-5",
+          "senseId": "last",
+          "start": 19,
+          "end": 23,
+          "term": "last",
+          "lemma": "last",
+          "translation": "último resto",
+          "meaning": "A parcela final que ainda havia.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p023-6",
+          "senseId": "of",
+          "start": 24,
+          "end": 26,
+          "term": "of",
+          "lemma": "of",
+          "translation": "de",
+          "meaning": "Indica relação entre duas coisas.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p023-7",
+          "senseId": "its",
+          "start": 27,
+          "end": 30,
+          "term": "its",
+          "lemma": "its",
+          "translation": "seu, sua",
+          "meaning": "Refere-se aqui ao corpo.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p023-8",
+          "senseId": "disappearing",
+          "start": 31,
+          "end": 43,
+          "term": "disappearing",
+          "lemma": "disappear",
+          "translation": "que se esvaía",
+          "meaning": "Deixando de existir aos poucos.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p023-9",
+          "senseId": "consciousness",
+          "start": 44,
+          "end": 57,
+          "term": "consciousness",
+          "lemma": "consciousness",
+          "translation": "consciência",
+          "meaning": "Capacidade de perceber a si mesmo e o ambiente.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p023-10",
+          "senseId": "to",
+          "start": 58,
+          "end": 60,
+          "term": "to",
+          "lemma": "to",
+          "translation": "para",
+          "meaning": "Introduz um infinitivo que mostra a finalidade da ação ou o resultado possível.",
+          "kind": "partícula"
+        },
+        {
+          "id": "p023-11",
+          "senseId": "move",
+          "start": 61,
+          "end": 65,
+          "term": "move",
+          "lemma": "move",
+          "translation": "mover",
+          "meaning": "Mudar de posição.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p023-12",
+          "senseId": "just",
+          "start": 66,
+          "end": 70,
+          "term": "just",
+          "lemma": "just",
+          "translation": "apenas",
+          "meaning": "Limita ou aproxima uma afirmação.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p023-13",
+          "senseId": "a",
+          "start": 71,
+          "end": 72,
+          "term": "a",
+          "lemma": "a",
+          "translation": "um, uma",
+          "meaning": "Artigo indefinido antes de som consonantal.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p023-14",
+          "senseId": "little",
+          "start": 73,
+          "end": 79,
+          "term": "little",
+          "lemma": "little",
+          "translation": "pouco",
+          "meaning": "Pequena quantidade.",
+          "kind": "advérbio"
+        }
+      ]
+    },
+    {
+      "id": "p024",
+      "en": "It turned its head upward.",
+      "pt": "Virou a cabeça para cima.",
+      "annotations": [
+        {
+          "id": "p024-1",
+          "senseId": "it",
+          "start": 0,
+          "end": 2,
+          "term": "It",
+          "lemma": "it",
+          "translation": "ele",
+          "meaning": "Retoma o corpo mencionado na frase anterior.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p024-2",
+          "senseId": "turned",
+          "start": 3,
+          "end": 9,
+          "term": "turned",
+          "lemma": "turn",
+          "translation": "virou",
+          "meaning": "Passado de turn. Aqui o movimento muda a direção da cabeça.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p024-3",
+          "senseId": "its",
+          "start": 10,
+          "end": 13,
+          "term": "its",
+          "lemma": "its",
+          "translation": "seu, sua",
+          "meaning": "Refere-se aqui ao corpo.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p024-4",
+          "senseId": "head",
+          "start": 14,
+          "end": 18,
+          "term": "head",
+          "lemma": "head",
+          "translation": "cabeça",
+          "meaning": "Parte superior do corpo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p024-5",
+          "senseId": "upward",
+          "start": 19,
+          "end": 25,
+          "term": "upward",
+          "lemma": "upward",
+          "translation": "para cima",
+          "meaning": "Em direção ao alto.",
+          "kind": "advérbio"
+        }
+      ]
+    },
+    {
+      "id": "p025",
+      "en": "Black shoes formed ripples in the pool of blood before his eyes.",
+      "pt": "Sapatos pretos formaram ondulações na poça de sangue diante de seus olhos.",
+      "annotations": [
+        {
+          "id": "p025-1",
+          "senseId": "black",
+          "start": 0,
+          "end": 5,
+          "term": "Black",
+          "lemma": "black",
+          "translation": "pretos",
+          "meaning": "Cor dos sapatos.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p025-2",
+          "senseId": "shoes",
+          "start": 6,
+          "end": 11,
+          "term": "shoes",
+          "lemma": "shoe",
+          "translation": "sapatos",
+          "meaning": "Calçados.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p025-3",
+          "senseId": "formed",
+          "start": 12,
+          "end": 18,
+          "term": "formed",
+          "lemma": "form",
+          "translation": "formaram",
+          "meaning": "Deram origem a algo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p025-4",
+          "senseId": "ripples",
+          "start": 19,
+          "end": 26,
+          "term": "ripples",
+          "lemma": "ripple",
+          "translation": "ondulações",
+          "meaning": "Pequenas ondas na superfície de um líquido.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p025-5",
+          "senseId": "in",
+          "start": 27,
+          "end": 29,
+          "term": "in",
+          "lemma": "in",
+          "translation": "em",
+          "meaning": "Indica lugar, condição ou modo.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p025-6",
+          "senseId": "the",
+          "start": 30,
+          "end": 33,
+          "term": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p025-7",
+          "senseId": "pool",
+          "start": 34,
+          "end": 38,
+          "term": "pool",
+          "lemma": "pool",
+          "translation": "poça",
+          "meaning": "Acúmulo de líquido no chão.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p025-8",
+          "senseId": "of",
+          "start": 39,
+          "end": 41,
+          "term": "of",
+          "lemma": "of",
+          "translation": "de",
+          "meaning": "Indica relação entre duas coisas.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p025-9",
+          "senseId": "blood",
+          "start": 42,
+          "end": 47,
+          "term": "blood",
+          "lemma": "blood",
+          "translation": "sangue",
+          "meaning": "Líquido que circula pelo corpo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p025-10",
+          "senseId": "before",
+          "start": 48,
+          "end": 54,
+          "term": "before",
+          "lemma": "before",
+          "translation": "diante de",
+          "meaning": "Aqui indica posição, à frente dos olhos.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p025-11",
+          "senseId": "his",
+          "start": 55,
+          "end": 58,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p025-12",
+          "senseId": "eyes",
+          "start": 59,
+          "end": 63,
+          "term": "eyes",
+          "lemma": "eye",
+          "translation": "olhos",
+          "meaning": "Órgãos da visão.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "p026",
+      "en": "There was someone there.",
+      "pt": "Havia alguém ali.",
+      "annotations": [
+        {
+          "id": "p026-1",
+          "senseId": "there",
+          "start": 0,
+          "end": 5,
+          "term": "There",
+          "lemma": "there",
+          "translation": "marca de existência",
+          "meaning": "There introduz a existência de algo ou alguém. Com was, equivale a “havia”.",
+          "kind": "partícula"
+        },
+        {
+          "id": "p026-2",
+          "senseId": "be-exist",
+          "start": 6,
+          "end": 9,
+          "term": "was",
+          "lemma": "be",
+          "translation": "havia",
+          "meaning": "Com there, indica que algo ou alguém existia naquele momento.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p026-3",
+          "senseId": "someone",
+          "start": 10,
+          "end": 17,
+          "term": "someone",
+          "lemma": "someone",
+          "translation": "alguém",
+          "meaning": "Pessoa não identificada.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p026-4",
+          "senseId": "there-p026",
+          "start": 18,
+          "end": 23,
+          "term": "there",
+          "lemma": "there",
+          "translation": "ali",
+          "meaning": "O segundo there indica o lugar onde a pessoa estava.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p026-5",
+          "senseId": "there-was",
+          "start": 0,
+          "end": 9,
+          "term": "There was",
+          "lemma": "there be",
+          "translation": "havia",
+          "meaning": "Apresenta a existência de algo no passado.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p027",
+      "en": "And that someone was most likely the one who killed him.",
+      "pt": "E esse alguém era, muito provavelmente, quem o havia matado.",
+      "annotations": [
+        {
+          "id": "p027-1",
+          "senseId": "and",
+          "start": 0,
+          "end": 3,
+          "term": "And",
+          "lemma": "and",
+          "translation": "e",
+          "meaning": "Une palavras ou ideias.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p027-2",
+          "senseId": "that-p027",
+          "start": 4,
+          "end": 8,
+          "term": "that",
+          "lemma": "that",
+          "translation": "esse",
+          "meaning": "Identifica a pessoa que surgiu na cena.",
+          "kind": "determinante"
+        },
+        {
+          "id": "p027-3",
+          "senseId": "someone",
+          "start": 9,
+          "end": 16,
+          "term": "someone",
+          "lemma": "someone",
+          "translation": "alguém",
+          "meaning": "Pessoa não identificada.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p027-4",
+          "senseId": "was",
+          "start": 17,
+          "end": 20,
+          "term": "was",
+          "lemma": "be",
+          "translation": "era, estava",
+          "meaning": "Passado de be, também usado como auxiliar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p027-5",
+          "senseId": "most",
+          "start": 21,
+          "end": 25,
+          "term": "most",
+          "lemma": "most",
+          "translation": "muito",
+          "meaning": "Intensifica a probabilidade em most likely.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p027-6",
+          "senseId": "likely",
+          "start": 26,
+          "end": 32,
+          "term": "likely",
+          "lemma": "likely",
+          "translation": "provável",
+          "meaning": "Que tem boas chances de ser verdade.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p027-7",
+          "senseId": "the",
+          "start": 33,
+          "end": 36,
+          "term": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p027-8",
+          "senseId": "one",
+          "start": 37,
+          "end": 40,
+          "term": "one",
+          "lemma": "one",
+          "translation": "aquele",
+          "meaning": "Substitui a pessoa mencionada.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p027-9",
+          "senseId": "who",
+          "start": 41,
+          "end": 44,
+          "term": "who",
+          "lemma": "who",
+          "translation": "quem",
+          "meaning": "Refere-se a uma pessoa.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p027-10",
+          "senseId": "killed",
+          "start": 45,
+          "end": 51,
+          "term": "killed",
+          "lemma": "kill",
+          "translation": "matou",
+          "meaning": "Passado de kill.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p027-11",
+          "senseId": "him",
+          "start": 52,
+          "end": 55,
+          "term": "him",
+          "lemma": "him",
+          "translation": "o, a ele",
+          "meaning": "Pronome usado quando ele recebe a ação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p027-12",
+          "senseId": "most-likely",
+          "start": 21,
+          "end": 32,
+          "term": "most likely",
+          "lemma": "most likely",
+          "translation": "muito provavelmente",
+          "meaning": "Marca uma forte probabilidade.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p028",
+      "en": "Strangely, he didn’t feel like looking at their face.",
+      "pt": "Curiosamente, ele não tinha vontade de olhar para o rosto daquela pessoa.",
+      "annotations": [
+        {
+          "id": "p028-1",
+          "senseId": "strangely",
+          "start": 0,
+          "end": 9,
+          "term": "Strangely",
+          "lemma": "strangely",
+          "translation": "curiosamente",
+          "meaning": "De maneira inesperada.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p028-2",
+          "senseId": "he",
+          "start": 11,
+          "end": 13,
+          "term": "he",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p028-3",
+          "senseId": "didnt",
+          "start": 14,
+          "end": 20,
+          "term": "didn’t",
+          "lemma": "did not",
+          "translation": "não",
+          "meaning": "Didn’t é a contração de did not. O auxiliar marca a negação no passado e o verbo seguinte fica na forma básica.",
+          "kind": "contração"
+        },
+        {
+          "id": "p028-4",
+          "senseId": "feel-desire",
+          "start": 21,
+          "end": 25,
+          "term": "feel",
+          "lemma": "feel",
+          "translation": "ter vontade",
+          "meaning": "Em feel like seguido de verbo em -ing, indica disposição para fazer algo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p028-5",
+          "senseId": "like-p028",
+          "start": 26,
+          "end": 30,
+          "term": "like",
+          "lemma": "like",
+          "translation": "de",
+          "meaning": "Liga feel à ação que ele não tem vontade de fazer.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p028-6",
+          "senseId": "looking",
+          "start": 31,
+          "end": 38,
+          "term": "looking",
+          "lemma": "look",
+          "translation": "olhar",
+          "meaning": "Dirigir os olhos a algo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p028-7",
+          "senseId": "at-look",
+          "start": 39,
+          "end": 41,
+          "term": "at",
+          "lemma": "at",
+          "translation": "para",
+          "meaning": "Em look at, apresenta o alvo do olhar.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p028-8",
+          "senseId": "their",
+          "start": 42,
+          "end": 47,
+          "term": "their",
+          "lemma": "their",
+          "translation": "dessa pessoa",
+          "meaning": "Possessivo de they, aqui no singular.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p028-9",
+          "senseId": "face",
+          "start": 48,
+          "end": 52,
+          "term": "face",
+          "lemma": "face",
+          "translation": "rosto",
+          "meaning": "Parte da frente da cabeça.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p028-10",
+          "senseId": "feel-like",
+          "start": 21,
+          "end": 30,
+          "term": "feel like",
+          "lemma": "feel like",
+          "translation": "ter vontade de",
+          "meaning": "Com verbo em -ing, indica vontade de agir.",
+          "kind": "expressão"
+        },
+        {
+          "id": "p028-11",
+          "term": "looking at",
+          "start": 31,
+          "end": 41,
+          "senseId": "look-at",
+          "lemma": "look at",
+          "translation": "olhar para",
+          "meaning": "Dirigir o olhar a alguém ou a alguma coisa.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p029",
+      "en": "This person was the one who took his life, and yet he still decided to simply remain a spectator to his own demise.",
+      "pt": "Aquela pessoa tinha tirado a vida dele e, mesmo assim, ele decidiu continuar como mero espectador da própria morte.",
+      "annotations": [
+        {
+          "id": "p029-1",
+          "senseId": "this-p029",
+          "start": 0,
+          "end": 4,
+          "term": "This",
+          "lemma": "this",
+          "translation": "aquela",
+          "meaning": "Indica a pessoa que tirou sua vida.",
+          "kind": "determinante"
+        },
+        {
+          "id": "p029-2",
+          "senseId": "person",
+          "start": 5,
+          "end": 11,
+          "term": "person",
+          "lemma": "person",
+          "translation": "pessoa",
+          "meaning": "Indivíduo mencionado na cena.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p029-3",
+          "senseId": "was",
+          "start": 12,
+          "end": 15,
+          "term": "was",
+          "lemma": "be",
+          "translation": "era, estava",
+          "meaning": "Passado de be, também usado como auxiliar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p029-4",
+          "senseId": "the",
+          "start": 16,
+          "end": 19,
+          "term": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p029-5",
+          "senseId": "one",
+          "start": 20,
+          "end": 23,
+          "term": "one",
+          "lemma": "one",
+          "translation": "aquele",
+          "meaning": "Substitui a pessoa mencionada.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p029-6",
+          "senseId": "who",
+          "start": 24,
+          "end": 27,
+          "term": "who",
+          "lemma": "who",
+          "translation": "quem",
+          "meaning": "Refere-se a uma pessoa.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p029-7",
+          "senseId": "took",
+          "start": 28,
+          "end": 32,
+          "term": "took",
+          "lemma": "take",
+          "translation": "tirou",
+          "meaning": "Passado de take.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p029-8",
+          "senseId": "his",
+          "start": 33,
+          "end": 36,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p029-9",
+          "senseId": "life",
+          "start": 37,
+          "end": 41,
+          "term": "life",
+          "lemma": "life",
+          "translation": "vida",
+          "meaning": "Existência de alguém.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p029-10",
+          "senseId": "and",
+          "start": 43,
+          "end": 46,
+          "term": "and",
+          "lemma": "and",
+          "translation": "e",
+          "meaning": "Une palavras ou ideias.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p029-11",
+          "senseId": "yet",
+          "start": 47,
+          "end": 50,
+          "term": "yet",
+          "lemma": "yet",
+          "translation": "mesmo assim",
+          "meaning": "Marca contraste com o que aconteceu.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p029-12",
+          "senseId": "he",
+          "start": 51,
+          "end": 53,
+          "term": "he",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p029-13",
+          "senseId": "still",
+          "start": 54,
+          "end": 59,
+          "term": "still",
+          "lemma": "still",
+          "translation": "ainda",
+          "meaning": "Indica continuidade.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p029-14",
+          "senseId": "decided",
+          "start": 60,
+          "end": 67,
+          "term": "decided",
+          "lemma": "decide",
+          "translation": "decidiu",
+          "meaning": "Fez uma escolha.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p029-15",
+          "senseId": "to",
+          "start": 68,
+          "end": 70,
+          "term": "to",
+          "lemma": "to",
+          "translation": "marca do infinitivo",
+          "meaning": "Introduz a ação expressa pelo verbo seguinte, mesmo quando há um advérbio entre os dois.",
+          "kind": "partícula"
+        },
+        {
+          "id": "p029-16",
+          "senseId": "simply",
+          "start": 71,
+          "end": 77,
+          "term": "simply",
+          "lemma": "simply",
+          "translation": "simplesmente",
+          "meaning": "Sem fazer nada além disso.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p029-17",
+          "senseId": "remain",
+          "start": 78,
+          "end": 84,
+          "term": "remain",
+          "lemma": "remain",
+          "translation": "permanecer",
+          "meaning": "Continuar em um estado.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p029-18",
+          "senseId": "a",
+          "start": 85,
+          "end": 86,
+          "term": "a",
+          "lemma": "a",
+          "translation": "um, uma",
+          "meaning": "Artigo indefinido antes de som consonantal.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p029-19",
+          "senseId": "spectator",
+          "start": 87,
+          "end": 96,
+          "term": "spectator",
+          "lemma": "spectator",
+          "translation": "espectador",
+          "meaning": "Quem apenas observa a cena.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p029-20",
+          "senseId": "to-spectator",
+          "start": 97,
+          "end": 99,
+          "term": "to",
+          "lemma": "to",
+          "translation": "de",
+          "meaning": "Liga spectator àquilo a que ele assiste, a própria morte.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p029-21",
+          "senseId": "his",
+          "start": 100,
+          "end": 103,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p029-22",
+          "senseId": "own",
+          "start": 104,
+          "end": 107,
+          "term": "own",
+          "lemma": "own",
+          "translation": "própria",
+          "meaning": "Enfatiza a quem algo pertence.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p029-23",
+          "senseId": "demise",
+          "start": 108,
+          "end": 114,
+          "term": "demise",
+          "lemma": "demise",
+          "translation": "morte",
+          "meaning": "Termo literário para o fim da vida.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "p030",
+      "en": "He had no clue who they were, but right now he didn’t really care about that.",
+      "pt": "Não fazia ideia de quem era aquela pessoa, mas naquele momento isso não lhe importava muito.",
+      "annotations": [
+        {
+          "id": "p030-1",
+          "senseId": "he",
+          "start": 0,
+          "end": 2,
+          "term": "He",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p030-2",
+          "senseId": "had-p030",
+          "start": 3,
+          "end": 6,
+          "term": "had",
+          "lemma": "have",
+          "translation": "tinha",
+          "meaning": "Aqui, had no clue equivale a “não fazia ideia”.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p030-3",
+          "senseId": "no",
+          "start": 7,
+          "end": 9,
+          "term": "no",
+          "lemma": "no",
+          "translation": "nenhum",
+          "meaning": "Nega a presença de algo.",
+          "kind": "determinante"
+        },
+        {
+          "id": "p030-4",
+          "senseId": "clue",
+          "start": 10,
+          "end": 14,
+          "term": "clue",
+          "lemma": "clue",
+          "translation": "pista",
+          "meaning": "Em no clue, ausência de qualquer ideia.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p030-5",
+          "senseId": "who",
+          "start": 15,
+          "end": 18,
+          "term": "who",
+          "lemma": "who",
+          "translation": "quem",
+          "meaning": "Refere-se a uma pessoa.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p030-6",
+          "senseId": "they",
+          "start": 19,
+          "end": 23,
+          "term": "they",
+          "lemma": "they",
+          "translation": "essa pessoa",
+          "meaning": "Pronome singular de gênero não especificado.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p030-7",
+          "senseId": "were",
+          "start": 24,
+          "end": 28,
+          "term": "were",
+          "lemma": "be",
+          "translation": "era",
+          "meaning": "Passado de be, concordando com they.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p030-8",
+          "senseId": "but",
+          "start": 30,
+          "end": 33,
+          "term": "but",
+          "lemma": "but",
+          "translation": "mas",
+          "meaning": "Introduz contraste.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p030-9",
+          "senseId": "right",
+          "start": 34,
+          "end": 39,
+          "term": "right",
+          "lemma": "right",
+          "translation": "bem",
+          "meaning": "Reforça precisão de tempo ou lugar.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p030-10",
+          "senseId": "now",
+          "start": 40,
+          "end": 43,
+          "term": "now",
+          "lemma": "now",
+          "translation": "agora",
+          "meaning": "O momento atual da narrativa.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p030-11",
+          "senseId": "he",
+          "start": 44,
+          "end": 46,
+          "term": "he",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p030-12",
+          "senseId": "didnt",
+          "start": 47,
+          "end": 53,
+          "term": "didn’t",
+          "lemma": "did not",
+          "translation": "não",
+          "meaning": "Didn’t é a contração de did not. O auxiliar marca a negação no passado e o verbo seguinte fica na forma básica.",
+          "kind": "contração"
+        },
+        {
+          "id": "p030-13",
+          "senseId": "really",
+          "start": 54,
+          "end": 60,
+          "term": "really",
+          "lemma": "really",
+          "translation": "muito",
+          "meaning": "Intensifica o adjetivo seguinte.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p030-14",
+          "senseId": "care",
+          "start": 61,
+          "end": 65,
+          "term": "care",
+          "lemma": "care",
+          "translation": "importar-se",
+          "meaning": "Dar importância a algo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p030-15",
+          "senseId": "about-p030",
+          "start": 66,
+          "end": 71,
+          "term": "about",
+          "lemma": "about",
+          "translation": "com",
+          "meaning": "Em care about, indica aquilo que importa.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p030-16",
+          "senseId": "that-p030",
+          "start": 72,
+          "end": 76,
+          "term": "that",
+          "lemma": "that",
+          "translation": "isso",
+          "meaning": "Retoma a identidade da pessoa.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p030-17",
+          "senseId": "no-clue",
+          "start": 7,
+          "end": 14,
+          "term": "no clue",
+          "lemma": "no clue",
+          "translation": "nenhuma ideia",
+          "meaning": "Expressa desconhecimento total.",
+          "kind": "expressão"
+        },
+        {
+          "id": "p030-18",
+          "senseId": "right-now",
+          "start": 34,
+          "end": 43,
+          "term": "right now",
+          "lemma": "right now",
+          "translation": "agora mesmo",
+          "meaning": "Enfatiza o momento presente.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p031",
+      "en": "He only wished for the girl’s safety.",
+      "pt": "Só desejava que a garota estivesse a salvo.",
+      "annotations": [
+        {
+          "id": "p031-1",
+          "senseId": "he",
+          "start": 0,
+          "end": 2,
+          "term": "He",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p031-2",
+          "senseId": "only",
+          "start": 3,
+          "end": 7,
+          "term": "only",
+          "lemma": "only",
+          "translation": "só",
+          "meaning": "Restringe a afirmação.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p031-3",
+          "senseId": "wished",
+          "start": 8,
+          "end": 14,
+          "term": "wished",
+          "lemma": "wish",
+          "translation": "desejava",
+          "meaning": "Queria que algo acontecesse.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p031-4",
+          "senseId": "for-wish",
+          "start": 15,
+          "end": 18,
+          "term": "for",
+          "lemma": "for",
+          "translation": "por",
+          "meaning": "Com wish, indica o que ele desejava para a garota.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p031-5",
+          "senseId": "the",
+          "start": 19,
+          "end": 22,
+          "term": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p031-6",
+          "senseId": "girls",
+          "start": 23,
+          "end": 29,
+          "term": "girl’s",
+          "lemma": "girl",
+          "translation": "da garota",
+          "meaning": "O final ’s indica posse.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p031-7",
+          "senseId": "safety",
+          "start": 30,
+          "end": 36,
+          "term": "safety",
+          "lemma": "safety",
+          "translation": "segurança",
+          "meaning": "Condição de estar a salvo.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "p032",
+      "en": "“―Baru?”",
+      "pt": "“―Baru?”",
+      "annotations": [
+        {
+          "id": "p032-1",
+          "senseId": "baru",
+          "start": 2,
+          "end": 6,
+          "term": "Baru",
+          "lemma": "Baru",
+          "translation": "Baru",
+          "meaning": "Fragmento do nome Subaru.",
+          "kind": "nome próprio"
+        }
+      ]
+    },
+    {
+      "id": "p033",
+      "en": "He felt like he heard a voice like the chime of a bell.",
+      "pt": "Teve a impressão de ouvir uma voz que soava como o tilintar de um sino.",
+      "annotations": [
+        {
+          "id": "p033-1",
+          "senseId": "he",
+          "start": 0,
+          "end": 2,
+          "term": "He",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p033-2",
+          "senseId": "feel-impression",
+          "start": 3,
+          "end": 7,
+          "term": "felt",
+          "lemma": "feel",
+          "translation": "teve a impressão",
+          "meaning": "Passado de feel. Antes de like e uma oração, apresenta algo que ele acha ter percebido.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p033-3",
+          "senseId": "like-p033",
+          "start": 8,
+          "end": 12,
+          "term": "like",
+          "lemma": "like",
+          "translation": "que",
+          "meaning": "Depois de felt, introduz o que ele acha ter ouvido.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p033-4",
+          "senseId": "he",
+          "start": 13,
+          "end": 15,
+          "term": "he",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p033-5",
+          "senseId": "heard",
+          "start": 16,
+          "end": 21,
+          "term": "heard",
+          "lemma": "hear",
+          "translation": "ouviu",
+          "meaning": "Passado de hear. Ele não tem certeza de ter ouvido a voz.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p033-6",
+          "senseId": "a",
+          "start": 22,
+          "end": 23,
+          "term": "a",
+          "lemma": "a",
+          "translation": "um, uma",
+          "meaning": "Artigo indefinido antes de som consonantal.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p033-7",
+          "senseId": "voice",
+          "start": 24,
+          "end": 29,
+          "term": "voice",
+          "lemma": "voice",
+          "translation": "voz",
+          "meaning": "Som produzido ao falar.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p033-8",
+          "senseId": "like",
+          "start": 30,
+          "end": 34,
+          "term": "like",
+          "lemma": "like",
+          "translation": "como",
+          "meaning": "Compara o som da voz ao de um sino.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p033-9",
+          "senseId": "the",
+          "start": 35,
+          "end": 38,
+          "term": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p033-10",
+          "senseId": "chime",
+          "start": 39,
+          "end": 44,
+          "term": "chime",
+          "lemma": "chime",
+          "translation": "tilintar",
+          "meaning": "Som claro e musical de um sino.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p033-11",
+          "senseId": "of",
+          "start": 45,
+          "end": 47,
+          "term": "of",
+          "lemma": "of",
+          "translation": "de",
+          "meaning": "Indica relação entre duas coisas.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p033-12",
+          "senseId": "a",
+          "start": 48,
+          "end": 49,
+          "term": "a",
+          "lemma": "a",
+          "translation": "um, uma",
+          "meaning": "Artigo indefinido antes de som consonantal.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p033-13",
+          "senseId": "bell",
+          "start": 50,
+          "end": 54,
+          "term": "bell",
+          "lemma": "bell",
+          "translation": "sino",
+          "meaning": "Objeto que produz um som ao ser tocado.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p033-14",
+          "senseId": "felt-like",
+          "start": 3,
+          "end": 12,
+          "term": "felt like",
+          "lemma": "feel like",
+          "translation": "teve a impressão de",
+          "meaning": "Introduz algo que o personagem acha ter percebido.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p034",
+      "en": "He was beyond the point where he could even differentiate his senses, so he probably just imagined it.",
+      "pt": "Ele já nem conseguia distinguir os próprios sentidos, então provavelmente só havia imaginado aquilo.",
+      "annotations": [
+        {
+          "id": "p034-1",
+          "senseId": "he",
+          "start": 0,
+          "end": 2,
+          "term": "He",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p034-2",
+          "senseId": "was",
+          "start": 3,
+          "end": 6,
+          "term": "was",
+          "lemma": "be",
+          "translation": "era, estava",
+          "meaning": "Passado de be, também usado como auxiliar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p034-3",
+          "senseId": "beyond",
+          "start": 7,
+          "end": 13,
+          "term": "beyond",
+          "lemma": "beyond",
+          "translation": "além de",
+          "meaning": "Depois de certo limite.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p034-4",
+          "senseId": "the",
+          "start": 14,
+          "end": 17,
+          "term": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p034-5",
+          "senseId": "point",
+          "start": 18,
+          "end": 23,
+          "term": "point",
+          "lemma": "point",
+          "translation": "ponto",
+          "meaning": "Etapa ou limite de uma situação.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p034-6",
+          "senseId": "where",
+          "start": 24,
+          "end": 29,
+          "term": "where",
+          "lemma": "where",
+          "translation": "onde",
+          "meaning": "Indica lugar ou circunstância.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p034-7",
+          "senseId": "he",
+          "start": 30,
+          "end": 32,
+          "term": "he",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p034-8",
+          "senseId": "could",
+          "start": 33,
+          "end": 38,
+          "term": "could",
+          "lemma": "could",
+          "translation": "conseguia",
+          "meaning": "Capacidade no passado.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p034-9",
+          "senseId": "even",
+          "start": 39,
+          "end": 43,
+          "term": "even",
+          "lemma": "even",
+          "translation": "até, mesmo",
+          "meaning": "Enfatiza algo inesperado.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p034-10",
+          "senseId": "differentiate",
+          "start": 44,
+          "end": 57,
+          "term": "differentiate",
+          "lemma": "differentiate",
+          "translation": "distinguir",
+          "meaning": "Perceber a diferença entre coisas.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p034-11",
+          "senseId": "his",
+          "start": 58,
+          "end": 61,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p034-12",
+          "senseId": "senses",
+          "start": 62,
+          "end": 68,
+          "term": "senses",
+          "lemma": "sense",
+          "translation": "sentidos",
+          "meaning": "Faculdades como tato, visão e audição.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p034-13",
+          "senseId": "so-p034",
+          "start": 70,
+          "end": 72,
+          "term": "so",
+          "lemma": "so",
+          "translation": "então",
+          "meaning": "Indica a conclusão a que ele chegou.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p034-14",
+          "senseId": "he",
+          "start": 73,
+          "end": 75,
+          "term": "he",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p034-15",
+          "senseId": "probably",
+          "start": 76,
+          "end": 84,
+          "term": "probably",
+          "lemma": "probably",
+          "translation": "provavelmente",
+          "meaning": "Indica algo considerado provável.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p034-16",
+          "senseId": "just",
+          "start": 85,
+          "end": 89,
+          "term": "just",
+          "lemma": "just",
+          "translation": "apenas",
+          "meaning": "Limita ou aproxima uma afirmação.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p034-17",
+          "senseId": "imagined",
+          "start": 90,
+          "end": 98,
+          "term": "imagined",
+          "lemma": "imagine",
+          "translation": "imaginou",
+          "meaning": "Criou uma impressão na mente.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p034-18",
+          "senseId": "it",
+          "start": 99,
+          "end": 101,
+          "term": "it",
+          "lemma": "it",
+          "translation": "aquilo",
+          "meaning": "Retoma a experiência de ouvir a voz.",
+          "kind": "pronome"
+        }
+      ]
+    },
+    {
+      "id": "p035",
+      "en": "Despite that, even supposing it wasn’t real, he found it extremely comforting.",
+      "pt": "Apesar disso, mesmo que a voz não fosse real, ele a achou extremamente reconfortante.",
+      "annotations": [
+        {
+          "id": "p035-1",
+          "senseId": "despite",
+          "start": 0,
+          "end": 7,
+          "term": "Despite",
+          "lemma": "despite",
+          "translation": "apesar de",
+          "meaning": "Introduz uma circunstância contrária.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p035-2",
+          "senseId": "that-p035",
+          "start": 8,
+          "end": 12,
+          "term": "that",
+          "lemma": "that",
+          "translation": "isso",
+          "meaning": "Retoma a dúvida sobre a voz.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p035-3",
+          "senseId": "even",
+          "start": 14,
+          "end": 18,
+          "term": "even",
+          "lemma": "even",
+          "translation": "até, mesmo",
+          "meaning": "Enfatiza algo inesperado.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p035-4",
+          "senseId": "supposing",
+          "start": 19,
+          "end": 28,
+          "term": "supposing",
+          "lemma": "suppose",
+          "translation": "supondo",
+          "meaning": "Apresenta uma possibilidade.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p035-5",
+          "senseId": "it",
+          "start": 29,
+          "end": 31,
+          "term": "it",
+          "lemma": "it",
+          "translation": "a voz",
+          "meaning": "Retoma a voz cuja existência ele põe em dúvida.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p035-6",
+          "senseId": "wasnt",
+          "start": 32,
+          "end": 38,
+          "term": "wasn’t",
+          "lemma": "was not",
+          "translation": "não fosse",
+          "meaning": "Wasn’t abrevia was not. A negação está dentro de uma hipótese introduzida por supposing.",
+          "kind": "contração"
+        },
+        {
+          "id": "p035-7",
+          "senseId": "real",
+          "start": 39,
+          "end": 43,
+          "term": "real",
+          "lemma": "real",
+          "translation": "real",
+          "meaning": "Que existe de fato.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p035-8",
+          "senseId": "he",
+          "start": 45,
+          "end": 47,
+          "term": "he",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p035-9",
+          "senseId": "found",
+          "start": 48,
+          "end": 53,
+          "term": "found",
+          "lemma": "find",
+          "translation": "achou",
+          "meaning": "Aqui significa considerar ou avaliar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p035-10",
+          "senseId": "it",
+          "start": 54,
+          "end": 56,
+          "term": "it",
+          "lemma": "it",
+          "translation": "a",
+          "meaning": "Retoma a voz que lhe trouxe conforto.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p035-11",
+          "senseId": "extremely",
+          "start": 57,
+          "end": 66,
+          "term": "extremely",
+          "lemma": "extremely",
+          "translation": "extremamente",
+          "meaning": "Em grau muito alto.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p035-12",
+          "senseId": "comforting",
+          "start": 67,
+          "end": 77,
+          "term": "comforting",
+          "lemma": "comforting",
+          "translation": "reconfortante",
+          "meaning": "Que traz alívio ou consolo.",
+          "kind": "adjetivo"
+        }
+      ]
+    },
+    {
+      "id": "p036",
+      "en": "So―",
+      "pt": "Então―",
+      "annotations": [
+        {
+          "id": "p036-1",
+          "senseId": "so-p036",
+          "start": 0,
+          "end": 2,
+          "term": "So",
+          "lemma": "so",
+          "translation": "então",
+          "meaning": "Marca a retomada do pensamento.",
+          "kind": "advérbio"
+        }
+      ]
+    },
+    {
+      "id": "p037",
+      "en": "“―!”",
+      "pt": "“―!”",
+      "annotations": []
+    },
+    {
+      "id": "p038",
+      "en": "A short scream, and then the carpet of blood welcomed yet another person.",
+      "pt": "Um breve grito e, então, o tapete de sangue acolheu mais uma pessoa.",
+      "annotations": [
+        {
+          "id": "p038-1",
+          "senseId": "a",
+          "start": 0,
+          "end": 1,
+          "term": "A",
+          "lemma": "a",
+          "translation": "um, uma",
+          "meaning": "Artigo indefinido antes de som consonantal.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p038-2",
+          "senseId": "short",
+          "start": 2,
+          "end": 7,
+          "term": "short",
+          "lemma": "short",
+          "translation": "breve",
+          "meaning": "De curta duração.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p038-3",
+          "senseId": "scream-p038",
+          "start": 8,
+          "end": 14,
+          "term": "scream",
+          "lemma": "scream",
+          "translation": "grito",
+          "meaning": "Som forte e repentino.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p038-4",
+          "senseId": "and",
+          "start": 16,
+          "end": 19,
+          "term": "and",
+          "lemma": "and",
+          "translation": "e",
+          "meaning": "Une palavras ou ideias.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p038-5",
+          "senseId": "then",
+          "start": 20,
+          "end": 24,
+          "term": "then",
+          "lemma": "then",
+          "translation": "então",
+          "meaning": "Indica o que veio em seguida.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p038-6",
+          "senseId": "the",
+          "start": 25,
+          "end": 28,
+          "term": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p038-7",
+          "senseId": "carpet",
+          "start": 29,
+          "end": 35,
+          "term": "carpet",
+          "lemma": "carpet",
+          "translation": "tapete",
+          "meaning": "Comparação com uma camada que cobre o chão.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p038-8",
+          "senseId": "of",
+          "start": 36,
+          "end": 38,
+          "term": "of",
+          "lemma": "of",
+          "translation": "de",
+          "meaning": "Indica relação entre duas coisas.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p038-9",
+          "senseId": "blood",
+          "start": 39,
+          "end": 44,
+          "term": "blood",
+          "lemma": "blood",
+          "translation": "sangue",
+          "meaning": "Líquido que circula pelo corpo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p038-10",
+          "senseId": "welcomed",
+          "start": 45,
+          "end": 53,
+          "term": "welcomed",
+          "lemma": "welcome",
+          "translation": "acolheu",
+          "meaning": "O narrador personifica o tapete de sangue.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p038-11",
+          "senseId": "yet-p038",
+          "start": 54,
+          "end": 57,
+          "term": "yet",
+          "lemma": "yet",
+          "translation": "ainda",
+          "meaning": "Em yet another, reforça a chegada de mais uma pessoa.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p038-12",
+          "senseId": "another",
+          "start": 58,
+          "end": 65,
+          "term": "another",
+          "lemma": "another",
+          "translation": "outra",
+          "meaning": "Uma pessoa a mais.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p038-13",
+          "senseId": "person",
+          "start": 66,
+          "end": 72,
+          "term": "person",
+          "lemma": "person",
+          "translation": "pessoa",
+          "meaning": "Indivíduo mencionado na cena.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "p039",
+      "en": "She had fallen right next to him, exactly where his arm was.",
+      "pt": "Ela havia caído bem ao lado dele, exatamente onde estava seu braço.",
+      "annotations": [
+        {
+          "id": "p039-1",
+          "senseId": "she",
+          "start": 0,
+          "end": 3,
+          "term": "She",
+          "lemma": "she",
+          "translation": "ela",
+          "meaning": "Pronome que retoma a garota.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p039-2",
+          "senseId": "had",
+          "start": 4,
+          "end": 7,
+          "term": "had",
+          "lemma": "have",
+          "translation": "havia",
+          "meaning": "Com o particípio, indica uma ação anterior a outra no passado.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p039-3",
+          "senseId": "fallen-p039",
+          "start": 8,
+          "end": 14,
+          "term": "fallen",
+          "lemma": "fall",
+          "translation": "caído",
+          "meaning": "Had fallen descreve uma queda já ocorrida.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p039-4",
+          "senseId": "right",
+          "start": 15,
+          "end": 20,
+          "term": "right",
+          "lemma": "right",
+          "translation": "bem",
+          "meaning": "Reforça precisão de tempo ou lugar.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p039-5",
+          "senseId": "next",
+          "start": 21,
+          "end": 25,
+          "term": "next",
+          "lemma": "next",
+          "translation": "ao lado",
+          "meaning": "Com to, expressa proximidade física.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p039-6",
+          "senseId": "to-next",
+          "start": 26,
+          "end": 28,
+          "term": "to",
+          "lemma": "to",
+          "translation": "de",
+          "meaning": "Com next, introduz a pessoa ao lado de quem ela caiu.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p039-7",
+          "senseId": "him",
+          "start": 29,
+          "end": 32,
+          "term": "him",
+          "lemma": "him",
+          "translation": "o, a ele",
+          "meaning": "Pronome usado quando ele recebe a ação.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p039-8",
+          "senseId": "exactly",
+          "start": 34,
+          "end": 41,
+          "term": "exactly",
+          "lemma": "exactly",
+          "translation": "exatamente",
+          "meaning": "Com precisão.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p039-9",
+          "senseId": "where",
+          "start": 42,
+          "end": 47,
+          "term": "where",
+          "lemma": "where",
+          "translation": "onde",
+          "meaning": "Indica lugar ou circunstância.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p039-10",
+          "senseId": "his",
+          "start": 48,
+          "end": 51,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p039-11",
+          "senseId": "arm",
+          "start": 52,
+          "end": 55,
+          "term": "arm",
+          "lemma": "arm",
+          "translation": "braço",
+          "meaning": "Membro entre o ombro e a mão.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p039-12",
+          "senseId": "was",
+          "start": 56,
+          "end": 59,
+          "term": "was",
+          "lemma": "be",
+          "translation": "era, estava",
+          "meaning": "Passado de be, também usado como auxiliar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p039-13",
+          "senseId": "next-to",
+          "start": 21,
+          "end": 28,
+          "term": "next to",
+          "lemma": "next to",
+          "translation": "ao lado de",
+          "meaning": "Indica proximidade física.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p040",
+      "en": "Her fair hand dropped powerlessly, and intertwined with his.",
+      "pt": "A mão clara dela caiu sem forças e se entrelaçou à dele.",
+      "annotations": [
+        {
+          "id": "p040-1",
+          "senseId": "her",
+          "start": 0,
+          "end": 3,
+          "term": "Her",
+          "lemma": "her",
+          "translation": "dela",
+          "meaning": "Possessivo feminino.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p040-2",
+          "senseId": "fair",
+          "start": 4,
+          "end": 8,
+          "term": "fair",
+          "lemma": "fair",
+          "translation": "clara",
+          "meaning": "Aqui descreve o tom da pele.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p040-3",
+          "senseId": "hand",
+          "start": 9,
+          "end": 13,
+          "term": "hand",
+          "lemma": "hand",
+          "translation": "mão",
+          "meaning": "Parte do corpo na extremidade do braço.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p040-4",
+          "senseId": "dropped",
+          "start": 14,
+          "end": 21,
+          "term": "dropped",
+          "lemma": "drop",
+          "translation": "caiu",
+          "meaning": "Desceu sem sustentação.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p040-5",
+          "senseId": "powerlessly",
+          "start": 22,
+          "end": 33,
+          "term": "powerlessly",
+          "lemma": "powerlessly",
+          "translation": "sem forças",
+          "meaning": "Sem conseguir controlar o movimento.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p040-6",
+          "senseId": "and",
+          "start": 35,
+          "end": 38,
+          "term": "and",
+          "lemma": "and",
+          "translation": "e",
+          "meaning": "Une palavras ou ideias.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p040-7",
+          "senseId": "intertwined",
+          "start": 39,
+          "end": 50,
+          "term": "intertwined",
+          "lemma": "intertwine",
+          "translation": "entrelaçou-se",
+          "meaning": "Uniu-se à outra mão cruzando os dedos.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p040-8",
+          "senseId": "with",
+          "start": 51,
+          "end": 55,
+          "term": "with",
+          "lemma": "with",
+          "translation": "com",
+          "meaning": "Indica companhia ou modo.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p040-9",
+          "senseId": "his-p040",
+          "start": 56,
+          "end": 59,
+          "term": "his",
+          "lemma": "his",
+          "translation": "a dele",
+          "meaning": "Retoma a mão do protagonista.",
+          "kind": "possessivo"
+        }
+      ]
+    },
+    {
+      "id": "p041",
+      "en": "―Probably just a coincidence.",
+      "pt": "―Provavelmente só uma coincidência.",
+      "annotations": [
+        {
+          "id": "p041-1",
+          "senseId": "probably",
+          "start": 1,
+          "end": 9,
+          "term": "Probably",
+          "lemma": "probably",
+          "translation": "provavelmente",
+          "meaning": "Indica algo considerado provável.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p041-2",
+          "senseId": "just",
+          "start": 10,
+          "end": 14,
+          "term": "just",
+          "lemma": "just",
+          "translation": "apenas",
+          "meaning": "Limita ou aproxima uma afirmação.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p041-3",
+          "senseId": "a",
+          "start": 15,
+          "end": 16,
+          "term": "a",
+          "lemma": "a",
+          "translation": "um, uma",
+          "meaning": "Artigo indefinido antes de som consonantal.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p041-4",
+          "senseId": "coincidence",
+          "start": 17,
+          "end": 28,
+          "term": "coincidence",
+          "lemma": "coincidence",
+          "translation": "coincidência",
+          "meaning": "Acontecimento casual.",
+          "kind": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "p042",
+      "en": "He felt her fingers move slightly, as if squeezing his hand.",
+      "pt": "Ele sentiu os dedos dela se moverem de leve, como se apertassem sua mão.",
+      "annotations": [
+        {
+          "id": "p042-1",
+          "senseId": "he",
+          "start": 0,
+          "end": 2,
+          "term": "He",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p042-2",
+          "senseId": "felt",
+          "start": 3,
+          "end": 7,
+          "term": "felt",
+          "lemma": "feel",
+          "translation": "sentiu",
+          "meaning": "Passado de feel. Percebeu pelo tato ou teve uma sensação.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p042-3",
+          "senseId": "her",
+          "start": 8,
+          "end": 11,
+          "term": "her",
+          "lemma": "her",
+          "translation": "dela",
+          "meaning": "Possessivo feminino.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p042-4",
+          "senseId": "fingers",
+          "start": 12,
+          "end": 19,
+          "term": "fingers",
+          "lemma": "finger",
+          "translation": "dedos",
+          "meaning": "Dedos das mãos.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p042-5",
+          "senseId": "move",
+          "start": 20,
+          "end": 24,
+          "term": "move",
+          "lemma": "move",
+          "translation": "mover",
+          "meaning": "Mudar de posição.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p042-6",
+          "senseId": "slightly",
+          "start": 25,
+          "end": 33,
+          "term": "slightly",
+          "lemma": "slightly",
+          "translation": "de leve",
+          "meaning": "Em pequena intensidade.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p042-7",
+          "senseId": "as-p042",
+          "start": 35,
+          "end": 37,
+          "term": "as",
+          "lemma": "as",
+          "translation": "como",
+          "meaning": "Com if, introduz uma comparação hipotética.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p042-8",
+          "senseId": "if",
+          "start": 38,
+          "end": 40,
+          "term": "if",
+          "lemma": "if",
+          "translation": "se",
+          "meaning": "Com as, introduz uma comparação hipotética.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p042-9",
+          "senseId": "squeezing",
+          "start": 41,
+          "end": 50,
+          "term": "squeezing",
+          "lemma": "squeeze",
+          "translation": "apertando",
+          "meaning": "Aplicando uma leve pressão com os dedos.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p042-10",
+          "senseId": "his",
+          "start": 51,
+          "end": 54,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p042-11",
+          "senseId": "hand",
+          "start": 55,
+          "end": 59,
+          "term": "hand",
+          "lemma": "hand",
+          "translation": "mão",
+          "meaning": "Parte do corpo na extremidade do braço.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p042-12",
+          "senseId": "as-if",
+          "start": 35,
+          "end": 40,
+          "term": "as if",
+          "lemma": "as if",
+          "translation": "como se",
+          "meaning": "Compara com uma situação hipotética.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p043",
+      "en": "“…ait”",
+      "pt": "“…pere”",
+      "annotations": [
+        {
+          "id": "p043-1",
+          "senseId": "ait",
+          "start": 2,
+          "end": 5,
+          "term": "ait",
+          "lemma": "ait",
+          "translation": "…pere",
+          "meaning": "Provável fragmento de wait, “espere”.",
+          "kind": "fragmento"
+        }
+      ]
+    },
+    {
+      "id": "p044",
+      "en": "He forced his disappearing consciousness to return for a moment.",
+      "pt": "Por um instante, obrigou a consciência que se esvaía a voltar.",
+      "annotations": [
+        {
+          "id": "p044-1",
+          "senseId": "he",
+          "start": 0,
+          "end": 2,
+          "term": "He",
+          "lemma": "he",
+          "translation": "ele",
+          "meaning": "Pronome que se refere ao protagonista.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p044-2",
+          "senseId": "forced",
+          "start": 3,
+          "end": 9,
+          "term": "forced",
+          "lemma": "force",
+          "translation": "forçou",
+          "meaning": "Fez algo acontecer com esforço.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p044-3",
+          "senseId": "his",
+          "start": 10,
+          "end": 13,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p044-4",
+          "senseId": "disappearing",
+          "start": 14,
+          "end": 26,
+          "term": "disappearing",
+          "lemma": "disappear",
+          "translation": "que se esvaía",
+          "meaning": "Deixando de existir aos poucos.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p044-5",
+          "senseId": "consciousness",
+          "start": 27,
+          "end": 40,
+          "term": "consciousness",
+          "lemma": "consciousness",
+          "translation": "consciência",
+          "meaning": "Capacidade de perceber a si mesmo e o ambiente.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p044-6",
+          "senseId": "to",
+          "start": 41,
+          "end": 43,
+          "term": "to",
+          "lemma": "to",
+          "translation": "marca do infinitivo",
+          "meaning": "Introduz a ação expressa pelo verbo seguinte, mesmo quando há um advérbio entre os dois.",
+          "kind": "partícula"
+        },
+        {
+          "id": "p044-7",
+          "senseId": "return",
+          "start": 44,
+          "end": 50,
+          "term": "return",
+          "lemma": "return",
+          "translation": "voltar",
+          "meaning": "Retornar a um estado anterior.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p044-8",
+          "senseId": "for-duration",
+          "start": 51,
+          "end": 54,
+          "term": "for",
+          "lemma": "for",
+          "translation": "por",
+          "meaning": "Indica por quanto tempo a consciência voltou.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p044-9",
+          "senseId": "a",
+          "start": 55,
+          "end": 56,
+          "term": "a",
+          "lemma": "a",
+          "translation": "um, uma",
+          "meaning": "Artigo indefinido antes de som consonantal.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p044-10",
+          "senseId": "moment",
+          "start": 57,
+          "end": 63,
+          "term": "moment",
+          "lemma": "moment",
+          "translation": "instante",
+          "meaning": "Um intervalo muito breve de tempo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p044-11",
+          "term": "for a moment",
+          "start": 51,
+          "end": 63,
+          "senseId": "for-a-moment",
+          "lemma": "for a moment",
+          "translation": "por um instante",
+          "meaning": "Indica que a consciência voltou por pouco tempo.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p045",
+      "en": "The pain and the heat, everything had faded away.",
+      "pt": "A dor e o calor, tudo havia se dissipado.",
+      "annotations": [
+        {
+          "id": "p045-1",
+          "senseId": "the",
+          "start": 0,
+          "end": 3,
+          "term": "The",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p045-2",
+          "senseId": "pain",
+          "start": 4,
+          "end": 8,
+          "term": "pain",
+          "lemma": "pain",
+          "translation": "dor",
+          "meaning": "Sensação física de sofrimento.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p045-3",
+          "senseId": "and",
+          "start": 9,
+          "end": 12,
+          "term": "and",
+          "lemma": "and",
+          "translation": "e",
+          "meaning": "Une palavras ou ideias.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p045-4",
+          "senseId": "the",
+          "start": 13,
+          "end": 16,
+          "term": "the",
+          "lemma": "the",
+          "translation": "o, a, os, as",
+          "meaning": "Artigo definido. Identifica algo específico.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p045-5",
+          "senseId": "heat",
+          "start": 17,
+          "end": 21,
+          "term": "heat",
+          "lemma": "heat",
+          "translation": "calor",
+          "meaning": "Sensação de temperatura alta, associada à dor.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p045-6",
+          "senseId": "everything",
+          "start": 23,
+          "end": 33,
+          "term": "everything",
+          "lemma": "everything",
+          "translation": "tudo",
+          "meaning": "Todas as coisas mencionadas.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p045-7",
+          "senseId": "had",
+          "start": 34,
+          "end": 37,
+          "term": "had",
+          "lemma": "have",
+          "translation": "havia",
+          "meaning": "Com o particípio, indica uma ação anterior a outra no passado.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p045-8",
+          "senseId": "faded",
+          "start": 38,
+          "end": 43,
+          "term": "faded",
+          "lemma": "fade",
+          "translation": "se dissipado",
+          "meaning": "Particípio de fade. Com had e away, mostra que as sensações já haviam desaparecido.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p045-9",
+          "senseId": "away",
+          "start": 44,
+          "end": 48,
+          "term": "away",
+          "lemma": "away",
+          "translation": "partícula de fade away",
+          "meaning": "Com faded, indica o desaparecimento gradual da dor e do calor.",
+          "kind": "partícula"
+        },
+        {
+          "id": "p045-10",
+          "senseId": "faded-away",
+          "start": 38,
+          "end": 48,
+          "term": "faded away",
+          "lemma": "fade away",
+          "translation": "se dissipado",
+          "meaning": "Com had, indica que a dor e o calor já haviam sumido por completo.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p046",
+      "en": "It was a meaningless effort, nothing but a loser wasting time.",
+      "pt": "Era um esforço inútil, apenas um perdedor desperdiçando tempo.",
+      "annotations": [
+        {
+          "id": "p046-1",
+          "senseId": "it",
+          "start": 0,
+          "end": 2,
+          "term": "It",
+          "lemma": "it",
+          "translation": "isso",
+          "meaning": "Retoma o esforço para recuperar a consciência.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p046-2",
+          "senseId": "was",
+          "start": 3,
+          "end": 6,
+          "term": "was",
+          "lemma": "be",
+          "translation": "era, estava",
+          "meaning": "Passado de be, também usado como auxiliar.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p046-3",
+          "senseId": "a",
+          "start": 7,
+          "end": 8,
+          "term": "a",
+          "lemma": "a",
+          "translation": "um, uma",
+          "meaning": "Artigo indefinido antes de som consonantal.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p046-4",
+          "senseId": "meaningless",
+          "start": 9,
+          "end": 20,
+          "term": "meaningless",
+          "lemma": "meaningless",
+          "translation": "sem sentido",
+          "meaning": "Que não produz um resultado útil.",
+          "kind": "adjetivo"
+        },
+        {
+          "id": "p046-5",
+          "senseId": "effort",
+          "start": 21,
+          "end": 27,
+          "term": "effort",
+          "lemma": "effort",
+          "translation": "esforço",
+          "meaning": "Energia empregada para tentar algo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p046-6",
+          "senseId": "nothing",
+          "start": 29,
+          "end": 36,
+          "term": "nothing",
+          "lemma": "nothing",
+          "translation": "nada",
+          "meaning": "Ausência de algo.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p046-7",
+          "senseId": "but-p046",
+          "start": 37,
+          "end": 40,
+          "term": "but",
+          "lemma": "but",
+          "translation": "além de",
+          "meaning": "Em nothing but, limita a descrição a uma só coisa.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p046-8",
+          "senseId": "a",
+          "start": 41,
+          "end": 42,
+          "term": "a",
+          "lemma": "a",
+          "translation": "um, uma",
+          "meaning": "Artigo indefinido antes de som consonantal.",
+          "kind": "artigo"
+        },
+        {
+          "id": "p046-9",
+          "senseId": "loser",
+          "start": 43,
+          "end": 48,
+          "term": "loser",
+          "lemma": "loser",
+          "translation": "perdedor",
+          "meaning": "Quem se considera derrotado.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p046-10",
+          "senseId": "wasting",
+          "start": 49,
+          "end": 56,
+          "term": "wasting",
+          "lemma": "waste",
+          "translation": "desperdiçando",
+          "meaning": "Gastando algo em vão.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p046-11",
+          "senseId": "time",
+          "start": 57,
+          "end": 61,
+          "term": "time",
+          "lemma": "time",
+          "translation": "tempo",
+          "meaning": "Duração disponível.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p046-12",
+          "senseId": "nothing-but",
+          "start": 29,
+          "end": 40,
+          "term": "nothing but",
+          "lemma": "nothing but",
+          "translation": "nada além de",
+          "meaning": "Limita a descrição a uma única coisa.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p047",
+      "en": "But even so―",
+      "pt": "Mas, mesmo assim―",
+      "annotations": [
+        {
+          "id": "p047-1",
+          "senseId": "but",
+          "start": 0,
+          "end": 3,
+          "term": "But",
+          "lemma": "but",
+          "translation": "mas",
+          "meaning": "Introduz contraste.",
+          "kind": "conjunção"
+        },
+        {
+          "id": "p047-2",
+          "senseId": "even",
+          "start": 4,
+          "end": 8,
+          "term": "even",
+          "lemma": "even",
+          "translation": "até, mesmo",
+          "meaning": "Enfatiza algo inesperado.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p047-3",
+          "senseId": "so-despite",
+          "start": 9,
+          "end": 11,
+          "term": "so",
+          "lemma": "so",
+          "translation": "assim",
+          "meaning": "Em even so, retoma a situação anterior e introduz um contraste.",
+          "kind": "advérbio"
+        },
+        {
+          "id": "p047-4",
+          "senseId": "even-so",
+          "start": 4,
+          "end": 11,
+          "term": "even so",
+          "lemma": "even so",
+          "translation": "mesmo assim",
+          "meaning": "Indica persistência apesar das circunstâncias.",
+          "kind": "expressão"
+        }
+      ]
+    },
+    {
+      "id": "p048",
+      "en": "“I will, definitely―”",
+      "pt": "“Eu vou, com certeza―”",
+      "annotations": [
+        {
+          "id": "p048-1",
+          "senseId": "i",
+          "start": 1,
+          "end": 2,
+          "term": "I",
+          "lemma": "i",
+          "translation": "eu",
+          "meaning": "Pronome de quem está falando.",
+          "kind": "pronome"
+        },
+        {
+          "id": "p048-2",
+          "senseId": "will",
+          "start": 3,
+          "end": 7,
+          "term": "will",
+          "lemma": "will",
+          "translation": "vou",
+          "meaning": "Auxiliar de futuro, com sentido de promessa.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p048-3",
+          "senseId": "definitely",
+          "start": 9,
+          "end": 19,
+          "term": "definitely",
+          "lemma": "definitely",
+          "translation": "com certeza",
+          "meaning": "Expressa firmeza na decisão.",
+          "kind": "advérbio"
+        }
+      ]
+    },
+    {
+      "id": "p049",
+      "en": "―Save you.",
+      "pt": "―Salvar você.",
+      "annotations": [
+        {
+          "id": "p049-1",
+          "senseId": "save",
+          "start": 1,
+          "end": 5,
+          "term": "Save",
+          "lemma": "save",
+          "translation": "salvar",
+          "meaning": "Tirar alguém de perigo.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p049-2",
+          "senseId": "you",
+          "start": 6,
+          "end": 9,
+          "term": "you",
+          "lemma": "you",
+          "translation": "você",
+          "meaning": "Pessoa a quem a promessa é dirigida.",
+          "kind": "pronome"
+        }
+      ]
+    },
+    {
+      "id": "p050",
+      "en": "At that moment, Natsuki Subaru lost his life.",
+      "pt": "Naquele instante, Natsuki Subaru perdeu a vida.",
+      "annotations": [
+        {
+          "id": "p050-1",
+          "senseId": "at-time",
+          "start": 0,
+          "end": 2,
+          "term": "At",
+          "lemma": "at",
+          "translation": "em",
+          "meaning": "Com that moment, indica quando ocorreu a morte.",
+          "kind": "preposição"
+        },
+        {
+          "id": "p050-2",
+          "senseId": "that-p050",
+          "start": 3,
+          "end": 7,
+          "term": "that",
+          "lemma": "that",
+          "translation": "aquele",
+          "meaning": "Indica um instante específico.",
+          "kind": "determinante"
+        },
+        {
+          "id": "p050-3",
+          "senseId": "moment",
+          "start": 8,
+          "end": 14,
+          "term": "moment",
+          "lemma": "moment",
+          "translation": "instante",
+          "meaning": "Um intervalo muito breve de tempo.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p050-4",
+          "senseId": "natsuki",
+          "start": 16,
+          "end": 23,
+          "term": "Natsuki",
+          "lemma": "Natsuki",
+          "translation": "Natsuki",
+          "meaning": "Sobrenome do protagonista.",
+          "kind": "nome próprio"
+        },
+        {
+          "id": "p050-5",
+          "senseId": "subaru",
+          "start": 24,
+          "end": 30,
+          "term": "Subaru",
+          "lemma": "Subaru",
+          "translation": "Subaru",
+          "meaning": "Nome do protagonista.",
+          "kind": "nome próprio"
+        },
+        {
+          "id": "p050-6",
+          "senseId": "lost",
+          "start": 31,
+          "end": 35,
+          "term": "lost",
+          "lemma": "lose",
+          "translation": "perdeu",
+          "meaning": "Passado de lose. Lost his life significa que ele morreu.",
+          "kind": "verbo"
+        },
+        {
+          "id": "p050-7",
+          "senseId": "his",
+          "start": 36,
+          "end": 39,
+          "term": "his",
+          "lemma": "his",
+          "translation": "dele",
+          "meaning": "Indica algo que pertence a ele.",
+          "kind": "possessivo"
+        },
+        {
+          "id": "p050-8",
+          "senseId": "life",
+          "start": 40,
+          "end": 44,
+          "term": "life",
+          "lemma": "life",
+          "translation": "vida",
+          "meaning": "Existência de alguém.",
+          "kind": "substantivo"
+        },
+        {
+          "id": "p050-9",
+          "term": "lost his life",
+          "start": 31,
+          "end": 44,
+          "senseId": "lose-life",
+          "lemma": "lose one’s life",
+          "translation": "perdeu a vida",
+          "meaning": "Maneira indireta de dizer que alguém morreu.",
+          "kind": "expressão"
+        }
+      ]
+    }
+  ]
+}
