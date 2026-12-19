@@ -3,7 +3,7 @@ const synth = window.speechSynthesis
 let playing
 export function sound(term, en) {
   if (!term) return ''
-  return `<div class="sounds" data-term="${esc(term)}" data-sentence="${esc(en)}"><button type="button" class="active" data-speech="word">${icon('sound')}Ouvir</button><button type="button" class="outline" data-speech="slow" aria-label="Ouvir devagar">0,75×</button><button type="button" class="outline" data-speech="sentence" aria-label="Ouvir frase em inglês">Frase</button><small role="status"></small></div>`
+  return `<div class="sounds" data-term="${esc(term)}" data-sentence="${esc(en ?? '')}"><button type="button" class="active" data-speech="word">${icon('sound')}Ouvir</button><button type="button" class="outline" data-speech="slow" aria-label="Ouvir devagar">0,75×</button>${en ? '<button type="button" class="outline" data-speech="sentence" aria-label="Ouvir frase em inglês">Frase</button>' : ''}<small role="status"></small></div>`
 }
 export function stopAudio() {
   if (!playing) return

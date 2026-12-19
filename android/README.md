@@ -4,6 +4,8 @@
 
 [Baixar Lume-1.0.1.apk](https://github.com/lfquerobin/lume/releases/download/v1.0.1/Lume-1.0.1.apk). O APK inclui *A Paper Boat*, *Navigating* e o prólogo de *Re:Zero*. Com internet, abra **Biblioteca → Verificar agora** para receber também o capítulo 1 do arco 1 de *Re:Zero* e as revisões dos três textos. Depois da sincronização, os quatro ficam disponíveis offline.
 
+Para treinar com a legenda de *Mickey 17* no Android, use a [versão web do Lume](https://lfquerobin.github.io/lume/) no navegador. O APK 1.0.1 sincroniza a lista de textos compatível com essa versão.
+
 1. Se já usa o Lume, exporte uma cópia em **Configurações → Backup e restauração**.
 2. Baixe o APK no celular e abra-o pelo gerenciador de arquivos. Use Android 8 ou mais recente com o Android System WebView atualizado.
 3. Se a versão 1.0.0 estiver instalada, escolha **Atualizar** e mantenha o aplicativo instalado. Os dois APKs têm o mesmo identificador e certificado de assinatura. Se o Android recusar a atualização, preserve a instalação e o backup.

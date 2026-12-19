@@ -29,12 +29,13 @@ function checkText(text, where) {
   }
 }
 
-function auditSentence(sentence, where) {
+function auditSentence(sentence, where, subtitles) {
   const { en, pt, annotations } = sentence
   checkText(en, where + '/en')
   checkText(pt, where + '/pt')
   if (/\p{L}[‘ʼ‐‑]\p{L}/u.test(en))
     warn(where, 'Conferir separação de palavras com apóstrofo ou hífen tipográfico')
+  if (subtitles) return
   const phrases = []
   for (const a of annotations) {
     const ref = where + '/' + a.id
@@ -87,7 +88,8 @@ for (const path of (await readdir('content', { recursive: true })).sort()) {
     ids.add(book.id)
     for (const [field, value] of Object.entries(book))
       if (typeof value === 'string') checkText(value, path + '/' + field)
-    for (const sentence of book.sentences) auditSentence(sentence, path + '/' + sentence.id)
+    for (const sentence of book.sentences)
+      auditSentence(sentence, path + '/' + sentence.id, book.format === 'subtitles')
   } catch (error) {
     console.error(path + ' · ' + error.message)
     process.exitCode = 1

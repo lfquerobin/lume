@@ -19,6 +19,41 @@ const book = JSON.parse(
   await readFile(new URL('../content/Contos/paper-boat.json', import.meta.url), 'utf8'),
 )
 const encode = (input) => new TextEncoder().encode(JSON.stringify(input))
+const en = "It's ready!"
+const pt = 'Está pronto!'
+const subtitles = {
+  ...book,
+  id: 'legendas-de-teste',
+  format: 'subtitles',
+  sentences: [
+    {
+      id: 'fala',
+      startMs: 1200,
+      en,
+      pt,
+      annotations: [
+        {
+          id: 'cartao',
+          senseId: 'fala-de-teste',
+          term: en,
+          start: 0,
+          end: en.length,
+          lemma: en,
+          kind: 'fala',
+          translation: pt,
+          meaning: 'A legenda indica que algo está pronto.',
+        },
+      ],
+    },
+    {
+      id: 'sem-traducao',
+      startMs: 3500,
+      en: 'Thanks!',
+      pt: '',
+      annotations: [],
+    },
+  ],
+}
 
 test('o catálogo reúne todas as coleções e remove arquivos de edições antigas', async (t) => {
   const cwd = await mkdtemp(join(tmpdir(), 'lume-catalog-'))
@@ -54,6 +89,12 @@ test('o catálogo reúne todas as coleções e remove arquivos de edições anti
   await writeFile(path, encode({ ...chapter, permission: 'local' }))
   assert.throws(run, /permission/)
   assert.deepEqual(await manifest(), second)
+  await writeFile(path, encode(subtitles))
+  run()
+  const extended = await manifest()
+  assert.deepEqual(extended.files, first.files.filter((entry) => entry.id === book.id))
+  assert.equal(extended.version, (await makeManifest(extended.files)).version)
+  assert.deepEqual(extended.subtitles.files.map((entry) => entry.id), [subtitles.id])
 })
 
 test('valida palavras, expressões, IDs e permissões de distribuição', () => {
@@ -92,6 +133,15 @@ test('valida palavras, expressões, IDs e permissões de distribuição', () => 
     mutate(changed)
     assert.throws(() => validateBook(changed))
   }
+})
+
+test('aceita legendas com cartões de fala e preserva a validação de palavras nos textos', () => {
+  assert.doesNotThrow(() => validateBook(subtitles))
+  assert.doesNotThrow(() => validateBook({ ...subtitles, permission: 'local' }))
+  assert.throws(() => validateBook({ ...subtitles, format: undefined }), /trecho inválido/)
+  const invalid = structuredClone(subtitles)
+  invalid.sentences[0].annotations[0].end--
+  assert.throws(() => validateBook(invalid), /fala e à tradução completas/)
 })
 
 async function prepare(...books) {
@@ -166,4 +216,19 @@ test('sincronização incremental preserva a versão local e reaproveita arquivo
   release = await prepare(second)
   assert.deepEqual(await syncCatalog(), [second])
   assert.deepEqual(await loadCatalog(), [second])
+
+  const extension = await prepare(subtitles)
+  release.data.set(extension.files[0].path, extension.data.get(extension.files[0].path))
+  release.data.set(
+    'manifest.json',
+    encode({ ...release.manifest, subtitles: { ...extension.manifest, version: 'invalido' } }),
+  )
+  await assert.rejects(syncCatalog(), /índice de legendas/)
+  assert.deepEqual(await loadCatalog(), [second])
+  release.data.set(
+    'manifest.json',
+    encode({ ...release.manifest, subtitles: extension.manifest }),
+  )
+  assert.deepEqual(await syncCatalog(), [second, subtitles])
+  assert.deepEqual(await loadCatalog(), [second, subtitles])
 })

@@ -147,7 +147,7 @@ export function preferences({
           validateBook(book)
         } catch {
           throw Error(
-            'Escolha um texto anotado do Lume em JSON. O arquivo selecionado não é compatível.',
+            'Escolha um texto ou uma legenda no formato JSON do Lume. O arquivo selecionado não é compatível.',
           )
         }
         show(
@@ -236,7 +236,7 @@ export function preferences({
           local = await personalBooks()
           show(
             'Textos pessoais',
-            '<p>Use um texto anotado do Lume em JSON. Ele fica apenas neste aparelho e deve ser guardado separadamente do backup do progresso.</p>' +
+            '<p>Escolha um texto anotado ou uma legenda bilíngue em JSON do Lume. Guarde o arquivo separadamente do backup do progresso.</p>' +
               action('importBook', 'Escolher arquivo JSON', true) +
               local
                 .map((b, i) => btn('forget:' + i, 'Remover ' + esc(b.title), 'outline full tall'))

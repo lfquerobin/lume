@@ -45,6 +45,8 @@ das obras existentes. Site e APK leem todos os textos com [readBooks](scripts/bo
 Uma permissão diferente interrompe a compilação. Mantenha rascunhos, backups e
 originais de trabalho fora de `content/` e do Git.
 
+O pedido de publicação já define o destino público.
+
 Ao publicar textos na `main`, confira a execução do GitHub Pages, o manifesto
 e os arquivos publicados. O APK 1.0.1 já recebe atualizações pela biblioteca.
 Uma nova edição do catálogo dispensa uma nova release do aplicativo.
@@ -87,6 +89,15 @@ automaticamente.
 3. Releia o português em sequência para conferir fluidez e referências entre
    frases. Depois compare cada par com o original para detectar omissões,
    acréscimos ou mudanças de sentido.
+
+### Legendas de vídeo
+
+Use `format: "subtitles"` e registre o início de cada trecho em `startMs`.
+Alinhe as faixas pela edição e pelo tempo. Se um trecho em inglês não tiver
+correspondência segura, deixe `pt` vazio e `annotations` como lista vazia.
+Para cada trecho traduzido, registre uma anotação de tipo `fala` que abranja
+todo o texto em inglês e use `pt` como tradução. O leitor treina a fala
+completa nesse formato. Registre os créditos e o alcance da revisão.
 
 ## 4. Anote cada ocorrência
 
@@ -163,7 +174,7 @@ dos cartões salvos.
 ## 6. Checklist antes de entregar
 
 - [ ] Comparei a fonte inteira com os trechos, conferi a ordem dos capítulos,
-      os créditos, o destino e a permissão de distribuição.
+      os créditos e o destino.
 - [ ] Revisei cada tradução, as palavras funcionais, as expressões e os
       sentidos compartilhados. Conferi se a explicação ajuda mesmo quando a
       palavra aparece isolada no treino.
@@ -180,7 +191,7 @@ dos cartões salvos.
       no leitor, também testei a consulta e o treino na interface conforme o
       [README](README.md#adicionar-textos-e-testar).
 - [ ] Atualizei a documentação e o histórico de mudanças conforme a regra
-      geral deste guia. Conferi os créditos e o escopo da distribuição.
+      geral deste guia. Conferi os créditos e os arquivos da entrega.
 - [ ] Conferi `git status --short` e os arquivos alterados. Não editei
       `public/catalog/` nem `dist/` manualmente. Publique pelo fluxo do GitHub Pages.
 

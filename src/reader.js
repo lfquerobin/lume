@@ -149,7 +149,7 @@ function hero(book, { icon, esc }) {
   return `<section class="hero">${art}<div>
     <div class="eyebrow">${esc(label)}</div>
     <h1 lang="en">${title}</h1>
-    <div class="row">${icon('clock')} ${Math.max(1, Math.ceil(total / 150))} min de leitura &nbsp; · &nbsp; ${total} palavras</div>
+    <div class="row">${icon('clock')} ${book.format === 'subtitles' ? `${book.sentences.length} trechos de legenda` : `${Math.max(1, Math.ceil(total / 150))} min de leitura &nbsp; · &nbsp; ${total} palavras`}</div>
   </div></section>`
 }
 
@@ -255,6 +255,7 @@ function renderReader(ctx) {
   const { root, books, state, params = {}, icon, esc, has, sound, go, save } = ctx
   if (!books.length) return emptyCatalog(ctx)
   const b = books.find((v) => v.id === (params.bookId || state.current)) || books[0]
+  const subtitles = b.format === 'subtitles'
   const rows = b.sentences
   const last = state.reading[b.id] || {}
   const target = rows.findIndex((s) => s.id === (params.sentenceId || last.sentenceId))
@@ -298,7 +299,7 @@ function renderReader(ctx) {
       pos = 0
     for (const annotation of [...row.annotations].sort((a, b) => a.start - b.start)) {
       const w = toExample(annotation, row)
-      if (/\s/.test(w.term)) {
+      if (!subtitles && /\s/.test(w.term)) {
         phrases.push(w)
         continue
       }
@@ -308,9 +309,14 @@ function renderReader(ctx) {
       pos = w.end
       words.push(w)
     }
-    return `<p><span lang="en">${text + esc(row.en.slice(pos))}</span>
-      <button class="translate" aria-label="Tradução do trecho ${i + 1}" aria-controls="tr-${i}" data-tr="${i}">${icon('lang')}</button>
-      <span class="translation" id="tr-${i}">${esc(row.pt)}</span></p>`
+    const time = subtitles
+      ? `<small class="quiet">${new Date(row.startMs).toISOString().slice(11, 19)}</small> `
+      : ''
+    const translation = row.pt.trim()
+      ? `<button class="translate" aria-label="Tradução do trecho ${i + 1}" aria-controls="tr-${i}" data-tr="${i}">${icon('lang')}</button>
+      <span class="translation" id="tr-${i}">${esc(row.pt)}</span>`
+      : ''
+    return `<p>${time}<span lang="en">${text + esc(row.en.slice(pos))}</span> ${translation}</p>`
   }
   root.innerHTML = `<div class="row crumb">
     <button data-read="lib">Biblioteca</button>${icon('next')}
@@ -333,7 +339,7 @@ function renderReader(ctx) {
       <button data-read="done" class="primary full">${icon('ok')} ${done ? 'Reabrir leitura' : 'Concluir leitura'}</button>
       ${credits(b, esc)}
     </div>
-    <aside aria-label="Dicionário" tabindex="-1"></aside>
+    <aside aria-label="${subtitles ? 'Fala' : 'Dicionário'}" tabindex="-1"></aside>
     <div class="shade" data-read="close"></div>
   </div>`
   const el = (q) => root.querySelector(q)
@@ -344,8 +350,9 @@ function renderReader(ctx) {
     both = el('[data-read="both"]')
   const groups = words.map((w) => phrases.find((p) => contains(p, w)))
   function toggleTranslation(p, visible) {
-    p.querySelector('.translation').classList.toggle('hide', !visible)
     const btn = p.querySelector('.translate')
+    if (!btn) return
+    p.querySelector('.translation').classList.toggle('hide', !visible)
     btn.classList.toggle('purple', visible)
     btn.setAttribute('aria-expanded', visible)
   }
@@ -377,10 +384,10 @@ function renderReader(ctx) {
     variants = phrase ? [phrase, ...words.filter((u) => contains(phrase, u))] : []
     buttons.forEach((btn, i) => btn.classList.toggle('selected', !!w && contains(w, words[i])))
     side.classList.toggle('open', !!w)
-    const head = `<div class="spread"><div class="row sidehead">${icon('dictionary')} Dicionário</div>
+    const head = `<div class="spread"><div class="row sidehead">${icon('dictionary')} ${subtitles ? 'Fala' : 'Dicionário'}</div>
       ${w ? `<button class="close quiet" data-read="close" aria-label="Fechar consulta">${icon('x')}</button>` : ''}</div><hr>`
     if (!w) {
-      side.innerHTML = `<div class="panel">${head}<p class="muted">Toque em uma palavra para consultar seu significado, ouvir a pronúncia e adicionar ao treino.</p></div>`
+      side.innerHTML = `<div class="panel">${head}<p class="muted">${subtitles ? 'Toque em uma fala com tradução para ouvir a pronúncia e adicionar ao treino.' : 'Toque em uma palavra para consultar seu significado, ouvir a pronúncia e adicionar ao treino.'}</p></div>`
       return
     }
     const card = cardForExample(state.cards, w)
@@ -394,16 +401,19 @@ function renderReader(ctx) {
     side.innerHTML = `<div class="panel sheet">${head}
       <div class="row wrap">${choices}</div>
       <h2 class="meaning" lang="en">${esc(w.term)}</h2>
-      <div class="phon">${esc(w.lemma)} · ${esc(w.kind)}</div>
-      ${sound(w.term, w.en)}
+      ${subtitles ? sound(w.term) : `<div class="phon">${esc(w.lemma)} · ${esc(w.kind)}</div>${sound(w.term, w.en)}`}
       <h3 class="purple tall">${esc(w.translation)}</h3>
-      <p class="muted">${esc(w.meaning)}</p>
+      ${subtitles ? '' : `<p class="muted">${esc(w.meaning)}</p>`}
       <button class="primary full" data-read="${saved ? 'vocab' : 'add'}">${saved ? icon('ok') + ' Em treino · Ver palavras' : icon('plus') + (card ? ' Adicionar exemplo' : ' Adicionar ao treino')}</button>
       ${undoable === w && saved ? '<button class="full quiet" data-read="undo">Desfazer inclusão</button>' : ''}
-      <div class="context"><div class="eyebrow">No texto</div>
+      ${
+        subtitles
+          ? ''
+          : `<div class="context"><div class="eyebrow">No texto</div>
         <span lang="en">${esc(w.en.slice(0, w.start))}<mark>${esc(w.term)}</mark>${esc(w.en.slice(w.end))}</span>
         <div class="muted tall">${esc(w.pt)}</div>
-      </div>
+      </div>`
+      }
     </div>`
     side.scrollTop = 0
     if (focus) side.focus({ preventScroll: true })

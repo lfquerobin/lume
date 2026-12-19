@@ -31,16 +31,28 @@ export function validateBook(book) {
   }
   ensure(Number.isSafeInteger(revision) && revision > 0, id + ' · revisão inválida')
   ensure(['local', 'public'].includes(permission), id + ' · permissão de publicação inválida')
+  const subtitles = book.format === 'subtitles'
   ensure(Array.isArray(sentences) && sentences.length, id + ' · texto sem frases')
   const sentenceIds = new Set(),
     annotationIds = new Set()
   for (const sentence of sentences) {
-    fields(sentence, ['id', 'en', 'pt'], id + ' · frase ' + sentence?.id)
+    fields(sentence, subtitles ? ['id', 'en'] : ['id', 'en', 'pt'], id + ' · frase ' + sentence?.id)
     const { en, annotations } = sentence
     unique(sentenceIds, sentence.id, id)
     const where = id + '/' + sentence.id
     ensure(Array.isArray(annotations), where + ' · anotações ausentes')
-    const words = tokens(en)
+    if (subtitles) {
+      ensure(
+        Number.isInteger(sentence.startMs) && sentence.startMs >= 0 && sentence.startMs < 86400000,
+        where + ' · tempo da legenda inválido',
+      )
+      ensure(typeof sentence.pt === 'string', where + ' · tradução inválida')
+      ensure(
+        annotations.length === Number(!!sentence.pt.trim()),
+        where + ' · cartão de fala inválido',
+      )
+    }
+    const words = subtitles ? [] : tokens(en)
     const starts = new Set(words.map((t) => t.index)),
       ends = new Set(words.map((t) => t.index + t[0].length))
     const spans = new Set()
@@ -51,6 +63,17 @@ export function validateBook(book) {
         where + ' · anotação ' + a?.id,
       )
       unique(annotationIds, a.id, where)
+      if (subtitles) {
+        ensure(
+          a.kind === 'fala' &&
+            a.start === 0 &&
+            a.end === en.length &&
+            a.term === en &&
+            a.translation === sentence.pt,
+          where + ' · o cartão deve corresponder à fala e à tradução completas',
+        )
+        continue
+      }
       ensure(
         Number.isInteger(a.start) &&
           Number.isInteger(a.end) &&
@@ -177,8 +200,15 @@ async function update() {
   const db = await database()
   const manifest = decode(await fetchFile('manifest.json'))
   ensure(manifest.schema === schema, 'A biblioteca exige uma versão mais recente do Lume.')
-  const { files, version } = await makeManifest(manifest.files)
-  ensure(manifest.version === version, 'O índice da biblioteca está incompleto.')
+  const base = await makeManifest(manifest.files)
+  ensure(manifest.version === base.version, 'O índice da biblioteca está incompleto.')
+  let catalog = base
+  if (manifest.subtitles !== undefined) {
+    const subtitles = await makeManifest(manifest.subtitles.files)
+    ensure(manifest.subtitles.version === subtitles.version, 'O índice de legendas está incompleto.')
+    catalog = await makeManifest([...base.files, ...subtitles.files])
+  }
+  const { files, version } = catalog
   const needed = new Set(files.map((file) => file.sha256))
   for (const file of files) {
     if (await db.getKey('files', file.sha256)) continue

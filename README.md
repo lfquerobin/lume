@@ -21,6 +21,7 @@ A página HTML da pasta dist precisa ser servida por HTTP local ou HTTPS. Abrir 
 - Em **Configurações → Backup e restauração**, exporte um JSON ou use o compartilhamento do celular para enviá-lo ao Drive quando disponível. Para restaurar, abra o app no dispositivo de destino e escolha **Importar JSON**. A substituição exige confirmação e guarda o estado anterior. O arquivo é legível, mantenha-o privado. O checksum verifica a integridade, sem atestar a origem. Importe apenas cópias confiáveis.
 - O backup inclui o progresso e os exemplos estudados. Guarde os textos pessoais originais separadamente. A exclusão de dados do navegador pode apagar o banco local. Evite estudar em duas janelas simultâneas.
 - Para levar um texto anotado a outro aparelho sem distribuí-lo publicamente, transfira de forma privada seu arquivo JSON e escolha **Configurações → Textos pessoais → Escolher arquivo JSON** na instalação de destino. Os materiais pessoais não são enviados ao GitHub.
+- Na versão web, abra **Biblioteca → Filmes → Mickey 17**. Use **Bilíngue** para mostrar as traduções disponíveis e toque numa fala traduzida para ouvir a pronúncia e criar um cartão. O horário de cada trecho indica a posição no vídeo. Legendas pessoais no formato JSON do Lume também podem ser importadas pelo menu **Textos pessoais**.
 
 ## Instalação no celular e GitHub Pages
 
