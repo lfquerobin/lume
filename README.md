@@ -1,6 +1,6 @@
 # Lume
 
-[Baixar APK 1.0.1 para Android](https://github.com/lfquerobin/lume/releases/download/v1.0.1/Lume-1.0.1.apk) · [Instalação e créditos](android/README.md) · [Histórico de mudanças](CHANGELOG.md) · [Todas as versões](https://github.com/lfquerobin/lume/releases)
+[Baixar APK 1.0.2 para Android](https://github.com/lfquerobin/lume/releases/download/v1.0.2/Lume-1.0.2.apk) · [Instalação e créditos](android/README.md) · [Histórico de mudanças](CHANGELOG.md) · [Todas as versões](https://github.com/lfquerobin/lume/releases)
 
 Leitor bilíngue com biblioteca offline, dicionário contextual, pronúncia local e revisão por repetição espaçada. [Abrir o Lume](https://lfquerobin.github.io/lume/).
 
@@ -28,7 +28,7 @@ A página HTML da pasta dist precisa ser servida por HTTP local ou HTTPS. Abrir 
 O endereço 127.0.0.1 só vale no computador que está rodando o servidor. Para instalar no telefone, sirva a versão publicada por HTTPS. O fluxo está em `.github/workflows/pages.yml`.
 
 1. Use um repositório com os arquivos do projeto e a branch principal `main`. Confira os arquivos antes do envio. Mantenha materiais pessoais fora do repositório. Não envie arquivos privados ao repositório.
-2. Em Settings → Pages → Build and deployment, selecione **GitHub Actions**. O fluxo publica o site e o [catálogo único](https://lfquerobin.github.io/lume/catalog/manifest.json) a cada envio à `main` ou execução manual. Após a publicação, use **Biblioteca → Verificar agora** no site ou no APK 1.0.1. Saia do texto aberto e volte à biblioteca para ver a atualização. O conteúdo baixado fica disponível offline.
+2. Em Settings → Pages → Build and deployment, selecione **GitHub Actions**. O fluxo publica o site e o [catálogo único](https://lfquerobin.github.io/lume/catalog/manifest.json) a cada envio à `main` ou execução manual. Após a publicação, use **Biblioteca → Verificar agora** no site ou no APK 1.0.2. Saia do texto aberto e volte à biblioteca para ver a atualização. O conteúdo baixado fica disponível offline.
 3. No Android, abra o site e escolha instalar pelo menu do navegador. No iPhone, use Safari → Compartilhar → Adicionar à Tela de Início. Abra o ícone e aguarde a indicação de disponibilidade offline. O app consulta o catálogo ao abrir, ao voltar ao primeiro plano e quando a rede retorna. O conteúdo em leitura é preservado até sair do leitor. A nova interface é ativada ao fechar todas as abas da versão anterior e voltar a abrir.
 4. A instalação pública tem armazenamento próprio. Use o backup para transferir o progresso. Não há sincronização automática de dados pessoais entre aparelhos.
 

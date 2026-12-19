@@ -1,17 +1,15 @@
 # Lume para Android
 
-## Instalar ou atualizar para a versão 1.0.1
+## Instalar ou atualizar para a versão 1.0.2
 
-[Baixar Lume-1.0.1.apk](https://github.com/lfquerobin/lume/releases/download/v1.0.1/Lume-1.0.1.apk). O APK inclui *A Paper Boat*, *Navigating* e o prólogo de *Re:Zero*. Com internet, abra **Biblioteca → Verificar agora** para receber também o capítulo 1 do arco 1 de *Re:Zero* e as revisões dos três textos. Depois da sincronização, os quatro ficam disponíveis offline.
-
-Para treinar com a legenda de *Mickey 17* no Android, use a [versão web do Lume](https://lfquerobin.github.io/lume/) no navegador. O APK 1.0.1 sincroniza a lista de textos compatível com essa versão.
+[Baixar Lume-1.0.2.apk](https://github.com/lfquerobin/lume/releases/download/v1.0.2/Lume-1.0.2.apk). O pacote inclui *A Paper Boat*, *Navigating*, o prólogo e o capítulo 1 do arco 1 de *Re:Zero* e a legenda de *Mickey 17*.
 
 1. Se já usa o Lume, exporte uma cópia em **Configurações → Backup e restauração**.
 2. Baixe o APK no celular e abra-o pelo gerenciador de arquivos. Use Android 8 ou mais recente com o Android System WebView atualizado.
-3. Se a versão 1.0.0 estiver instalada, escolha **Atualizar** e mantenha o aplicativo instalado. Os dois APKs têm o mesmo identificador e certificado de assinatura. Se o Android recusar a atualização, preserve a instalação e o backup.
-4. Abra a biblioteca e confira o vocabulário e as revisões. Os três textos do pacote funcionam offline desde a primeira abertura. Quando há rede, o aplicativo consulta o mesmo [catálogo do GitHub Pages](https://lfquerobin.github.io/lume/catalog/manifest.json) usado pelo site. Se estiver lendo, volte à biblioteca para ver os novos textos.
+3. Se a versão 1.0.1 estiver instalada, escolha **Atualizar**. Os APKs têm o mesmo identificador e certificado de assinatura. Preserve a instalação atual. Se o Android recusar a atualização, preserve a instalação e o backup.
+4. Abra **Biblioteca → Filmes → Mickey 17** e toque em **Bilíngue**. Os cinco materiais do pacote funcionam offline desde a primeira abertura. Com internet, use **Biblioteca → Verificar agora** para receber revisões pelo [catálogo do GitHub Pages](https://lfquerobin.github.io/lume/catalog/manifest.json).
 
-Veja as [mudanças da versão](../CHANGELOG.md). A atualização foi simulada no Edge com os arquivos dos dois APKs. A instalação em aparelho físico ainda não foi verificada.
+Veja as [mudanças da versão](../CHANGELOG.md). A atualização do 1.0.1 para o 1.0.2 foi simulada no Edge com os arquivos dos dois APKs. A instalação em aparelho físico ainda não foi verificada.
 
 ## Créditos de Navigating
 
@@ -27,6 +25,10 @@ O APK 1.0.1 mantém o prólogo *Waste Heat Of The Beginning*, do primeiro arco d
 O catálogo inclui também o [capítulo 1, *Unusable Ridged 10*](https://witchculttranslation.com/2021/05/19/arc-1-chapter-1-ususable-ridged-10/), traduzido para o inglês por SNUserTL a partir do [original de Tappei Nagatsuki](https://ncode.syosetu.com/n2267be/2/).
 
 O material em português foi preparado para estudo. Os direitos da obra e da tradução pertencem aos respectivos titulares. Os créditos também aparecem em **Créditos e fontes** no final do texto.
+
+## Créditos de Mickey 17
+
+O APK inclui a faixa de legenda em inglês de *Mickey 17* (2025), dirigido por Bong Joon Ho, e a legenda em português creditada a **Tecsamp**. A revisão 1 apresenta 1.838 trechos, dos quais 1.647 têm tradução alinhada pelo tempo.
 
 ## Progresso e pronúncia
 

@@ -2,11 +2,16 @@
 
 ## Ainda sem versão
 
-- A versão web inclui a legenda de *Mickey 17* na pasta Filmes, com 1.838 trechos em inglês e 1.647 trechos com tradução. Toque numa fala traduzida para criar um cartão. O leitor mostra o horário dos trechos e também aceita legendas pessoais em JSON do Lume.
-- O guia de contribuição usa o pedido de publicação para definir o destino público do conteúdo.
 - O site e o Android usam o mesmo catálogo do GitHub Pages. A biblioteca reúne *A Paper Boat*, *Navigating*, o prólogo e o capítulo 1 do arco 1 de *Re:Zero*. Em **Biblioteca → Verificar agora**, o APK 1.0.1 recebe os textos sem reinstalação.
 - O novo capítulo inclui 117 trechos traduzidos, 1.590 ocorrências de palavras e números e 132 expressões na revisão 1. Os três textos anteriores estão na revisão 2 e mantêm seus IDs.
 - A compilação do site e a do Android validam a mesma lista de arquivos. O teste do catálogo confere a inclusão de subpastas, a remoção das edições antigas e a rejeição de arquivos sem marcação pública.
+
+## 1.0.2 · 19 de dezembro de 2026
+
+- O APK inclui *Mickey 17* na pasta Filmes, com 1.838 trechos em inglês e 1.647 com tradução. A legenda funciona offline desde a primeira abertura.
+- O Android aceita o formato de legendas do catálogo e pode receber revisões em **Biblioteca → Verificar agora**. Toque numa fala traduzida para criar um cartão com o trecho inteiro.
+- A atualização mantém o identificador e o certificado do APK 1.0.1. O teste simulado confirmou a preservação dos cartões e do histórico e a sincronização de uma revisão de legenda.
+- O guia de contribuição usa o pedido de publicação para definir o destino público do conteúdo.
 
 ## 1.0.1 · 14 de dezembro de 2026
 
