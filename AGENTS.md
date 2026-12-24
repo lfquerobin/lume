@@ -20,6 +20,20 @@ conteúdo, ferramentas, testes e versões para Android.
    realizadas e as pendências. Não declare concluída uma implementação com
    documentação desatualizada.
 
+## Publicação do APK
+
+Siga o [roteiro de publicação](android/README.md#publicar-e-verificar-o-apk).
+Gerar o APK, enviar o código e publicar a release são etapas distintas.
+O GitHub Pages publica o site e o catálogo. Enquanto o APK novo for local, mantenha
+os dois links de download na versão pública e registre o trabalho em
+“Ainda sem versão”. Prepare a mudança dos links junto com a seção numerada
+do histórico e publique esses documentos na `main` depois de validar o anexo.
+
+Antes de distribuir, confira os textos incluídos no APK. Site e APK usam o
+mesmo catálogo. Preserve os backups e originais de trabalho fora do Git. Na entrega, informe a tag, o link direto verificado sem
+login e o resultado da comparação SHA-256. Se algo falhar, identifique a
+última etapa confirmada e a versão que o botão ainda entrega.
+
 ## Preparação de textos para leitura e treino
 
 Siga este guia ao adicionar, importar ou corrigir textos em `content/`. O aluno
@@ -47,9 +61,19 @@ originais de trabalho fora de `content/` e do Git.
 
 O pedido de publicação já define o destino público.
 
-Ao publicar textos na `main`, confira a execução do GitHub Pages, o manifesto
-e os arquivos publicados. O APK 1.0.1 já recebe atualizações pela biblioteca.
-Uma nova edição do catálogo dispensa uma nova release do aplicativo.
+Ao adicionar ou corrigir textos do Lume, inclusive capítulos de séries, siga
+por padrão o fluxo completo de publicação. Só mantenha a entrega local se o
+usuário pedir. Não crie um catálogo privado nem ignore a pasta da obra no Git.
+
+1. Após os testes, confira com `git ls-files -- <caminho>` se o JSON entrou
+   no Git e envie a alteração à `main`.
+2. Acompanhe o fluxo do GitHub Pages até a conclusão. Consulte o
+   [manifesto publicado](https://lfquerobin.github.io/lume/catalog/manifest.json)
+   sem login e confira o ID, a revisão e o SHA-256 do texto baixado com a
+   compilação testada.
+3. Informe ao usuário que pode sincronizar em **Biblioteca → Verificar agora**.
+   Atualizações de conteúdo dispensam novo APK e importação manual. Se a
+   publicação falhar, indique a última etapa confirmada e o que falta.
 
 ## 2. Organize a obra e preserve o progresso
 
@@ -89,6 +113,24 @@ automaticamente.
 3. Releia o português em sequência para conferir fluidez e referências entre
    frases. Depois compare cada par com o original para detectar omissões,
    acréscimos ou mudanças de sentido.
+
+### Continuidade e revisão de séries
+
+Quando houver um projeto de tradução da obra, confira se o capítulo, a edição
+e a fonte inglesa coincidem. Consulte o glossário, as vozes, as pendências
+e a cena anterior para conferir nomes, tratamentos, falantes e tom. Use só
+o contexto disponível ao leitor naquele ponto da história.
+
+O aluno estuda a ocorrência em inglês. Se uma tradução literária adaptou
+uma fala ou corrigiu a fonte inglesa com base em outro idioma, preserve
+`en` e explique o inglês efetivamente presente. Registre a divergência para
+revisão sem reproduzir material privado na documentação pública.
+
+Ao corrigir um trecho, confira a transição com os vizinhos e procure outras
+ocorrências do termo e do `senseId`. Se a edição mudou, compare novamente a
+fonte inteira com o capítulo. Informe na entrega a revisão do JSON, a fonte
+consultada, o alcance da releitura e as dúvidas abertas. A validação técnica
+por si só não comprova a revisão da tradução.
 
 ### Legendas de vídeo
 
@@ -173,7 +215,7 @@ dos cartões salvos.
 
 ## 6. Checklist antes de entregar
 
-- [ ] Comparei a fonte inteira com os trechos, conferi a ordem dos capítulos,
+- [ ] Comparei a fonte inteira com os trechos e conferi a ordem dos capítulos,
       os créditos e o destino.
 - [ ] Revisei cada tradução, as palavras funcionais, as expressões e os
       sentidos compartilhados. Conferi se a explicação ajuda mesmo quando a

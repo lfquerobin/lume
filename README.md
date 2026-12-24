@@ -4,6 +4,8 @@
 
 Leitor bilíngue com biblioteca offline, dicionário contextual, pronúncia local e revisão por repetição espaçada. [Abrir o Lume](https://lfquerobin.github.io/lume/).
 
+Para lançar uma atualização, siga o [roteiro de publicação do APK](android/README.md#publicar-e-verificar-o-apk). O download acima corresponde à versão publicada no GitHub Releases. A compilação local e o GitHub Pages não atualizam esse arquivo.
+
 ## Iniciar no computador
 
 Use Node.js 24 e npm. Na pasta do projeto, execute `npm ci` apenas na primeira instalação ou quando as dependências mudarem. Em seguida, rode `npm start` e abra [Lume local](http://127.0.0.1:4174/). Mantenha a origem, a porta e o perfil do navegador para acessar os mesmos dados. Para encerrar o servidor, use Ctrl+C no terminal dele.
@@ -44,7 +46,8 @@ Siga o [guia de preparação e revisão de textos](AGENTS.md) e use [A Paper Boa
 
 - `npm run catalog` valida os textos e gera o catálogo. A qualidade das traduções e o uso de cada `senseId` exigem revisão contextual.
 - `npm run audit:content` verifica os textos da biblioteca e aponta grafias suspeitas, variações de contrações, expressões sobrepostas e possíveis conflitos entre sentidos e lemas. Os avisos pedem revisão humana e não alteram os textos. Erros estruturais ou de codificação UTF-8 inválida fazem o comando falhar.
+- Os testes de atualização do catálogo e dos textos pessoais usam a revisão atual de *A Paper Boat* e simulam a seguinte. Para conferir o conteúdo empacotado e a preservação do treino, consulte o [teste de atualização do Android](android/README.md#gerar-uma-nova-versão).
 - `npm run dev` abre o servidor de desenvolvimento, sem service worker.
 - `npm run build` valida e compila o catálogo, os recursos e o service worker.
-- `npm test` exercita a agenda, a persistência, o backup, o catálogo e o Drive com respostas simuladas.
+- `npm test` exercita a agenda, a persistência, o backup, o catálogo e o Drive com respostas simuladas. Também compara os links de download dos dois guias com a última versão numerada do histórico, sem acessar a rede.
 - `npm run test:browser` usa a versão compilada já servida na porta 4174. No Windows usa o Edge. Nos demais sistemas instale o Chromium do Playwright. As variáveis LUME_URL e BROWSER_CHANNEL permitem selecionar outro endereço e navegador. O teste usa perfis isolados.

@@ -2,9 +2,15 @@
 
 ## Ainda sem versão
 
+- O [guia do projeto](AGENTS.md) registra como padrão a publicação de textos novos e revisados no catálogo único, com verificação do download pelo GitHub Pages.
 - O site e o Android usam o mesmo catálogo do GitHub Pages. A biblioteca reúne *A Paper Boat*, *Navigating*, o prólogo e o capítulo 1 do arco 1 de *Re:Zero*. Em **Biblioteca → Verificar agora**, o APK 1.0.1 recebe os textos sem reinstalação.
 - O novo capítulo inclui 117 trechos traduzidos, 1.590 ocorrências de palavras e números e 132 expressões na revisão 1. Os três textos anteriores estão na revisão 2 e mantêm seus IDs.
 - A compilação do site e a do Android validam a mesma lista de arquivos. O teste do catálogo confere a inclusão de subpastas, a remoção das edições antigas e a rejeição de arquivos sem marcação pública.
+- A revisão 2 dos três textos anteriores preserva os IDs dos 109 trechos e das anotações anteriores. Corrige traduções, contrações e sentidos no contexto, acrescenta oito expressões ao prólogo e ajusta seis versos à edição de *Navigating* conferida no Genius. O APK público 1.0.1 continua com a revisão 1.
+- Antes da inclusão do capítulo, a auditoria da revisão 2 registrou 19 avisos. Sete tratam da grafia da fonte e dos limites de palavras. Doze apontam possíveis duplicações de cartões. Mantivemos separados os usos distintos e deixamos a unificação de formas verbais antigas para revisão com os históricos dos cartões.
+- O [guia Android](android/README.md#publicar-e-verificar-o-apk) explica como publicar e retomar uma release, conferir os dois botões sem login e comparar o SHA-256 do download com o APK testado.
+- `npm test` verifica se os dois botões de download correspondem à versão mais recente registrada no histórico.
+- O [guia editorial](AGENTS.md#continuidade-e-revisão-de-séries) orienta a consulta ao glossário e às referências de voz e a revisão de trechos afetados por mudanças na fonte.
 
 ## 1.0.2 · 19 de dezembro de 2026
 
